@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member.debug",
- "versionCode": 313,
- "versionName": "1.0.313",
- "file": "LivingGo-universal-1.0.313.apk",
- "size": 70885128,
- "sha256": "4a8142b89ef818561ca8eb1bf1ad4b5caab1c8e3f434e48fa8c317985ff0625d",
+ "versionCode": 314,
+ "versionName": "1.0.314",
+ "file": "LivingGo-universal-1.0.314.apk",
+ "size": 70897416,
+ "sha256": "23913a91c4a5f9b46259a3542f3018185ad8b58ec6d0db62f41e7940f5cbfc76",
  "notes": {
-  "tr": "• Kanal açılırken kumanda donması (ANR) düzeltildi\n• Fire TV: Dolby (AC3/E-AC3) ses, UHD kanallarda ses yok sorunu düzeltildi",
-  "en": "• Fixed the remote freezing while a channel opens (ANR)\n• Fire TV: Dolby (AC3/E-AC3) sound, fixed UHD channels without sound"
+  "tr": "• Amazon Fire TV için ayrı APK (TiviMate düzeni)\n• Canlı TV: üstte program bilgisi ve canlı önizleme",
+  "en": "• Separate Amazon Fire TV APK (TiviMate layout)\n• Live TV: programme info and live picture on top"
  }
 }

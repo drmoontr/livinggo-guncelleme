@@ -1,0 +1,13 @@
+{
+ "variant": "amazon",
+ "package": "com.livinggo.pro.member.debug",
+ "versionCode": 314,
+ "versionName": "1.0.314",
+ "file": "LivingGo-amazon-1.0.314.apk",
+ "size": 70897507,
+ "sha256": "cfbab0f375e0e41363aebeb63478aea7bddddfb0ab95de27f03b11c5be49c406",
+ "notes": {
+  "tr": "• Amazon Fire TV için ayrı APK (TiviMate düzeni)\n• Canlı TV: üstte program bilgisi ve canlı önizleme",
+  "en": "• Separate Amazon Fire TV APK (TiviMate layout)\n• Live TV: programme info and live picture on top"
+ }
+}
