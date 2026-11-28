@@ -1,13 +1,13 @@
 {
  "variant": "arm64",
  "package": "com.livinggo.pro.member.debug",
- "versionCode": 311,
- "versionName": "1.0.311",
- "file": "LivingGo-arm64-1.0.311.apk",
- "size": 50367465,
- "sha256": "45a3dbacd4adac82a97316ebe98b7def87fd886d24ececfce492fe7b41fd1226",
+ "versionCode": 313,
+ "versionName": "1.0.313",
+ "file": "LivingGo-arm64-1.0.313.apk",
+ "size": 50368945,
+ "sha256": "c6f15eac1b6dcd5f9b9d9e3786882b8a38b4eadd6d203e8e1251df99f6269bb8",
  "notes": {
-  "tr": "• Baştan izle (arşivli kanallarda geçmiş program)\n• Program hatırlatıcı, uyku zamanlayıcı\n• Açılışta son kanal, EPG saat kaydırma\n• Çoklu ekran (4 kanal), otomatik kare hızı",
-  "en": "• Catch-up (past programmes on archive channels)\n• Programme reminder, sleep timer\n• Last channel on start, EPG time shift\n• Multi-view (4 channels), auto frame rate"
+  "tr": "• Kanal açılırken kumanda donması (ANR) düzeltildi\n• Fire TV: Dolby (AC3/E-AC3) ses, UHD kanallarda ses yok sorunu düzeltildi",
+  "en": "• Fixed the remote freezing while a channel opens (ANR)\n• Fire TV: Dolby (AC3/E-AC3) sound, fixed UHD channels without sound"
  }
 }
