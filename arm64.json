@@ -1,13 +1,13 @@
 {
  "variant": "arm64",
  "package": "com.livinggo.pro.member.debug",
- "versionCode": 314,
- "versionName": "1.0.314",
- "file": "LivingGo-arm64-1.0.314.apk",
- "size": 50379510,
- "sha256": "caf0b58800065f9d9200b65cdfa12b4b797cd42a2b975f4209a4704f9becbfa9",
+ "versionCode": 316,
+ "versionName": "1.0.316",
+ "file": "LivingGo-arm64-1.0.316.apk",
+ "size": 50417380,
+ "sha256": "767ca5674a8cfb05c2121b002c7155eabe724537cdee68803afa6ddd0cd6af4f",
  "notes": {
-  "tr": "• Amazon Fire TV için ayrı APK (TiviMate düzeni)\n• Canlı TV: üstte program bilgisi ve canlı önizleme",
-  "en": "• Separate Amazon Fire TV APK (TiviMate layout)\n• Live TV: programme info and live picture on top"
+  "tr": "• Amazon Fire TV için 3 ayrı APK: 32-bit (eski), 64-bit (yeni), universal (tümü)\n• Fire TV'de uygulama logosu (banner) düzeltildi",
+  "en": "• Three Amazon Fire TV APKs: 32-bit (old), 64-bit (new), universal (all)\n• Fixed the app banner on Fire TV"
  }
 }

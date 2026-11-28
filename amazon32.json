@@ -1,0 +1,13 @@
+{
+ "variant": "amazon32",
+ "package": "com.livinggo.pro.member.debug",
+ "versionCode": 316,
+ "versionName": "1.0.316",
+ "file": "LivingGo-amazon32-1.0.316.apk",
+ "size": 46706192,
+ "sha256": "217358ed17d9af5836209abb176bfc0ebd6310d8679a40716aad96d3cb35d1f3",
+ "notes": {
+  "tr": "• Amazon Fire TV için 3 ayrı APK: 32-bit (eski), 64-bit (yeni), universal (tümü)\n• Fire TV'de uygulama logosu (banner) düzeltildi",
+  "en": "• Three Amazon Fire TV APKs: 32-bit (old), 64-bit (new), universal (all)\n• Fixed the app banner on Fire TV"
+ }
+}

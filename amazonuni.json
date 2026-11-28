@@ -1,0 +1,13 @@
+{
+ "variant": "amazonuni",
+ "package": "com.livinggo.pro.member.debug",
+ "versionCode": 316,
+ "versionName": "1.0.316",
+ "file": "LivingGo-amazonuni-1.0.316.apk",
+ "size": 70934427,
+ "sha256": "ddaa36b416b2ef7a45154b08de589434304bb90ea754b14e99dcf50a5c074233",
+ "notes": {
+  "tr": "• Amazon Fire TV için 3 ayrı APK: 32-bit (eski), 64-bit (yeni), universal (tümü)\n• Fire TV'de uygulama logosu (banner) düzeltildi",
+  "en": "• Three Amazon Fire TV APKs: 32-bit (old), 64-bit (new), universal (all)\n• Fixed the app banner on Fire TV"
+ }
+}
