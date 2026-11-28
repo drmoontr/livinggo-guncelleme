@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member.debug",
- "versionCode": 307,
- "versionName": "1.0.307",
- "file": "LivingGo-universal-1.0.307.apk",
+ "versionCode": 309,
+ "versionName": "1.0.309",
+ "file": "LivingGo-universal-1.0.309.apk",
  "size": 70856456,
- "sha256": "8b5b1294ce9401152811079278f24083a12aa66eecd3d7c67e48c2e3208dec2c",
+ "sha256": "e580d7971dc7675c9962368054c138323921b427f8f4cd9144f2384dcf32f494",
  "notes": {
-  "tr": "• Yeni üye sunucusu eklendi\n• Kapanma sebebi açılışta hemen gösterilir",
-  "en": "• New member server added\n• The reason of a closing is shown right at start"
+  "tr": "• Fire TV: Avrupa / uydu kanallarında (VLC) kilitlenip kapanma düzeltmesi\n• Kapanırsa son işlem kaydı gösterilir",
+  "en": "• Fire TV: fix for locking up and closing on Europe / satellite channels (VLC)\n• The last action is shown after a closing"
  }
 }

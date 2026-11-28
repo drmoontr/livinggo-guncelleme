@@ -1,13 +1,13 @@
 {
  "variant": "arm64",
  "package": "com.livinggo.pro.member.debug",
- "versionCode": 307,
- "versionName": "1.0.307",
- "file": "LivingGo-arm64-1.0.307.apk",
- "size": 50337617,
- "sha256": "280b6f40ea88ecd30256aa7b62f7f3a2a26be06aa78f8e3f2fc693dc7846deaa",
+ "versionCode": 309,
+ "versionName": "1.0.309",
+ "file": "LivingGo-arm64-1.0.309.apk",
+ "size": 50338438,
+ "sha256": "ea16636c4ca360312ac82bb868c39da73a533f557a3084bacb1543d6ba33d668",
  "notes": {
-  "tr": "• Yeni üye sunucusu eklendi\n• Kapanma sebebi açılışta hemen gösterilir",
-  "en": "• New member server added\n• The reason of a closing is shown right at start"
+  "tr": "• Fire TV: Avrupa / uydu kanallarında (VLC) kilitlenip kapanma düzeltmesi\n• Kapanırsa son işlem kaydı gösterilir",
+  "en": "• Fire TV: fix for locking up and closing on Europe / satellite channels (VLC)\n• The last action is shown after a closing"
  }
 }
