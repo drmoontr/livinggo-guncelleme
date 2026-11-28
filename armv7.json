@@ -1,13 +1,13 @@
 {
  "variant": "armv7",
  "package": "com.livinggo.pro.member.debug",
- "versionCode": 309,
- "versionName": "1.0.309",
- "file": "LivingGo-armv7-1.0.309.apk",
- "size": 46630800,
- "sha256": "139e9b61672e7c543f5ed8a6db1241f3ba5bf47963d53b8b97fa7474fb589f91",
+ "versionCode": 311,
+ "versionName": "1.0.311",
+ "file": "LivingGo-armv7-1.0.311.apk",
+ "size": 46659800,
+ "sha256": "9a7a89ba2d5c771500d4e0129a63c5eafbd34564eaf98845058cd25893b5303d",
  "notes": {
-  "tr": "• Fire TV: Avrupa / uydu kanallarında (VLC) kilitlenip kapanma düzeltmesi\n• Kapanırsa son işlem kaydı gösterilir",
-  "en": "• Fire TV: fix for locking up and closing on Europe / satellite channels (VLC)\n• The last action is shown after a closing"
+  "tr": "• Baştan izle (arşivli kanallarda geçmiş program)\n• Program hatırlatıcı, uyku zamanlayıcı\n• Açılışta son kanal, EPG saat kaydırma\n• Çoklu ekran (4 kanal), otomatik kare hızı",
+  "en": "• Catch-up (past programmes on archive channels)\n• Programme reminder, sleep timer\n• Last channel on start, EPG time shift\n• Multi-view (4 channels), auto frame rate"
  }
 }
