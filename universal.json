@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member.debug",
- "versionCode": 316,
- "versionName": "1.0.316",
- "file": "LivingGo-universal-1.0.316.apk",
+ "versionCode": 317,
+ "versionName": "1.0.317",
+ "file": "LivingGo-universal-1.0.317.apk",
  "size": 70934336,
- "sha256": "563901c69fddd8019406a45bf281b9b3cd1c5303435578c91b74e0a47fab5125",
+ "sha256": "aa65a46cbf3a4bc67946bbb169e2d7f8fbd04f84291804ad4a4404a490f5ba42",
  "notes": {
-  "tr": "• Amazon Fire TV için 3 ayrı APK: 32-bit (eski), 64-bit (yeni), universal (tümü)\n• Fire TV'de uygulama logosu (banner) düzeltildi",
-  "en": "• Three Amazon Fire TV APKs: 32-bit (old), 64-bit (new), universal (all)\n• Fixed the app banner on Fire TV"
+  "tr": "• Amazon Fire TV çökme düzeltmesi (3 APK: 32/64/universal)\n• Kanal listesine girince kapanma giderildi",
+  "en": "• Amazon Fire TV crash fix (3 APKs)\n• Fixed closing on opening the channel list"
  }
 }
