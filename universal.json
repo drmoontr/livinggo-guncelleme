@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 78,
- "versionName": "1.0.78-test",
+ "versionCode": 79,
+ "versionName": "1.0.79-test",
  "file": "livinggo-member-universal.apk",
- "size": 10552149,
- "sha256": "cc6be0163a43b3a569fc237944a8e0a52474df69b6c8cbb3514070334ab39795",
+ "size": 10548881,
+ "sha256": "df9cb49c6c76e138a1db9dc14e743c5a12023635d8bea38163f361cbf160c92e",
  "notes": {
-  "tr": "• EPG kanal→id haritası artık uzaktan (config/epg-map.json) — yeni kanal/id için APK'sız güncelleme\n• EPG Ata'da kanal bazında kaynak seçimi (4 sunucudan biri)\n• Uzaktan DNS listesi + 2GB akıcılık + manuel güncelleme",
-  "en": "• EPG channel→id map now remote (config/epg-map.json)\n• Per-channel EPG source choice in EPG Ata\n• Remote DNS list + 2GB smoothness + manual update"
+  "tr": "• Birleşik: TV box + telefon + tablet tek uygulama (telefonda da açılır)\n• Dik/yatay serbest, dokunma gezinme, geri tuşu\n• Uzaktan EPG haritası + kanal kaynak seçimi + uzaktan DNS",
+  "en": "• Unified: TV box + phone + tablet single app\n• Portrait/landscape, touch nav, back\n• Remote EPG map + per-channel source + remote DNS"
  }
 }
