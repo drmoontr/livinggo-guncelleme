@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 79,
- "versionName": "1.0.79-test",
+ "versionCode": 81,
+ "versionName": "1.0.81-test",
  "file": "livinggo-member-universal.apk",
- "size": 10548881,
- "sha256": "df9cb49c6c76e138a1db9dc14e743c5a12023635d8bea38163f361cbf160c92e",
+ "size": 10549419,
+ "sha256": "682b4f94b1a153aa2fe1c5da2f16c6c818fe8718a8d1f900f833a1b6422d5e85",
  "notes": {
-  "tr": "• Birleşik: TV box + telefon + tablet tek uygulama (telefonda da açılır)\n• Dik/yatay serbest, dokunma gezinme, geri tuşu\n• Uzaktan EPG haritası + kanal kaynak seçimi + uzaktan DNS",
-  "en": "• Unified: TV box + phone + tablet single app\n• Portrait/landscape, touch nav, back\n• Remote EPG map + per-channel source + remote DNS"
+  "tr": "• Telefon/tablette giriş alanında klavye açılmıyordu — düzeltildi\n• Birleşik TV+telefon+tablet\n• Stream URL'si asla görünmez (log dahil)",
+  "en": "• Keyboard now opens on phone/tablet login fields\n• Unified TV+phone+tablet\n• Stream URL never shown (incl. logs)"
  }
 }
