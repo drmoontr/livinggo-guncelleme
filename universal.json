@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 77,
- "versionName": "1.0.77-test",
+ "versionCode": 78,
+ "versionName": "1.0.78-test",
  "file": "livinggo-member-universal.apk",
- "size": 10548372,
- "sha256": "e8df6a94eb2f3690cdefe9b28ef65959195e9a815917c4af5959c3b12317573c",
+ "size": 10552149,
+ "sha256": "cc6be0163a43b3a569fc237944a8e0a52474df69b6c8cbb3514070334ab39795",
  "notes": {
-  "tr": "• Sunucu (DNS) listesi uzaktan güncellenir — bağlantı sorununda yeni liste otomatik alınır\n• 2GB akıcılık + EPG eşleşme + 361 kanal rehber\n• Güncelleme manuel",
-  "en": "• Server (DNS) list updates remotely\n• 2GB smoothness + EPG fixes + 361-channel guide\n• Manual update"
+  "tr": "• EPG kanal→id haritası artık uzaktan (config/epg-map.json) — yeni kanal/id için APK'sız güncelleme\n• EPG Ata'da kanal bazında kaynak seçimi (4 sunucudan biri)\n• Uzaktan DNS listesi + 2GB akıcılık + manuel güncelleme",
+  "en": "• EPG channel→id map now remote (config/epg-map.json)\n• Per-channel EPG source choice in EPG Ata\n• Remote DNS list + 2GB smoothness + manual update"
  }
 }
