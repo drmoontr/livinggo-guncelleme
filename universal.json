@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 74,
- "versionName": "1.0.74-test",
+ "versionCode": 75,
+ "versionName": "1.0.75-test",
  "file": "livinggo-member-universal.apk",
- "size": 10547247,
- "sha256": "d201b6292f71990489b3a32b00a4e2258e888eeb97c9bfc03236ccdc84bc785f",
+ "size": 10546976,
+ "sha256": "dbb56335009ac5eb64da562b6d8552fbaf0ca8efccc060522605cb61bbc289c0",
  "notes": {
-  "tr": "• EPG eşleşme düzeltmeleri (kullanıcı seçimi her zaman geçerli)\n• 361 kanal yetkili rehber haritası\n• Atama sonrası liste anında tazelenir",
-  "en": "• EPG matching fixes (user choice always honored)\n• Authoritative 361-channel guide map\n• Instant list refresh after assignment"
+  "tr": "• Güncelleme artık MANUEL (müşteri Şimdi Güncelle'ye basar)\n• EPG eşleşme düzeltmeleri + 361 kanal yetkili rehber\n• Atama sonrası liste anında tazelenir",
+  "en": "• Updates are now MANUAL (tap Update now)\n• EPG matching fixes + authoritative 361-channel guide\n• Instant list refresh after assignment"
  }
 }
