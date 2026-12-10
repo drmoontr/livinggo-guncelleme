@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 105,
- "versionName": "1.0.105-test",
+ "versionCode": 106,
+ "versionName": "1.0.106-test",
  "file": "livinggo-member-universal.apk",
- "size": 10689886,
- "sha256": "4180b40c170e47f114d1e01dbbed0231adc63df63cb20ad4a10c913fcdc54e55",
+ "size": 10690904,
+ "sha256": "cec33246cb648c9602b3c2dd8592625dfd1e3cc3524495d49cbc725ac43c3270",
  "notes": {
-  "tr": "• TV klavye kullanımı kolaylaştı: metin kutusunda D-pad AŞAĞI (veya klavye Ara/Bitti) klavyeyi kapatıp sonuç/butona geçer, Geri ile çıkılır — hava konum seçici, yeniden adlandırma ve manuel EPG için",
-  "en": "• Easier TV keyboard: D-pad DOWN (or keyboard Search/Done) closes the keyboard and moves to results/buttons, Back exits — for weather location picker, rename and manual EPG"
+  "tr": "• Tam ekran oynatıcı yön tuşları: SOL kanal listesini açar (yukarı/aşağı gez, OK ile seç; kategoriye SOL ile geç, SOL ile listeye dön), SAĞ sağ-alt köşede şık info/EPG penceresi açar (SOL ile kapanır) — sunucu/URL asla görünmez",
+  "en": "• Fullscreen player D-pad: LEFT opens the channel list (up/down, OK to pick; LEFT to categories, LEFT back to list), RIGHT opens a sleek info/EPG panel bottom-right (LEFT to close) — server/URL never shown"
  }
 }
