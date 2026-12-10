@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 104,
- "versionName": "1.0.104-test",
+ "versionCode": 105,
+ "versionName": "1.0.105-test",
  "file": "livinggo-member-universal.apk",
- "size": 10687619,
- "sha256": "f5a7bb3137519187cf903b940ded7c92cfc13aace9a164e584d757e7f3dd6938",
+ "size": 10689886,
+ "sha256": "4180b40c170e47f114d1e01dbbed0231adc63df63cb20ad4a10c913fcdc54e55",
  "notes": {
-  "tr": "• Hava durumu PRO konum seçici: il/ilçe/kasaba/köy yazdıkça anında arama, tam yol gösterimi (ör. 'Güneykent — Gönen, Isparta'), seçim koordinata çözülüp kaydedilir → doğru konum, doğru hava",
-  "en": "• Weather PRO location picker: instant search across provinces/districts/towns/villages with full path (e.g. 'Güneykent — Gönen, Isparta'); selection resolves to coordinates and is saved → correct location, correct weather"
+  "tr": "• TV klavye kullanımı kolaylaştı: metin kutusunda D-pad AŞAĞI (veya klavye Ara/Bitti) klavyeyi kapatıp sonuç/butona geçer, Geri ile çıkılır — hava konum seçici, yeniden adlandırma ve manuel EPG için",
+  "en": "• Easier TV keyboard: D-pad DOWN (or keyboard Search/Done) closes the keyboard and moves to results/buttons, Back exits — for weather location picker, rename and manual EPG"
  }
 }
