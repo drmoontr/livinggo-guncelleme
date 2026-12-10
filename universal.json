@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 111,
- "versionName": "1.0.111-test",
+ "versionCode": 112,
+ "versionName": "1.0.112-test",
  "file": "livinggo-member-universal.apk",
- "size": 10699635,
- "sha256": "8217f0d5b870720a5f09ca1cd3d9e1de1f72753298f644418b18887eede543b4",
+ "size": 10700515,
+ "sha256": "234e369a69a2a44461b8cb6bfb2a26190d353216147196644bfdb43f063fddf1",
  "notes": {
-  "tr": "• Tam ekran: info bar KAYBOLUNCA SAĞ yön tuşu zengin 'Kanal Bilgisi' penceresini açar, SOL ile kapanıp tam ekrana dönülür; info bar GÖRÜNÜRKEN SAĞ kısayol ikonlarına gider; YUKARI/AŞAĞI kanal değiştirir",
-  "en": "• Fullscreen: when the info bar is hidden, RIGHT opens the rich Channel Info window, LEFT closes it back to fullscreen; when the info bar is visible, RIGHT goes to the shortcut icons; UP/DOWN change channel"
+  "tr": "• Güncelleme kurulumu: 'Yeni sürümü kur' → PackageInstaller Session, kurulum bitince uygulama OTOMATİK yeniden başlar (Android onay penceresi güvenlik gereği kalır)\n• Kanal Bilgisi penceresi renkleri info bar ile aynı (cyan→gold neon)\n• Güncelleme kontrolü 30 dk'da bir (ikaz daha erken yanar)",
+  "en": "• Update install: 'Install new version' uses PackageInstaller Session; the app auto-restarts after install (Android's confirm prompt stays, required by security)\n• Channel Info window colors match the info bar (cyan→gold neon)\n• Update check every 30 min (alert lights sooner)"
  }
 }
