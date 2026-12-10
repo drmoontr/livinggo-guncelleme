@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 109,
- "versionName": "1.0.109-test",
+ "versionCode": 110,
+ "versionName": "1.0.110-test",
  "file": "livinggo-member-universal.apk",
- "size": 10694724,
- "sha256": "5b140c99db1cfc96b1999e53c84387b7d4d96cb214c14592f8556848c90e020f",
+ "size": 10699543,
+ "sha256": "4986d41f0834cc2af2082a90c1c971e0c782b98483aac9d50bd24d24e96d5c9f",
  "notes": {
-  "tr": "• Tam ekran: YUKARI/AŞAĞI yine KANAL değiştirir (info bar açıkken bile); SAĞ tuş info bar kısayol ikonlarına gider (orada SOL/SAĞ ile gezilir); SOL kanal listesi; INFO zengin Kanal Bilgisi penceresi\n• Hava durumu konum araması çok kelimeli çalışır (İstanbul Kartal… bulunur); tüm il/ilçe/belde/köy",
-  "en": "• Fullscreen: UP/DOWN change CHANNEL again (even with the info bar open); RIGHT goes to the info-bar shortcut icons (LEFT/RIGHT to move there); LEFT channel list; INFO rich Channel Info window\n• Weather location search handles multi-word queries; all provinces/districts/towns/villages"
+  "tr": "• Hava durumu konum seçici yeniden tasarlandı: açılışta 'Hızlı seçim' çipleri (İstanbul, Ankara… Berlin, Londra) ODAKTA → KLAVYESİZ, D-pad + OK ile anında şehir seç\n• Yazarak arama: tüm Türkiye (il/ilçe/belde/köy, çok kelimeli) + DÜNYA (Open-Meteo); klavyenin ✓/OK'u veya Geri tuşu klavyeyi kapatıp sonuçlara geçirir (Fire TV leanback klavye tuzağı çözüldü)",
+  "en": "• Weather location picker redesigned: 'Quick pick' chips focused on open (Istanbul… Berlin) → pick a city with D-pad + OK, NO keyboard\n• Typed search covers all of Turkey (multi-word) + WORLDWIDE (Open-Meteo); the keyboard's ✓/OK or Back closes it and moves to results (Fire TV leanback keyboard trap fixed)"
  }
 }
