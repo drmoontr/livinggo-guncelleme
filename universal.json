@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 95,
- "versionName": "1.0.95-test",
+ "versionCode": 97,
+ "versionName": "1.0.97-test",
  "file": "livinggo-member-universal.apk",
- "size": 10560856,
- "sha256": "5ee7a341e5ac9f61f1e50d2c62b82198be33af00b40739689d8fe4836b66b029",
+ "size": 10560850,
+ "sha256": "3d8eb542be8414922846ff2d34d045573fed9f8f54d1d4a30d4948ebea6a86b1",
  "notes": {
-  "tr": "• Canlı TV: sağdaki önizleme (mini ekran) her zaman görünür\n• Tek vurgu: odak kategorideyken kanal listesinde vurgu yok, kanala geçince en üst kanalda\n• Favoriler boşken gizli; kategori penceresi uygun boyutta",
-  "en": "• Live TV: right-side preview (mini screen) always visible\n• Single highlight: none in the channel list while on categories, starts on the top channel when you move in\n• Favourites hidden when empty; category panel properly sized"
+  "tr": "• Radyo: tam ekranda istasyon ismi 5 sn sonra gizlenir\n• PIN: doğrulamada PIN tamamlanınca (≥4 hane) odak OK (✓) tuşuna geçer, yanıltmaz",
+  "en": "• Radio: in fullscreen the station name hides after 5 s\n• PIN: focus moves to the OK (✓) key once the PIN is complete (≥4 digits)"
  }
 }
