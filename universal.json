@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 81,
- "versionName": "1.0.81-test",
+ "versionCode": 88,
+ "versionName": "1.0.88-test",
  "file": "livinggo-member-universal.apk",
- "size": 10549419,
- "sha256": "682b4f94b1a153aa2fe1c5da2f16c6c818fe8718a8d1f900f833a1b6422d5e85",
+ "size": 10559389,
+ "sha256": "7baf389ee7213874fe06b6fa419b25ddc191dd79737c790461fad410d8aeccfd",
  "notes": {
-  "tr": "• Telefon/tablette giriş alanında klavye açılmıyordu — düzeltildi\n• Birleşik TV+telefon+tablet\n• Stream URL'si asla görünmez (log dahil)",
-  "en": "• Keyboard now opens on phone/tablet login fields\n• Unified TV+phone+tablet\n• Stream URL never shown (incl. logs)"
+  "tr": "• Tam ekran canlı TV'de IBO tarzı kategori akışı: OK ile aç, ▲▼ gez / OK seç, ◀ kategori ve eve dön, ▶ en üst kanal; kategori 5 sn sonra otomatik gizlenir\n• Saat / tarih / hava durumu canlı, VOD, dizi ve radyoda varsayılan kapalı (isteyen açar)\n• Ayarlar → Gizlilik: Varsayılan ayarlara dön (kanal / favori / EPG / kullanıcı korunur)\n• İzleme geçmişini temizle ikonu kırmızı; telefon/tablette ayarlar ekrana sığar",
+  "en": "• Full-screen live TV IBO-style category flow: OK to open, ▲▼ move / OK pick, ◀ categories and home, ▶ top channel; categories auto-hide after 5s\n• Clock / date / weather off by default in live, VOD, series and radio (turn on if you want)\n• Settings → Privacy: Reset to defaults (channels / favourites / EPG / account kept)\n• Clear-history icon is red; settings fit the screen on phone/tablet"
  }
 }
