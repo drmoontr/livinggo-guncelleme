@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 110,
- "versionName": "1.0.110-test",
+ "versionCode": 111,
+ "versionName": "1.0.111-test",
  "file": "livinggo-member-universal.apk",
- "size": 10699543,
- "sha256": "4986d41f0834cc2af2082a90c1c971e0c782b98483aac9d50bd24d24e96d5c9f",
+ "size": 10699635,
+ "sha256": "8217f0d5b870720a5f09ca1cd3d9e1de1f72753298f644418b18887eede543b4",
  "notes": {
-  "tr": "• Hava durumu konum seçici yeniden tasarlandı: açılışta 'Hızlı seçim' çipleri (İstanbul, Ankara… Berlin, Londra) ODAKTA → KLAVYESİZ, D-pad + OK ile anında şehir seç\n• Yazarak arama: tüm Türkiye (il/ilçe/belde/köy, çok kelimeli) + DÜNYA (Open-Meteo); klavyenin ✓/OK'u veya Geri tuşu klavyeyi kapatıp sonuçlara geçirir (Fire TV leanback klavye tuzağı çözüldü)",
-  "en": "• Weather location picker redesigned: 'Quick pick' chips focused on open (Istanbul… Berlin) → pick a city with D-pad + OK, NO keyboard\n• Typed search covers all of Turkey (multi-word) + WORLDWIDE (Open-Meteo); the keyboard's ✓/OK or Back closes it and moves to results (Fire TV leanback keyboard trap fixed)"
+  "tr": "• Tam ekran: info bar KAYBOLUNCA SAĞ yön tuşu zengin 'Kanal Bilgisi' penceresini açar, SOL ile kapanıp tam ekrana dönülür; info bar GÖRÜNÜRKEN SAĞ kısayol ikonlarına gider; YUKARI/AŞAĞI kanal değiştirir",
+  "en": "• Fullscreen: when the info bar is hidden, RIGHT opens the rich Channel Info window, LEFT closes it back to fullscreen; when the info bar is visible, RIGHT goes to the shortcut icons; UP/DOWN change channel"
  }
 }
