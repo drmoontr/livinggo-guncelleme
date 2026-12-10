@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 98,
- "versionName": "1.0.98-test",
+ "versionCode": 100,
+ "versionName": "1.0.100-test",
  "file": "livinggo-member-universal.apk",
- "size": 10560867,
- "sha256": "ba25d6c6d8b5adbb4d4b57244f096ebe81e7f6f9bcf21ff518baec12c9fb8ef3",
+ "size": 10560832,
+ "sha256": "ec7d67de3e0bee2596688dffdf6ce4eebe7532007f386829c0a04ad85bdc3ed1",
  "notes": {
-  "tr": "• Ana ekran üst afişi (Living Mod) orantılı: yatay backdrop tercih edilir; yoksa poster sağda düzgün oranda — düşük cihazda da akıcı",
-  "en": "• Home hero (Living Mod) is proportional: landscape backdrop preferred; otherwise the poster sits right at correct ratio — smooth on low-end too"
+  "tr": "• Ana ekran üst afişi Fire TV tarzı: görsel tüm alanı kaplar (full-bleed), sola doğru yumuşak geçişle başlık okunur — düşük cihazda da akıcı",
+  "en": "• Home hero is Fire TV style: artwork fills the whole banner (full-bleed) with a soft left fade for the title — smooth on low-end too"
  }
 }
