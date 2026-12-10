@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 108,
- "versionName": "1.0.108-test",
+ "versionCode": 109,
+ "versionName": "1.0.109-test",
  "file": "livinggo-member-universal.apk",
- "size": 10694310,
- "sha256": "bf33e8940d29cd8b59992eff364cb8477eebe3f5077db9b9ee8167bea103777b",
+ "size": 10694724,
+ "sha256": "5b140c99db1cfc96b1999e53c84387b7d4d96cb214c14592f8556848c90e020f",
  "notes": {
-  "tr": "• Sağ 'Kanal Bilgisi' penceresi yeniden tasarlandı (info bar cyan/mavi neon): kanal + ilerleme, Yayın Bilgileri (çözünürlük/oran/kodek/ses/FPS/HDR) ve Günlük EPG (şimdiki program vurgulu, otomatik kaydırma)\n• Bu pencere kumandada INFO tuşuyla açılır/kapanır (SOL/GERİ de kapatır); sunucu/URL asla gösterilmez",
-  "en": "• Right 'Channel Info' window redesigned (info-bar cyan/blue neon): channel + progress, Broadcast Info (resolution/aspect/codec/audio/FPS/HDR) and Daily EPG (current programme highlighted, auto-scroll)\n• Opens/closes with the remote INFO key (LEFT/BACK also close); server/URL never shown"
+  "tr": "• Tam ekran: YUKARI/AŞAĞI yine KANAL değiştirir (info bar açıkken bile); SAĞ tuş info bar kısayol ikonlarına gider (orada SOL/SAĞ ile gezilir); SOL kanal listesi; INFO zengin Kanal Bilgisi penceresi\n• Hava durumu konum araması çok kelimeli çalışır (İstanbul Kartal… bulunur); tüm il/ilçe/belde/köy",
+  "en": "• Fullscreen: UP/DOWN change CHANNEL again (even with the info bar open); RIGHT goes to the info-bar shortcut icons (LEFT/RIGHT to move there); LEFT channel list; INFO rich Channel Info window\n• Weather location search handles multi-word queries; all provinces/districts/towns/villages"
  }
 }
