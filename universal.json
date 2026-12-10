@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 91,
- "versionName": "1.0.91-test",
+ "versionCode": 94,
+ "versionName": "1.0.94-test",
  "file": "livinggo-member-universal.apk",
- "size": 10559367,
- "sha256": "404156e519a912f17aa3e981a0669edf91f986e1c3a6f95bd93f867bd3f9a370",
+ "size": 10560784,
+ "sha256": "63350e9dc695cbdfce47a48bee92116094b558f0bf8476d2abd3d3a26d39b755",
  "notes": {
-  "tr": "• Premium renkli PIN penceresi (gradyan, sayısal tuş takımı — kumanda + dokunmatik)\n• Tam ekran kategori: sol tuşla kategoriye geçiş odak hatası düzeltildi\n• Kategori penceresi büyütüldü ve yarı saydam (arkadaki yayın hafif görünür)\n• Düşük RAM + telefon / tablet uyumlu",
-  "en": "• Premium colourful PIN window (gradient, numeric keypad — remote + touch)\n• Full-screen categories: fixed focus bug moving left into categories\n• Category panel larger and semi-transparent (live TV faintly visible behind)\n• Low-RAM + phone / tablet friendly"
+  "tr": "• Canlı TV: TEK vurgu — odak kategorideyken kanal listesinde vurgu görünmez; kanala geçince en üst kanalda başlar\n• Favoriler listesi boşken gizli (favori eklenince görünür)\n• Tam ekran kategori penceresi uygun boyuta küçültüldü\n• Odak gezinimi değişmedi — hiçbir cihazda bozulmaz",
+  "en": "• Live TV: single highlight — no channel highlight while focus is on categories; starts on the top channel when you move in\n• Favourites hidden when empty (shows once you add one)\n• Full-screen category panel resized smaller\n• Focus traversal unchanged — won't break on any device"
  }
 }
