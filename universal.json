@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 106,
- "versionName": "1.0.106-test",
+ "versionCode": 107,
+ "versionName": "1.0.107-test",
  "file": "livinggo-member-universal.apk",
- "size": 10690904,
- "sha256": "cec33246cb648c9602b3c2dd8592625dfd1e3cc3524495d49cbc725ac43c3270",
+ "size": 10682015,
+ "sha256": "704c5896367e125d17d73d255738354b9bf957f31b319d1fe32c5e24f4e768de",
  "notes": {
-  "tr": "• Tam ekran oynatıcı yön tuşları: SOL kanal listesini açar (yukarı/aşağı gez, OK ile seç; kategoriye SOL ile geç, SOL ile listeye dön), SAĞ sağ-alt köşede şık info/EPG penceresi açar (SOL ile kapanır) — sunucu/URL asla görünmez",
-  "en": "• Fullscreen player D-pad: LEFT opens the channel list (up/down, OK to pick; LEFT to categories, LEFT back to list), RIGHT opens a sleek info/EPG panel bottom-right (LEFT to close) — server/URL never shown"
+  "tr": "• 'Üyelik doğrulanamadı' uyarısı artık tek geçici ağ hatasında çıkmaz (ardışık 3 başarısız doğrulamadan sonra)\n• Sistem Güncelleme satırı tek buton: güncelleme gelince 'Şimdi Güncelle'ye döner, OK ile doğrudan indir+kur (ayrı sayfa yok), bitince eski haline döner; ikaz ışığı ambulans gibi belirgin\n• Ana menüde güncelleme banner'ı kaldırıldı\n• Tam ekran: YUKARI/AŞAĞI kontrol çubuğu ikonlarına odaklanır, çubuk açıkken SOL/SAĞ ikonlarda gezinir\n• Fire TV klavye: metin kutularında 'Bitti' klavyeyi kapatır (manuel EPG)",
+  "en": "• 'Membership could not be verified' no longer appears on a single transient network blip (only after 3 consecutive failures)\n• System Update row is one button: turns into 'Update now' when available, OK downloads+installs directly, reverts when done; alert light is ambulance-prominent\n• Update banner removed from the main menu\n• Fullscreen: UP/DOWN focuses the control-bar icons, LEFT/RIGHT move between icons while the bar is open\n• Fire TV keyboard: 'Done' closes the keyboard in text fields (manual EPG)"
  }
 }
