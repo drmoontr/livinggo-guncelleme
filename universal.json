@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 103,
- "versionName": "1.0.103-test",
+ "versionCode": 104,
+ "versionName": "1.0.104-test",
  "file": "livinggo-member-universal.apk",
- "size": 10561545,
- "sha256": "52e335176474581bb3fab77821d5819a0681843481264e417c266bcb8f972631",
+ "size": 10687619,
+ "sha256": "f5a7bb3137519187cf903b940ded7c92cfc13aace9a164e584d757e7f3dd6938",
  "notes": {
-  "tr": "• Güncelleme uyarısı artık yalnızca menüdeki 'Sistem Güncelleme' ikaz ışığı — üstteki otomatik banner kaldırıldı",
-  "en": "• Update notice is now only the 'System Update' menu warning light — the top auto banner was removed"
+  "tr": "• Hava durumu PRO konum seçici: il/ilçe/kasaba/köy yazdıkça anında arama, tam yol gösterimi (ör. 'Güneykent — Gönen, Isparta'), seçim koordinata çözülüp kaydedilir → doğru konum, doğru hava",
+  "en": "• Weather PRO location picker: instant search across provinces/districts/towns/villages with full path (e.g. 'Güneykent — Gönen, Isparta'); selection resolves to coordinates and is saved → correct location, correct weather"
  }
 }
