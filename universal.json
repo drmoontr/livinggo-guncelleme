@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 101,
- "versionName": "1.0.101-test",
+ "versionCode": 102,
+ "versionName": "1.0.102-test",
  "file": "livinggo-member-universal.apk",
- "size": 10561756,
- "sha256": "56053785cee7c1d28f619667dbf849d52ca2f36f4676971c5c220702a1fe02bc",
+ "size": 10562821,
+ "sha256": "a84b59c3395101f362108d92e172f4b0c66b3cc4e2179a5cd299f189a0958a72",
  "notes": {
-  "tr": "• Düşük RAM/2GB: önbellek artık boş depolamaya göre küçülür; güncelleme öncesi yer açılır ve açılışta otomatik düşük-depolama bakımı — 'güncellemede hata' çözüldü\n• Ana ekran üst afişi Fire TV tarzı full-bleed",
-  "en": "• Low-RAM/2GB: cache now shrinks to free storage; space is freed before updates + automatic low-storage upkeep on launch — fixes 'update error'\n• Home hero is Fire TV style full-bleed"
+  "tr": "• Yeni güncelleme gelince 'Sistem Güncelleme' menüsü yeşil-mavi ikaz ışığı gibi yanıp söner\n• Düşük RAM/2GB önbellek + güncelleme hatası düzeltmesi, Fire TV tarzı üst afiş",
+  "en": "• When an update is available, the 'System Update' menu pulses green-blue like a warning light\n• Low-RAM/2GB cache + update-error fix, Fire TV style hero"
  }
 }
