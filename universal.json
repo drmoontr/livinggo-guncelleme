@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 112,
- "versionName": "1.0.112-test",
+ "versionCode": 113,
+ "versionName": "1.0.113-test",
  "file": "livinggo-member-universal.apk",
- "size": 10700515,
- "sha256": "234e369a69a2a44461b8cb6bfb2a26190d353216147196644bfdb43f063fddf1",
+ "size": 10700627,
+ "sha256": "480b5fcd90ba6c3f1c1c0b3c19d6af9ef42e9114bbdb1a296b7def62902b556b",
  "notes": {
-  "tr": "• Güncelleme kurulumu: 'Yeni sürümü kur' → PackageInstaller Session, kurulum bitince uygulama OTOMATİK yeniden başlar (Android onay penceresi güvenlik gereği kalır)\n• Kanal Bilgisi penceresi renkleri info bar ile aynı (cyan→gold neon)\n• Güncelleme kontrolü 30 dk'da bir (ikaz daha erken yanar)",
-  "en": "• Update install: 'Install new version' uses PackageInstaller Session; the app auto-restarts after install (Android's confirm prompt stays, required by security)\n• Channel Info window colors match the info bar (cyan→gold neon)\n• Update check every 30 min (alert lights sooner)"
+  "tr": "• Hava durumu konum seçici: sonuç listesine artık güvenle inilir (Android TV odak düzeltmesi) — yazıp klavye ✓/AŞAĞI ile ilk sonuca geçilir, OK ile şehir seçilir; ayrıca 'Kaydet' butonu en iyi eşleşmeyi kaydeder",
+  "en": "• Weather location picker: results are now reliably reachable (Android TV focus fix) — type then ✓/DOWN jumps to the first result, OK selects; a 'Save' button saves the best match"
  }
 }
