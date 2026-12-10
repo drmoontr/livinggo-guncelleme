@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 97,
- "versionName": "1.0.97-test",
+ "versionCode": 98,
+ "versionName": "1.0.98-test",
  "file": "livinggo-member-universal.apk",
- "size": 10560850,
- "sha256": "3d8eb542be8414922846ff2d34d045573fed9f8f54d1d4a30d4948ebea6a86b1",
+ "size": 10560867,
+ "sha256": "ba25d6c6d8b5adbb4d4b57244f096ebe81e7f6f9bcf21ff518baec12c9fb8ef3",
  "notes": {
-  "tr": "• Radyo: tam ekranda istasyon ismi 5 sn sonra gizlenir\n• PIN: doğrulamada PIN tamamlanınca (≥4 hane) odak OK (✓) tuşuna geçer, yanıltmaz",
-  "en": "• Radio: in fullscreen the station name hides after 5 s\n• PIN: focus moves to the OK (✓) key once the PIN is complete (≥4 digits)"
+  "tr": "• Ana ekran üst afişi (Living Mod) orantılı: yatay backdrop tercih edilir; yoksa poster sağda düzgün oranda — düşük cihazda da akıcı",
+  "en": "• Home hero (Living Mod) is proportional: landscape backdrop preferred; otherwise the poster sits right at correct ratio — smooth on low-end too"
  }
 }
