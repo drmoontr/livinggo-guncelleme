@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 88,
- "versionName": "1.0.88-test",
+ "versionCode": 91,
+ "versionName": "1.0.91-test",
  "file": "livinggo-member-universal.apk",
- "size": 10559389,
- "sha256": "7baf389ee7213874fe06b6fa419b25ddc191dd79737c790461fad410d8aeccfd",
+ "size": 10559367,
+ "sha256": "404156e519a912f17aa3e981a0669edf91f986e1c3a6f95bd93f867bd3f9a370",
  "notes": {
-  "tr": "• Tam ekran canlı TV'de IBO tarzı kategori akışı: OK ile aç, ▲▼ gez / OK seç, ◀ kategori ve eve dön, ▶ en üst kanal; kategori 5 sn sonra otomatik gizlenir\n• Saat / tarih / hava durumu canlı, VOD, dizi ve radyoda varsayılan kapalı (isteyen açar)\n• Ayarlar → Gizlilik: Varsayılan ayarlara dön (kanal / favori / EPG / kullanıcı korunur)\n• İzleme geçmişini temizle ikonu kırmızı; telefon/tablette ayarlar ekrana sığar",
-  "en": "• Full-screen live TV IBO-style category flow: OK to open, ▲▼ move / OK pick, ◀ categories and home, ▶ top channel; categories auto-hide after 5s\n• Clock / date / weather off by default in live, VOD, series and radio (turn on if you want)\n• Settings → Privacy: Reset to defaults (channels / favourites / EPG / account kept)\n• Clear-history icon is red; settings fit the screen on phone/tablet"
+  "tr": "• Premium renkli PIN penceresi (gradyan, sayısal tuş takımı — kumanda + dokunmatik)\n• Tam ekran kategori: sol tuşla kategoriye geçiş odak hatası düzeltildi\n• Kategori penceresi büyütüldü ve yarı saydam (arkadaki yayın hafif görünür)\n• Düşük RAM + telefon / tablet uyumlu",
+  "en": "• Premium colourful PIN window (gradient, numeric keypad — remote + touch)\n• Full-screen categories: fixed focus bug moving left into categories\n• Category panel larger and semi-transparent (live TV faintly visible behind)\n• Low-RAM + phone / tablet friendly"
  }
 }
