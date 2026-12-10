@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 113,
- "versionName": "1.0.113-test",
+ "versionCode": 116,
+ "versionName": "1.0.116-test",
  "file": "livinggo-member-universal.apk",
- "size": 10700627,
- "sha256": "480b5fcd90ba6c3f1c1c0b3c19d6af9ef42e9114bbdb1a296b7def62902b556b",
+ "size": 10700945,
+ "sha256": "57c45f9178e6df9e3c1439eded5d1b515a5b8add13b4d22f8637b2d5c02d496b",
  "notes": {
-  "tr": "• Hava durumu konum seçici: sonuç listesine artık güvenle inilir (Android TV odak düzeltmesi) — yazıp klavye ✓/AŞAĞI ile ilk sonuca geçilir, OK ile şehir seçilir; ayrıca 'Kaydet' butonu en iyi eşleşmeyi kaydeder",
-  "en": "• Weather location picker: results are now reliably reachable (Android TV focus fix) — type then ✓/DOWN jumps to the first result, OK selects; a 'Save' button saves the best match"
+  "tr": "• Yayın kesilince siyah ekran kalmaz: canlı yayın (ilk açılışta bile) iki motor denendikten sonra backoff'lu SONSUZ yeniden dener; yayın dönünce KENDİLİĞİNDEN oynar (görüntü/buffer/çözücü ayarlarına dokunulmadı)\n• Kanal Bilgisi penceresi referansla birebir (şimdiki=kırmızı, sıradaki=sarı, Yayın Bilgileri altta)\n• Kanal izlerken info bar görünürken tek BACK onu gizler",
+  "en": "• No more stuck black screen: a live stream (even on first open) retries endlessly with backoff after both engines are tried, and auto-plays when it returns (picture/buffer/decoder settings untouched)\n• Channel Info window matches the reference (now=red, next=yellow, Broadcast Info at bottom)\n• While watching, one BACK hides the visible info bar"
  }
 }
