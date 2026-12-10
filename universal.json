@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 116,
- "versionName": "1.0.116-test",
+ "versionCode": 117,
+ "versionName": "1.0.117-test",
  "file": "livinggo-member-universal.apk",
- "size": 10700945,
- "sha256": "57c45f9178e6df9e3c1439eded5d1b515a5b8add13b4d22f8637b2d5c02d496b",
+ "size": 10708845,
+ "sha256": "c44c3c48a334301da815b016d85b5995cfd5bc0271f79af4554fc85c7020c970",
  "notes": {
-  "tr": "• Yayın kesilince siyah ekran kalmaz: canlı yayın (ilk açılışta bile) iki motor denendikten sonra backoff'lu SONSUZ yeniden dener; yayın dönünce KENDİLİĞİNDEN oynar (görüntü/buffer/çözücü ayarlarına dokunulmadı)\n• Kanal Bilgisi penceresi referansla birebir (şimdiki=kırmızı, sıradaki=sarı, Yayın Bilgileri altta)\n• Kanal izlerken info bar görünürken tek BACK onu gizler",
-  "en": "• No more stuck black screen: a live stream (even on first open) retries endlessly with backoff after both engines are tried, and auto-plays when it returns (picture/buffer/decoder settings untouched)\n• Channel Info window matches the reference (now=red, next=yellow, Broadcast Info at bottom)\n• While watching, one BACK hides the visible info bar"
+  "tr": "• Hava durumu konum seçici PRO tasarım: Konum ara → Hızlı seçim → Sonuçlar (tür rozetli: İL/İLÇE/BELDE/KÖY/MAHALLE) → Seçilen konum → İptal | Kaydet\n• Tüm Türkiye (il/ilçe/kasaba/köy, çok kelimeli) + dünyanın her yeri; seçilen yer GERÇEK koordinatıyla kaydedilir → mahalle/köy dahil DOĞRU hava tahmini",
+  "en": "• Weather location picker PRO design: Search → Quick pick → Results (type badges) → Selected location → Cancel | Save\n• All of Turkey (multi-word) + worldwide; the picked place is saved with its REAL coordinates → correct forecast incl. neighborhoods/villages"
  }
 }
