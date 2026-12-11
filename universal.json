@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 131,
- "versionName": "1.0.131-test",
+ "versionCode": 133,
+ "versionName": "1.0.133-test",
  "file": "livinggo-member-universal.apk",
- "size": 10743253,
- "sha256": "67c701367c5fd1e5b001f93fd85780b72ae794ec574f8434f00071a4c11e5db7",
+ "size": 10750928,
+ "sha256": "ab33e3c9d9036dbfd556942f00dc933efa840a023643872cfc7379ca4f7d3412",
  "notes": {
-  "tr": "• HAVA DURUMU DAHA PREMIUM: Saat Saat (pürüzsüz sıcaklık eğrisi grafiği) + 7 Günlük birlikte. Sinematik hero, 6 cam bilgi karesi (nem/rüzgar/UV/gün doğumu/batımı/yağış), ortak ölçekli gün bar'ları. 2GB cihazlara uygun, tek Canvas.\n• PERFORMANS: Oynatıcı hata anında geçersiz durum sorgusu kesildi (saniyede bir tekrarlayan hata/CPU kaybı giderildi). Kodek/çözücü/buffer ayarına DOKUNULMADI.",
-  "en": "• WEATHER MORE PREMIUM: Hour-by-hour (smooth temperature curve chart) + 7-day together. Cinematic hero, 6 glass info tiles (humidity/wind/UV/sunrise/sunset/precip), day bars on a shared scale. 2GB-friendly, single Canvas.\n• PERFORMANCE: stopped invalid player-state queries on error (removed the once-a-second error/CPU waste). Codec/decoder/buffer settings UNTOUCHED."
+  "tr": "• HAVA DURUMU YENİ DÜZ 2D TASARIM (referansa göre): üst bar (konum menüsü + yenileme), güncel kart, bilgi kutuları, Saatlik Tahmin (Bugün/Yarın/7 Gün sekmeleri) ve 7 Günlük (Detaylı Görünüm). İnce mavi çerçeveli düz kartlar, turkuaz vurgu, düz 2D ikonlar. 2GB dostu.\n• SES YOK / VİDEO GEÇ GELİYOR (MP2 kanalları) DÜZELTİLDİ: Kök neden — cihazda MP2 ses çözücüsü yok; eskiden yedek motor sesi çözemeyince TÜM yayını kapatıyordu (video da gidiyordu). Artık yalnızca ses desteklenmiyorsa motor değiştirilmez → VİDEO güvenilir oynar (ses yoksa 'ses formatı desteklenmiyor' bilgisi). Görüntü/çözücü/buffer ayarına dokunulmadı.",
+  "en": "• WEATHER NEW FLAT 2D DESIGN (per reference): top bar (location menu + refresh), current card, info tiles, Hourly (Today/Tomorrow/7-day tabs) and 7-day (Detailed View). Thin blue-bordered flat cards, turquoise accents, flat 2D icons. 2GB-friendly.\n• NO SOUND / LATE VIDEO (MP2 channels) FIXED: Root cause — device has no MP2 audio decoder; the fallback engine used to shut down the whole stream when it couldn't decode the audio (video died too). Now, if only audio is unsupported, the engine isn't switched → VIDEO plays reliably (with an 'audio format unsupported' note). Video/decoder/buffer settings untouched."
  }
 }
