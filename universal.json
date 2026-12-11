@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 118,
- "versionName": "1.0.118-test",
+ "versionCode": 119,
+ "versionName": "1.0.119-test",
  "file": "livinggo-member-universal.apk",
- "size": 10709258,
- "sha256": "6e2699a14e9d64787af4bd1c2237993d0d2596a8b4b00a17061887bb53573f19",
+ "size": 10708118,
+ "sha256": "dfdb94d333850804708b29a89b99e66329ed0db3c3573028c3645116049ca201",
  "notes": {
-  "tr": "• Kanal Bilgisi panelinde EPG satırları artık odaklanabilir: kumandayla EPG listesine gel, YUKARI/AŞAĞI gez, OK ile o kanalın tam Günlük EPG rehberini aç\n• Rehberde BACK tuşu bilgi tablosuna geri döner; panelde BACK tuşu da SOL tuş gibi paneli kapatır\n• Panel açılınca şimdiki (canlı) program satırı otomatik odakta",
-  "en": "• Channel Info panel EPG rows are now focusable: move to the EPG list with the remote, navigate UP/DOWN, press OK to open that channel's full daily EPG guide\n• In the guide, BACK returns to the info panel; in the panel, BACK closes it just like LEFT\n• On open, the current (live) programme row is focused automatically"
+  "tr": "• Hava konum seçici: artık sonuca tıklamak hemen kaydetmiyor — listeden KENDİNİZ seçiyorsunuz (seçilen satır çerçeveli + ✓ + SEÇİLDİ rozeti), SEÇİLEN KONUM'da görüyorsunuz, yalnızca KAYDET'e basınca kaydedilip kapanıyor\n• Düşük bellekli (2GB) cihazlarda konum verisi ilk yükleme hatası artık kalıcı 'sonuç yok' yapmıyor (yeniden denenir)\n• Kanal Bilgisi panelinde SOL veya BACK tuşu artık her zaman çalışır: panel kapanır, tam ekran izlemeye dönülür (EPG satırı odaktayken bile)",
+  "en": "• Weather picker: tapping a result no longer saves instantly — YOU pick from the list (framed row + ✓ + SELECTED badge), see it under Selected location, and it's saved only when you press SAVE\n• On low-memory (2GB) devices a first place-data load error no longer causes a permanent 'no results' (it retries)\n• In the Channel Info panel, LEFT or BACK now always works: the panel closes and returns to full-screen playback (even when an EPG row is focused)"
  }
 }
