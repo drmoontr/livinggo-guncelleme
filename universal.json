@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 140,
- "versionName": "1.0.140-test",
+ "versionCode": 142,
+ "versionName": "1.0.142-test",
  "file": "livinggo-member-universal.apk",
- "size": 14123350,
- "sha256": "2df7d254977bf85c0f1514004d16cc9a40bf69b504e6c7f69d8d79c07b459fa2",
+ "size": 14123357,
+ "sha256": "2a88e375a8f1ab0dad70268649a915f704c06af2bac335c6ec15c3a29ff0cdc2",
  "notes": {
-  "tr": "• STABİL GERİ DÖNÜŞ: 139'daki 4K donma/çökme sorunları için eklenen çözünürlük sınırı GERİ ALINDI (az-RAM'de sınır yalnız ExoPlayer'da etkiliydi, akış yedek motora düşünce 4K çözülüp donuyordu). Artık tüm normal kanallar sorunsuz; 4K bu cihazda eski haliyle. MP2/AC3/DTS sesi, hava durumu, güvenlik ağı AYNEN korunuyor.",
-  "en": "• STABLE ROLLBACK: the resolution cap added for the 139 4K freeze/crash was reverted (on low-RAM the cap only affected ExoPlayer; when playback fell back to the native engine it decoded 4K and froze). All normal channels work again; 4K is back to its prior behavior on this device. MP2/AC3/DTS audio, weather and the safety net are kept intact."
+  "tr": "• AKICI OYNATMA DÜZELTMESİ: 4K için denenen 'tünelli oynatma' GERİ ALINDI — bazı cihazlarda (ör. MediaTek/Fire TV) sesi donanım av-sync AudioTrack'ine zorlayıp MP2/AC3/DTS dahil TÜM sesi kesiyor, görüntüyü geciktirip donduruyordu (cihaz logu + ExoPlayer/Android resmi dokümanıyla kanıtlandı). Artık tüm formatlar (MP2/MP3/AAC/AC3/DTS) FFmpeg ile uydu alıcısı gibi akıcı; donma/takılma/ses kesintisi/görüntü gecikmesi yok. 4K, donanım çözmeyle (tünelsiz) oynar. Telefon/tablet/TV/box/Fire TV uyumu korunur.",
+  "en": "• SMOOTH PLAYBACK FIX: the 'tunneled playback' trialed for 4K was reverted — on some devices (e.g. MediaTek/Fire TV) it forced audio onto a hardware av-sync AudioTrack and cut ALL audio including MP2/AC3/DTS, delaying and freezing video (proven by device log + ExoPlayer/Android official docs). All formats (MP2/MP3/AAC/AC3/DTS) now play smoothly via FFmpeg like a satellite receiver; no freeze/stutter/audio-dropout/video-delay. 4K plays via hardware decode (no tunneling). Phone/tablet/TV/box/Fire TV compatibility preserved."
  }
 }
