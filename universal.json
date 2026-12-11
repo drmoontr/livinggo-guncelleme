@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 142,
- "versionName": "1.0.142-test",
+ "versionCode": 143,
+ "versionName": "1.0.143-test",
  "file": "livinggo-member-universal.apk",
- "size": 14123357,
- "sha256": "2a88e375a8f1ab0dad70268649a915f704c06af2bac335c6ec15c3a29ff0cdc2",
+ "size": 14123375,
+ "sha256": "1aacde17ee3881be023f430838d268c155dbaf797a1af5f2fde738dcff68e28c",
  "notes": {
-  "tr": "• AKICI OYNATMA DÜZELTMESİ: 4K için denenen 'tünelli oynatma' GERİ ALINDI — bazı cihazlarda (ör. MediaTek/Fire TV) sesi donanım av-sync AudioTrack'ine zorlayıp MP2/AC3/DTS dahil TÜM sesi kesiyor, görüntüyü geciktirip donduruyordu (cihaz logu + ExoPlayer/Android resmi dokümanıyla kanıtlandı). Artık tüm formatlar (MP2/MP3/AAC/AC3/DTS) FFmpeg ile uydu alıcısı gibi akıcı; donma/takılma/ses kesintisi/görüntü gecikmesi yok. 4K, donanım çözmeyle (tünelsiz) oynar. Telefon/tablet/TV/box/Fire TV uyumu korunur.",
-  "en": "• SMOOTH PLAYBACK FIX: the 'tunneled playback' trialed for 4K was reverted — on some devices (e.g. MediaTek/Fire TV) it forced audio onto a hardware av-sync AudioTrack and cut ALL audio including MP2/AC3/DTS, delaying and freezing video (proven by device log + ExoPlayer/Android official docs). All formats (MP2/MP3/AAC/AC3/DTS) now play smoothly via FFmpeg like a satellite receiver; no freeze/stutter/audio-dropout/video-delay. 4K plays via hardware decode (no tunneling). Phone/tablet/TV/box/Fire TV compatibility preserved."
+  "tr": "• SES SORUNU ÇÖZÜLDÜ: tüm formatlar (MP2/MP3/AAC/AC3/DTS) FFmpeg ile uydu alıcısı gibi akıcı — donma, takılma, ses kesintisi, görüntü gecikmesi YOK. 4K için denenen tünelli oynatma (bazı cihazlarda sesi bozuyordu) kaldırıldı; 4K donanım çözmeyle oynar. Telefon/tablet/TV/box/Fire TV uyumu korunur.",
+  "en": "• AUDIO FIXED: all formats (MP2/MP3/AAC/AC3/DTS) play smoothly via FFmpeg like a satellite receiver — no freeze, stutter, audio dropout or video delay. The tunneled playback trialed for 4K (which broke audio on some devices) was removed; 4K plays via hardware decode. Phone/tablet/TV/box/Fire TV compatibility preserved."
  }
 }
