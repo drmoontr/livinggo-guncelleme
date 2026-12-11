@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 119,
- "versionName": "1.0.119-test",
+ "versionCode": 120,
+ "versionName": "1.0.120-test",
  "file": "livinggo-member-universal.apk",
- "size": 10708118,
- "sha256": "dfdb94d333850804708b29a89b99e66329ed0db3c3573028c3645116049ca201",
+ "size": 10714550,
+ "sha256": "dcc22836c5147756fe94f37fcd5634b716d959246acd66391b059fb35fe071b3",
  "notes": {
-  "tr": "• Hava konum seçici: artık sonuca tıklamak hemen kaydetmiyor — listeden KENDİNİZ seçiyorsunuz (seçilen satır çerçeveli + ✓ + SEÇİLDİ rozeti), SEÇİLEN KONUM'da görüyorsunuz, yalnızca KAYDET'e basınca kaydedilip kapanıyor\n• Düşük bellekli (2GB) cihazlarda konum verisi ilk yükleme hatası artık kalıcı 'sonuç yok' yapmıyor (yeniden denenir)\n• Kanal Bilgisi panelinde SOL veya BACK tuşu artık her zaman çalışır: panel kapanır, tam ekran izlemeye dönülür (EPG satırı odaktayken bile)",
-  "en": "• Weather picker: tapping a result no longer saves instantly — YOU pick from the list (framed row + ✓ + SELECTED badge), see it under Selected location, and it's saved only when you press SAVE\n• On low-memory (2GB) devices a first place-data load error no longer causes a permanent 'no results' (it retries)\n• In the Channel Info panel, LEFT or BACK now always works: the panel closes and returns to full-screen playback (even when an EPG row is focused)"
+  "tr": "• Hava 'Konum Seçimi' PRO yeniden tasarım: Hızlı Seçim kaldırıldı; arama → harita tarzı sonuç listesi (konumun kendisi + yakın çevresi + benzer isimler, tür rozetli) → listeden KENDİNİZ seçin → Kaydet ve Uygula\n• Favoriler + Son Konumlar (kalıcı): bir konum seçip Favorilere Ekle; kaydettiğiniz yerler arama kutusu boşken listelenir\n• Seçilen Konum Bilgileri: konum + koordinat + saat dilimi\n• 2GB/Fire TV uyumlu: canlı harita/uydu ve GPS yok (düşük RAM/CPU), arama arka planda",
+  "en": "• Weather 'Location selection' PRO redesign: Quick-pick removed; search → map-style result list (the place itself + nearby + similar names, with type badges) → YOU pick from the list → Save & apply\n• Favorites + Recent locations (persisted): pick a place and Add to favorites; saved places are listed when the search box is empty\n• Selected location info: location + coordinates + time zone\n• 2GB/Fire TV friendly: no live map/satellite or GPS (low RAM/CPU), background search"
  }
 }
