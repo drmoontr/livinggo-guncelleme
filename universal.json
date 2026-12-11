@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 124,
- "versionName": "1.0.124-test",
+ "versionCode": 125,
+ "versionName": "1.0.125-test",
  "file": "livinggo-member-universal.apk",
- "size": 10714491,
- "sha256": "b57d9422b36fa77167fbd503577083cf3ae04209020eb68d0ec7f971ab5bbe24",
+ "size": 10714495,
+ "sha256": "1862b5e47a370228279bfb7906f6bbbaca1be6729caa21bf01d8da481b1c74a6",
  "notes": {
-  "tr": "• GÜNCELLEME İKAZI DÜZELTİLDİ: yeni sürüm yayınlanınca ana menüde hiçbir işlem yapmadan ikaz ışığı yanar (otomatik kontrol); 'Sistem Güncelleme'ye basınca indirip kurar. (Önbellek sorunu giderildi: taze sürüm + taze APK.)\n• Konum Seçimi: 'Seçilen Konum' bilgi bloğu kaldırıldı; sonuç OK ile seçilince odak doğrudan Kaydet'e atlar; Favori buton satırında kompakt ★\n• Kanal Bilgisi: ULTRA HD (4K) + kalite rozeti",
-  "en": "• UPDATE ALERT FIXED: when a new version is published, the alert lights up on the home menu with no action (auto-check); pressing 'System update' downloads and installs. (Cache issue fixed: fresh manifest + fresh APK.)\n• Location selection: 'Selected location' info block removed; picking a result (OK) jumps focus straight to Save; Favorite is a compact ★ in the button row\n• Channel info: ULTRA HD (4K) + quality badge"
+  "tr": "• Güncelleme ikazı testi: bu sürüm 124 üzerine ikaz olarak gelmelidir. Ana menüde hiçbir işlem yapmadan ~3 dk içinde ikaz ışığı yanar; 'Sistem Güncelleme' ile indirilip kurulur.\n• Kontrol aralığı (ana menü dışı) 15 dk",
+  "en": "• Update-alert test: this version should appear as an alert on 124. On the home menu the alert lights up within ~3 min with no action; 'System update' downloads and installs it.\n• Background check interval 15 min"
  }
 }
