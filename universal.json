@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 145,
- "versionName": "1.0.145-test",
+ "versionCode": 147,
+ "versionName": "1.0.147-test",
  "file": "livinggo-member-universal.apk",
- "size": 14125086,
- "sha256": "e89542bb290c715af396a55ae05aff977173d41a8f7e78a4e096c04319025fb0",
+ "size": 14125668,
+ "sha256": "0175bea0fc30f4c726e566503e32c26c288941498e2ae0a7543b602dfb0a87df",
  "notes": {
-  "tr": "• BELLEK TEMİZLEME artık görünür yerde: Ana menüde İzlenme Geçmişi ile Hava Durumu arasında + Ayarlar > Hesap ve Sistem'de. Güvenli temizler (poster/logo/geçici dosyalar); giriş, favoriler, kanal listesi ve izleme geçmişi KORUNUR; ne kadar yer boşaldığı bildirilir. Menü aralıkları otomatik sıkışır, görsel bozulmaz.\n• Ses/görüntü düzeltmesi (143) korunuyor: tüm formatlar (MP2/MP3/AAC/AC3/DTS) akıcı, donma/kesinti yok.",
-  "en": "• CLEAR CACHE is now easy to find: in the main menu between Watch History and Weather, and in Settings > Account & System. Safely clears posters/logos/temp files; your login, favorites, channel list and watch history are kept; it reports how much space was freed. Menu spacing auto-compresses without breaking the layout.\n• Audio/video fix (143) preserved: all formats (MP2/MP3/AAC/AC3/DTS) smooth, no freeze/dropout."
+  "tr": "• DEPOLAMA İYİLEŞTİRMESİ: Çok dolu TV/box cihazlarda güncelleme indirilemiyordu. Artık indirmeden önce resmî Android yolu (StorageManager) ile sisteme yer açtırılıyor; gerekirse önbellekler otomatik temizlenir — kullanıcı verisi/giriş/favori/geçmiş korunur. İndirme akışı/oynatıcı değişmedi.\n• 'Bellek Temizleme' ana menüde (İzlenme Geçmişi ile Hava Durumu arasında) ve Ayarlar'da; menü tek parça sığar.\n• Ses/görüntü (MP2/AC3/DTS) akıcı; tünelleme yok.",
+  "en": "• STORAGE FIX: on very full TV/box devices the update could not download. Before downloading, the official Android path (StorageManager) now asks the system to free space; caches are cleared if needed — login, favorites, channel list and history are kept. Download flow/player unchanged.\n• 'Clear cache' is in the main menu (between Watch History and Weather) and in Settings; the menu fits as one piece.\n• Audio/video (MP2/AC3/DTS) smooth; no tunneling."
  }
 }
