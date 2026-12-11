@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 133,
- "versionName": "1.0.133-test",
+ "versionCode": 134,
+ "versionName": "1.0.134-test",
  "file": "livinggo-member-universal.apk",
- "size": 10750928,
- "sha256": "ab33e3c9d9036dbfd556942f00dc933efa840a023643872cfc7379ca4f7d3412",
+ "size": 10751086,
+ "sha256": "3235e08f0b8a15038b2d7550d54d08ac618bd546fa8173afe9b6225b7e9e66e1",
  "notes": {
-  "tr": "• HAVA DURUMU YENİ DÜZ 2D TASARIM (referansa göre): üst bar (konum menüsü + yenileme), güncel kart, bilgi kutuları, Saatlik Tahmin (Bugün/Yarın/7 Gün sekmeleri) ve 7 Günlük (Detaylı Görünüm). İnce mavi çerçeveli düz kartlar, turkuaz vurgu, düz 2D ikonlar. 2GB dostu.\n• SES YOK / VİDEO GEÇ GELİYOR (MP2 kanalları) DÜZELTİLDİ: Kök neden — cihazda MP2 ses çözücüsü yok; eskiden yedek motor sesi çözemeyince TÜM yayını kapatıyordu (video da gidiyordu). Artık yalnızca ses desteklenmiyorsa motor değiştirilmez → VİDEO güvenilir oynar (ses yoksa 'ses formatı desteklenmiyor' bilgisi). Görüntü/çözücü/buffer ayarına dokunulmadı.",
-  "en": "• WEATHER NEW FLAT 2D DESIGN (per reference): top bar (location menu + refresh), current card, info tiles, Hourly (Today/Tomorrow/7-day tabs) and 7-day (Detailed View). Thin blue-bordered flat cards, turquoise accents, flat 2D icons. 2GB-friendly.\n• NO SOUND / LATE VIDEO (MP2 channels) FIXED: Root cause — device has no MP2 audio decoder; the fallback engine used to shut down the whole stream when it couldn't decode the audio (video died too). Now, if only audio is unsupported, the engine isn't switched → VIDEO plays reliably (with an 'audio format unsupported' note). Video/decoder/buffer settings untouched."
+  "tr": "• HAVA DURUMU DÜZEN: Artık 7 günün TAMAMI ekrana sığıyor (kaydırmasız). Hero, saatlik ve 7 günlük satır yükseklikleri/ikon/font/boşluklar 1280x720 ekrana göre sıkıştırıldı — önceki sürümde alt günler kesiliyordu ve aşağı inilemiyordu.\n• Ses için hazırlık: MP2/AC3/DTS'te oynatıcı güvenlik ağı (ileride ses çözücüsü bir akışı açamazsa siyah ekran yerine sessiz video sürer). Gerçek MP2 sesi bir sonraki güncellemede.",
+  "en": "• WEATHER LAYOUT: all 7 days now fit on screen (no scroll). Hero/hourly/7-day row heights, icons, fonts and spacing compacted for a 1280x720 screen — previously the lower days were cut off and couldn't be scrolled to.\n• Audio groundwork: player safety net for MP2/AC3/DTS (if an audio decoder later can't open a stream, video continues silently instead of a black screen). Real MP2 sound in the next update."
  }
 }
