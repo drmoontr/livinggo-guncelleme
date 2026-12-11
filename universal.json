@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 137,
- "versionName": "1.0.137-test",
+ "versionCode": 138,
+ "versionName": "1.0.138-test",
  "file": "livinggo-member-universal.apk",
- "size": 14123355,
- "sha256": "9f91262f055e88550a5f884d47dc5cfb5eed0c55f46f5c362a7ce8ae2d720bcf",
+ "size": 14123456,
+ "sha256": "2547fcada5344b5594f8c43bce49f41faa2767e2199b391458c16cf8372e13dd",
  "notes": {
-  "tr": "• 4K DENEME (LG-T15): Çözülebilir 4K (HEVC 8-bit) yayınlarda, ilk kare geç gelse bile yayın erken 'desteklenmiyor' sayılmasın diye bekleme süresi uzatıldı (yalnız yüksek çözünürlük; görüntü/çözücü/buffer AYNI). Cihaz 4K'yı gerçekten çözebiliyorsa artık açılmalı. ÇÖZEMİYORSA bu düzeltme zorlamaz (çökme koruması aynı) — o durumda logcat gönder.\n• Önceki: MP2/AC3/DTS sesi (FFmpeg), hava durumu düz 2D (7 gün sığar).",
-  "en": "• 4K ATTEMPT (LG-T15): for decodable 4K (HEVC 8-bit) streams, the wait before declaring 'unsupported' was extended (high-res only; video/decoder/buffer UNCHANGED) so a slow-starting 4K isn't killed early. If the device can actually decode 4K it should now open. If it truly can't, this won't force it (crash-protection unchanged) — send a logcat then.\n• Earlier: MP2/AC3/DTS audio (FFmpeg), flat 2D weather (7 days fit)."
+  "tr": "• 4K ÇÖKME DÜZELTİLDİ (KANITLI): Az-RAM cihazlarda (ör. Fire TV Stick 4K, 1.5GB) uygulama-içi 4K HEVC decode cihazı bellek darboğazına sokup uygulamayı öldürüyordu (logcat: swap/allocstall/%88 bellek). Artık az-RAM cihazda AUTO kalitede video 1080p ile sınırlı → kanal STABİL oynar, çökme biter. Sağlıklı (yüksek RAM) cihazlar 4K'yı aynen oynatır. MP2/AC3/DTS sesi ve hava durumu AYNEN korunuyor (dokunulmadı).",
+  "en": "• 4K CRASH FIXED (proven): on low-RAM devices (e.g. Fire TV Stick 4K, 1.5GB) in-app 4K HEVC decode drove the device into memory thrashing and killed the app (logcat: swap/allocstall/88% mem). Now low-RAM devices cap video to 1080p in AUTO → channel plays stably, no crash. Healthy (high-RAM) devices still play 4K. MP2/AC3/DTS audio and weather are kept intact (untouched)."
  }
 }
