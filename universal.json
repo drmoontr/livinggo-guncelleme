@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 125,
- "versionName": "1.0.125-test",
+ "versionCode": 126,
+ "versionName": "1.0.126-test",
  "file": "livinggo-member-universal.apk",
- "size": 10714495,
- "sha256": "1862b5e47a370228279bfb7906f6bbbaca1be6729caa21bf01d8da481b1c74a6",
+ "size": 10714670,
+ "sha256": "1d4d24a04015cdbb9c9e70f50f6db2c6c0e449c64ef25aa43da21801bbd3983e",
  "notes": {
-  "tr": "• Güncelleme ikazı testi: bu sürüm 124 üzerine ikaz olarak gelmelidir. Ana menüde hiçbir işlem yapmadan ~3 dk içinde ikaz ışığı yanar; 'Sistem Güncelleme' ile indirilip kurulur.\n• Kontrol aralığı (ana menü dışı) 15 dk",
-  "en": "• Update-alert test: this version should appear as an alert on 124. On the home menu the alert lights up within ~3 min with no action; 'System update' downloads and installs it.\n• Background check interval 15 min"
+  "tr": "• PIN: kumanda/donanım rakam tuşları (0-9 ve numpad) ile de PIN girilebilir; geri-sil tuşu son haneyi siler. Ekran içi tuş takımı ve klavye aynen çalışır.\n• (124'ten) Güncelleme ikazı düzeltmesi + ana menüde otomatik kontrol; Konum Seçimi sadeleştirmesi; Kanal Bilgisi ULTRA HD/kalite rozeti",
+  "en": "• PIN: you can now enter the PIN with the remote/hardware number keys (0-9 and numpad); the delete key removes the last digit. The on-screen keypad and keyboard still work.\n• (since 124) Update-alert fix + auto-check on home; Location selection cleanup; Channel info ULTRA HD/quality badge"
  }
 }
