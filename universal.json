@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 130,
- "versionName": "1.0.130-test",
+ "versionCode": 131,
+ "versionName": "1.0.131-test",
  "file": "livinggo-member-universal.apk",
- "size": 10739081,
- "sha256": "101954c86613c19e52d55b31997fa7da92a5668cd63bda2d3efaed0aad04382b",
+ "size": 10743253,
+ "sha256": "67c701367c5fd1e5b001f93fd85780b72ae794ec574f8434f00071a4c11e5db7",
  "notes": {
-  "tr": "• MP2 SİYAH EKRAN DÜZELTİLDİ: MP2 kanallarında görüntü tekrar oynar (önceki denemenin yan etkisi geri alındı). MP2 sesi ayrı olarak güvenli yolla ele alınacak.\n• YENİ: Hava Durumu sayfası (ana menü) — gerçek 7 günlük tahmin, 3D tarzı, konum Ayarlardaki aynı ayardan. Menü yeniden sıralandı.\n• Önceki: önizleme sesi, PIN kumanda tuşları, güncelleme ikazı",
-  "en": "• MP2 BLACK SCREEN FIXED: video plays again on MP2 channels (the previous attempt's side effect was reverted). MP2 audio will be handled separately in a safe way.\n• NEW: Weather page (main menu) — real 7-day forecast, 3D style, location from the same Settings option. Menu reordered.\n• Earlier: preview sound, PIN remote keys, update alert"
+  "tr": "• HAVA DURUMU DAHA PREMIUM: Saat Saat (pürüzsüz sıcaklık eğrisi grafiği) + 7 Günlük birlikte. Sinematik hero, 6 cam bilgi karesi (nem/rüzgar/UV/gün doğumu/batımı/yağış), ortak ölçekli gün bar'ları. 2GB cihazlara uygun, tek Canvas.\n• PERFORMANS: Oynatıcı hata anında geçersiz durum sorgusu kesildi (saniyede bir tekrarlayan hata/CPU kaybı giderildi). Kodek/çözücü/buffer ayarına DOKUNULMADI.",
+  "en": "• WEATHER MORE PREMIUM: Hour-by-hour (smooth temperature curve chart) + 7-day together. Cinematic hero, 6 glass info tiles (humidity/wind/UV/sunrise/sunset/precip), day bars on a shared scale. 2GB-friendly, single Canvas.\n• PERFORMANCE: stopped invalid player-state queries on error (removed the once-a-second error/CPU waste). Codec/decoder/buffer settings UNTOUCHED."
  }
 }
