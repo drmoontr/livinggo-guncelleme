@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 138,
- "versionName": "1.0.138-test",
+ "versionCode": 139,
+ "versionName": "1.0.139-test",
  "file": "livinggo-member-universal.apk",
- "size": 14123456,
- "sha256": "2547fcada5344b5594f8c43bce49f41faa2767e2199b391458c16cf8372e13dd",
+ "size": 14123450,
+ "sha256": "8ce0d7ad045f738a7230640afd434453ff1bbb867019b2ddf0422e4fcd2f9f4e",
  "notes": {
-  "tr": "• 4K ÇÖKME DÜZELTİLDİ (KANITLI): Az-RAM cihazlarda (ör. Fire TV Stick 4K, 1.5GB) uygulama-içi 4K HEVC decode cihazı bellek darboğazına sokup uygulamayı öldürüyordu (logcat: swap/allocstall/%88 bellek). Artık az-RAM cihazda AUTO kalitede video 1080p ile sınırlı → kanal STABİL oynar, çökme biter. Sağlıklı (yüksek RAM) cihazlar 4K'yı aynen oynatır. MP2/AC3/DTS sesi ve hava durumu AYNEN korunuyor (dokunulmadı).",
-  "en": "• 4K CRASH FIXED (proven): on low-RAM devices (e.g. Fire TV Stick 4K, 1.5GB) in-app 4K HEVC decode drove the device into memory thrashing and killed the app (logcat: swap/allocstall/88% mem). Now low-RAM devices cap video to 1080p in AUTO → channel plays stably, no crash. Healthy (high-RAM) devices still play 4K. MP2/AC3/DTS audio and weather are kept intact (untouched)."
+  "tr": "• 138 REGRESYONU DÜZELTİLDİ: 138'de az-RAM cihazda yanlış sınır (1080) yüzünden 1080p HEVC kanallar (1920x1088) hiç açılmıyordu. Artık sınır 1080p-sınıfını kapsıyor → TÜM normal kanallar açılır.\n• 4K ÇÖKME KORUMASI (az-RAM): 4K kanallar 1080p'ye düşüp çökmeden oynar (1080p sürümü varsa); 4K decode bellek çökmesi önlenir. Sağlıklı cihazlar 4K'yı aynen oynatır.\n• MP2/AC3/DTS sesi ve hava durumu AYNEN korunuyor.",
+  "en": "• 138 REGRESSION FIXED: in 138 a wrong cap (1080) on low-RAM devices blocked 1080p HEVC channels (1920x1088) from opening at all. The cap now covers the 1080p class → ALL normal channels open.\n• 4K CRASH PROTECTION (low-RAM): 4K channels drop to 1080p and play without crashing (if a 1080p rendition exists); 4K-decode memory crash is prevented. Healthy devices still play 4K.\n• MP2/AC3/DTS audio and weather kept intact."
  }
 }
