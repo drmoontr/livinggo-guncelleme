@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 127,
- "versionName": "1.0.127-test",
+ "versionCode": 128,
+ "versionName": "1.0.128-test",
  "file": "livinggo-member-universal.apk",
- "size": 10714633,
- "sha256": "bbc9c7f204ef481169e61fefabfa4dd959aba0eda3a665fd441109d82ac80962",
+ "size": 14088832,
+ "sha256": "9829c9b837e25a97c3f2e42963d0d3d364326ca3700ba6fe9fc5d3097f138951",
  "notes": {
-  "tr": "• Önizleme penceresi: artık görüntüyle birlikte SES de gelir (önizleme oynatıcısı ses odağını istemiyordu; eklendi). Önizleme modu 'Sesli' iken ses çıkar, 'Sessiz' iken çıkmaz.\n• PIN kumanda rakam tuşları + güncelleme ikazı düzeltmeleri (önceki sürümlerden)",
-  "en": "• Preview window: now plays SOUND along with the picture (the preview player was not requesting audio focus; added). Audio plays when preview mode is 'On', silent when 'Muted'.\n• PIN remote number keys + update-alert fixes (from earlier versions)"
+  "tr": "• MP2 (ve AC3/E-AC3/DTS) SESLİ YAYINLAR: artık ses gelir. Donanım decoder'ı olmayan cihazlarda yazılımsal FFmpeg ses decoder'ı GÜVENLE devreye alındı (yalnız ses; platform decoder önce, FFmpeg yedek → çalışan kanallarda değişiklik yok).\n• Önizleme sesi + PIN kumanda tuşları + güncelleme ikazı (önceki sürümlerden)",
+  "en": "• MP2 (and AC3/E-AC3/DTS) AUDIO CHANNELS: sound now plays. On devices without a hardware decoder the software FFmpeg audio decoder is enabled SAFELY (audio only; platform decoder first, FFmpeg fallback → no change on working channels).\n• Preview sound + PIN remote keys + update alert (from earlier versions)"
  }
 }
