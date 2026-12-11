@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 143,
- "versionName": "1.0.143-test",
+ "versionCode": 145,
+ "versionName": "1.0.145-test",
  "file": "livinggo-member-universal.apk",
- "size": 14123375,
- "sha256": "1aacde17ee3881be023f430838d268c155dbaf797a1af5f2fde738dcff68e28c",
+ "size": 14125086,
+ "sha256": "e89542bb290c715af396a55ae05aff977173d41a8f7e78a4e096c04319025fb0",
  "notes": {
-  "tr": "• SES SORUNU ÇÖZÜLDÜ: tüm formatlar (MP2/MP3/AAC/AC3/DTS) FFmpeg ile uydu alıcısı gibi akıcı — donma, takılma, ses kesintisi, görüntü gecikmesi YOK. 4K için denenen tünelli oynatma (bazı cihazlarda sesi bozuyordu) kaldırıldı; 4K donanım çözmeyle oynar. Telefon/tablet/TV/box/Fire TV uyumu korunur.",
-  "en": "• AUDIO FIXED: all formats (MP2/MP3/AAC/AC3/DTS) play smoothly via FFmpeg like a satellite receiver — no freeze, stutter, audio dropout or video delay. The tunneled playback trialed for 4K (which broke audio on some devices) was removed; 4K plays via hardware decode. Phone/tablet/TV/box/Fire TV compatibility preserved."
+  "tr": "• BELLEK TEMİZLEME artık görünür yerde: Ana menüde İzlenme Geçmişi ile Hava Durumu arasında + Ayarlar > Hesap ve Sistem'de. Güvenli temizler (poster/logo/geçici dosyalar); giriş, favoriler, kanal listesi ve izleme geçmişi KORUNUR; ne kadar yer boşaldığı bildirilir. Menü aralıkları otomatik sıkışır, görsel bozulmaz.\n• Ses/görüntü düzeltmesi (143) korunuyor: tüm formatlar (MP2/MP3/AAC/AC3/DTS) akıcı, donma/kesinti yok.",
+  "en": "• CLEAR CACHE is now easy to find: in the main menu between Watch History and Weather, and in Settings > Account & System. Safely clears posters/logos/temp files; your login, favorites, channel list and watch history are kept; it reports how much space was freed. Menu spacing auto-compresses without breaking the layout.\n• Audio/video fix (143) preserved: all formats (MP2/MP3/AAC/AC3/DTS) smooth, no freeze/dropout."
  }
 }
