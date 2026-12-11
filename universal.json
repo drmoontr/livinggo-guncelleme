@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 134,
- "versionName": "1.0.134-test",
+ "versionCode": 135,
+ "versionName": "1.0.135-test",
  "file": "livinggo-member-universal.apk",
- "size": 10751086,
- "sha256": "3235e08f0b8a15038b2d7550d54d08ac618bd546fa8173afe9b6225b7e9e66e1",
+ "size": 14122813,
+ "sha256": "914308fd37392ad74e1c5285ce8aa057629bf11ef0a944cdf65e1098b0e7e064",
  "notes": {
-  "tr": "• HAVA DURUMU DÜZEN: Artık 7 günün TAMAMI ekrana sığıyor (kaydırmasız). Hero, saatlik ve 7 günlük satır yükseklikleri/ikon/font/boşluklar 1280x720 ekrana göre sıkıştırıldı — önceki sürümde alt günler kesiliyordu ve aşağı inilemiyordu.\n• Ses için hazırlık: MP2/AC3/DTS'te oynatıcı güvenlik ağı (ileride ses çözücüsü bir akışı açamazsa siyah ekran yerine sessiz video sürer). Gerçek MP2 sesi bir sonraki güncellemede.",
-  "en": "• WEATHER LAYOUT: all 7 days now fit on screen (no scroll). Hero/hourly/7-day row heights, icons, fonts and spacing compacted for a 1280x720 screen — previously the lower days were cut off and couldn't be scrolled to.\n• Audio groundwork: player safety net for MP2/AC3/DTS (if an audio decoder later can't open a stream, video continues silently instead of a black screen). Real MP2 sound in the next update."
+  "tr": "• MP2 / AC3 / E-AC3 / DTS SESİ: Cihazda çözücüsü olmayan ses formatları için FFmpeg yazılım çözücüsü eklendi — MP2 kanallarında artık SES gelmeli. Platform (donanım) çözücüsü önce kullanılır, FFmpeg yalnız yedektir (çalışan kanallarda değişiklik yok). Uygulama ~3 MB büyüdü (FFmpeg kütüphaneleri).\n• GÜVENLİK AĞI: FFmpeg bir akışın sesini çözemezse siyah ekran/donma YOK — görüntü sessiz devam eder (önceki davranış). LÜTFEN TEST: MP2 kanalında ses+görüntü, AAC kanallarında regresyon yok, açılış sorunsuz.",
+  "en": "• MP2 / AC3 / E-AC3 / DTS AUDIO: added the FFmpeg software decoder for audio formats the device can't decode — MP2 channels should now have SOUND. The platform (hardware) decoder is used first; FFmpeg is only a fallback (no change on working channels). App grew ~3 MB (FFmpeg libraries).\n• SAFETY NET: if FFmpeg can't decode a stream's audio, no black screen/freeze — video continues silently (previous behavior). PLEASE TEST: sound+video on an MP2 channel, no regression on AAC channels, clean launch."
  }
 }
