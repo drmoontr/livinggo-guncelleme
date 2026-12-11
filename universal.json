@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 128,
- "versionName": "1.0.128-test",
+ "versionCode": 130,
+ "versionName": "1.0.130-test",
  "file": "livinggo-member-universal.apk",
- "size": 14088832,
- "sha256": "9829c9b837e25a97c3f2e42963d0d3d364326ca3700ba6fe9fc5d3097f138951",
+ "size": 10739081,
+ "sha256": "101954c86613c19e52d55b31997fa7da92a5668cd63bda2d3efaed0aad04382b",
  "notes": {
-  "tr": "• MP2 (ve AC3/E-AC3/DTS) SESLİ YAYINLAR: artık ses gelir. Donanım decoder'ı olmayan cihazlarda yazılımsal FFmpeg ses decoder'ı GÜVENLE devreye alındı (yalnız ses; platform decoder önce, FFmpeg yedek → çalışan kanallarda değişiklik yok).\n• Önizleme sesi + PIN kumanda tuşları + güncelleme ikazı (önceki sürümlerden)",
-  "en": "• MP2 (and AC3/E-AC3/DTS) AUDIO CHANNELS: sound now plays. On devices without a hardware decoder the software FFmpeg audio decoder is enabled SAFELY (audio only; platform decoder first, FFmpeg fallback → no change on working channels).\n• Preview sound + PIN remote keys + update alert (from earlier versions)"
+  "tr": "• MP2 SİYAH EKRAN DÜZELTİLDİ: MP2 kanallarında görüntü tekrar oynar (önceki denemenin yan etkisi geri alındı). MP2 sesi ayrı olarak güvenli yolla ele alınacak.\n• YENİ: Hava Durumu sayfası (ana menü) — gerçek 7 günlük tahmin, 3D tarzı, konum Ayarlardaki aynı ayardan. Menü yeniden sıralandı.\n• Önceki: önizleme sesi, PIN kumanda tuşları, güncelleme ikazı",
+  "en": "• MP2 BLACK SCREEN FIXED: video plays again on MP2 channels (the previous attempt's side effect was reverted). MP2 audio will be handled separately in a safe way.\n• NEW: Weather page (main menu) — real 7-day forecast, 3D style, location from the same Settings option. Menu reordered.\n• Earlier: preview sound, PIN remote keys, update alert"
  }
 }
