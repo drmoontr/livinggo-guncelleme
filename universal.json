@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 126,
- "versionName": "1.0.126-test",
+ "versionCode": 127,
+ "versionName": "1.0.127-test",
  "file": "livinggo-member-universal.apk",
- "size": 10714670,
- "sha256": "1d4d24a04015cdbb9c9e70f50f6db2c6c0e449c64ef25aa43da21801bbd3983e",
+ "size": 10714633,
+ "sha256": "bbc9c7f204ef481169e61fefabfa4dd959aba0eda3a665fd441109d82ac80962",
  "notes": {
-  "tr": "• PIN: kumanda/donanım rakam tuşları (0-9 ve numpad) ile de PIN girilebilir; geri-sil tuşu son haneyi siler. Ekran içi tuş takımı ve klavye aynen çalışır.\n• (124'ten) Güncelleme ikazı düzeltmesi + ana menüde otomatik kontrol; Konum Seçimi sadeleştirmesi; Kanal Bilgisi ULTRA HD/kalite rozeti",
-  "en": "• PIN: you can now enter the PIN with the remote/hardware number keys (0-9 and numpad); the delete key removes the last digit. The on-screen keypad and keyboard still work.\n• (since 124) Update-alert fix + auto-check on home; Location selection cleanup; Channel info ULTRA HD/quality badge"
+  "tr": "• Önizleme penceresi: artık görüntüyle birlikte SES de gelir (önizleme oynatıcısı ses odağını istemiyordu; eklendi). Önizleme modu 'Sesli' iken ses çıkar, 'Sessiz' iken çıkmaz.\n• PIN kumanda rakam tuşları + güncelleme ikazı düzeltmeleri (önceki sürümlerden)",
+  "en": "• Preview window: now plays SOUND along with the picture (the preview player was not requesting audio focus; added). Audio plays when preview mode is 'On', silent when 'Muted'.\n• PIN remote number keys + update-alert fixes (from earlier versions)"
  }
 }
