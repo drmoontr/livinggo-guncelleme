@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 139,
- "versionName": "1.0.139-test",
+ "versionCode": 140,
+ "versionName": "1.0.140-test",
  "file": "livinggo-member-universal.apk",
- "size": 14123450,
- "sha256": "8ce0d7ad045f738a7230640afd434453ff1bbb867019b2ddf0422e4fcd2f9f4e",
+ "size": 14123350,
+ "sha256": "2df7d254977bf85c0f1514004d16cc9a40bf69b504e6c7f69d8d79c07b459fa2",
  "notes": {
-  "tr": "• 138 REGRESYONU DÜZELTİLDİ: 138'de az-RAM cihazda yanlış sınır (1080) yüzünden 1080p HEVC kanallar (1920x1088) hiç açılmıyordu. Artık sınır 1080p-sınıfını kapsıyor → TÜM normal kanallar açılır.\n• 4K ÇÖKME KORUMASI (az-RAM): 4K kanallar 1080p'ye düşüp çökmeden oynar (1080p sürümü varsa); 4K decode bellek çökmesi önlenir. Sağlıklı cihazlar 4K'yı aynen oynatır.\n• MP2/AC3/DTS sesi ve hava durumu AYNEN korunuyor.",
-  "en": "• 138 REGRESSION FIXED: in 138 a wrong cap (1080) on low-RAM devices blocked 1080p HEVC channels (1920x1088) from opening at all. The cap now covers the 1080p class → ALL normal channels open.\n• 4K CRASH PROTECTION (low-RAM): 4K channels drop to 1080p and play without crashing (if a 1080p rendition exists); 4K-decode memory crash is prevented. Healthy devices still play 4K.\n• MP2/AC3/DTS audio and weather kept intact."
+  "tr": "• STABİL GERİ DÖNÜŞ: 139'daki 4K donma/çökme sorunları için eklenen çözünürlük sınırı GERİ ALINDI (az-RAM'de sınır yalnız ExoPlayer'da etkiliydi, akış yedek motora düşünce 4K çözülüp donuyordu). Artık tüm normal kanallar sorunsuz; 4K bu cihazda eski haliyle. MP2/AC3/DTS sesi, hava durumu, güvenlik ağı AYNEN korunuyor.",
+  "en": "• STABLE ROLLBACK: the resolution cap added for the 139 4K freeze/crash was reverted (on low-RAM the cap only affected ExoPlayer; when playback fell back to the native engine it decoded 4K and froze). All normal channels work again; 4K is back to its prior behavior on this device. MP2/AC3/DTS audio, weather and the safety net are kept intact."
  }
 }
