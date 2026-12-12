@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 176,
- "versionName": "1.0.176-test",
+ "versionCode": 177,
+ "versionName": "1.0.177-test",
  "file": "livinggo-member-universal.apk",
- "size": 14384281,
- "sha256": "be5c055e59fcfa9054117cc7211c150338db7ecdebbdff39ff04874d6ff239a1",
+ "size": 14385509,
+ "sha256": "c7439d4d8b5d3a983f40d85e8816c6aacbf750e7b9ec79ac251b45228b1fe1c3",
  "notes": {
-  "tr": "Living Premium: vitrin ve öneriler kartında tüm renkler tek aileden; geçişte renk kırılması yok.",
-  "en": "Living Premium: spotlight and recommendations card uses one harmonious colour family; no colour break at the join."
+  "tr": "Gizlilik: sunucunun yönlendirdiği yayın adresleri dahil tüm adresler şifreli DNS ile çözülür.",
+  "en": "Privacy: all addresses, including redirected stream hosts, are resolved over encrypted DNS."
  }
 }
