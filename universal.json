@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 170,
- "versionName": "1.0.170-test",
+ "versionCode": 171,
+ "versionName": "1.0.171-test",
  "file": "livinggo-member-universal.apk",
- "size": 14383652,
- "sha256": "016f46bdc902c3502300e885ddd4a058b77d257f74cbaba2862a59d3d61a8e1f",
+ "size": 14383904,
+ "sha256": "37bb2013b119eb1799e343b4c58405217e5d0034cd0b58e6dc385cc429ce9ee0",
  "notes": {
-  "tr": "Filmler ve Diziler: favori eklediğinizde kategori listesinde otomatik olarak Favoriler kategorisi görünür (favori yokken gizli).",
-  "en": "Movies and Series: a Favorites category appears automatically in the category list once you add a favorite (hidden when empty)."
+  "tr": "Living Premium: Sizin İçin Önerdiklerimiz bölümü ince şık çizgi çerçeve ve koyu lacivert-mor arka fonla.",
+  "en": "Living Premium: Recommended section now has a thin elegant frame and a deep navy-violet background."
  }
 }
