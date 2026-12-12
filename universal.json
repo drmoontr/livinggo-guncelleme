@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 156,
- "versionName": "1.0.156-test",
+ "versionCode": 157,
+ "versionName": "1.0.157-test",
  "file": "livinggo-member-universal.apk",
- "size": 14600472,
- "sha256": "f670689a83af7b6538b8a8c05fe451c8b5f0b985f9d8d15579f0b3b653730278",
+ "size": 14641543,
+ "sha256": "06aa09800cabded78b8414ad9e2623605a5c7ce7da6b21b3517c8a21ee6db7f2",
  "notes": {
-  "tr": "• Son hata kaydı uyarısı açılışta artık çıkmıyor (kayıt yalnızca Ayarlar > Hakkında > Son hata kaydı bölümünde).\n• Fire TV: yayın açıkken uygulamadan çıkılınca arka planda kapanma artık hata sayılmıyor.\n• Yeni turuncu LivingGO logosu korunur. Oynatıcı ve güncelleme akışı değişmedi.",
-  "en": "• The last-error notice no longer appears at start-up (the record is only in Settings > About > Last error).\n• Fire TV: the app being closed in the background after leaving a channel playing is no longer counted as an error.\n• New orange LivingGO logo is kept. Player and update flow unchanged."
+  "tr": "• YENİ TEMA: Living Premium (eski adı Living Super Mod). Ana ekran: sol menü, büyük afiş vitrini, TMDB 7+ önerileri, saat-hava-üyelik çubuğu ve Uygulamalarım. Ayarlar > Ana menü > Tema'dan seçilir.\n• Living Premium seçimi artık uygulama yeniden açılınca da kalıcı.\n• Living Mod ve Living Lite değişmedi. Oynatıcı ve güncelleme akışı değişmedi.",
+  "en": "• NEW THEME: Living Premium (formerly Living Super Mod). Home: side menu, large spotlight banner, TMDB 7+ recommendations, clock-weather-membership bar and My Apps. Choose it in Settings > Main menu > Theme.\n• The Living Premium choice now stays after the app is reopened.\n• Living Mode and Living Lite unchanged. Player and update flow unchanged."
  }
 }
