@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 161,
- "versionName": "1.0.161-test",
+ "versionCode": 162,
+ "versionName": "1.0.162-test",
  "file": "livinggo-member-universal.apk",
- "size": 14518518,
- "sha256": "343417de27bfe93991f99a91614c886d22fd6e3675b312fa1e3aab822f39083b",
+ "size": 14486740,
+ "sha256": "b2d9b2160f357b8de573f4ebb5a90af3f45445c5e0222a85099a08abedff21c5",
  "notes": {
-  "tr": "• Renk seçici: HEX kodu elle yazma kaldırıldı; renkler kumandayla gezilebilen renk kutularından seçilir (koyu tema tonları dahil). Ton, doygunluk, parlaklık ayarları duruyor.\n• Yeni logo, Living Premium ve diğer özellikler korunur. Oynatıcı ve güncelleme akışı değişmedi.",
-  "en": "• Colour picker: no more typing HEX codes; colours are picked from swatches you can move through with the remote (dark theme tones included). Hue, saturation and brightness remain.\n• New logo, Living Premium and everything else kept. Player and update flow unchanged."
+  "tr": "• Fire TV: ana ekranda boş görünen uygulama ikonu düzeltildi.\n• Renk seçici, yeni logo, Living Premium korunur. Oynatıcı ve güncelleme akışı değişmedi.",
+  "en": "• Fire TV: the app icon that showed blank on the home screen is fixed.\n• Colour picker, new logo and Living Premium kept. Player and update flow unchanged."
  }
 }
