@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 155,
- "versionName": "1.0.155-test",
+ "versionCode": 156,
+ "versionName": "1.0.156-test",
  "file": "livinggo-member-universal.apk",
- "size": 14600716,
- "sha256": "82a2e644218f83f505555c76be26aa9bd5eb540b74a356482a5ab7e9ee53e9b3",
+ "size": 14600472,
+ "sha256": "f670689a83af7b6538b8a8c05fe451c8b5f0b985f9d8d15579f0b3b653730278",
  "notes": {
-  "tr": "• Fire TV: yayın açıkken uygulamadan çıkıldığında (Home / TV kapatma) sistemin arka planda kapatması artık yanlışlıkla 'Sessiz kapanma' hatası olarak gösterilmiyor.\n• Yeni turuncu LivingGO logosu korunur. Oynatıcı ve güncelleme akışı değişmedi.",
-  "en": "• Fire TV: when the app is left with a channel playing (Home / TV off), the system closing it in the background is no longer reported as a 'silent close' error.\n• New orange LivingGO logo is kept. Player and update flow unchanged."
+  "tr": "• Son hata kaydı uyarısı açılışta artık çıkmıyor (kayıt yalnızca Ayarlar > Hakkında > Son hata kaydı bölümünde).\n• Fire TV: yayın açıkken uygulamadan çıkılınca arka planda kapanma artık hata sayılmıyor.\n• Yeni turuncu LivingGO logosu korunur. Oynatıcı ve güncelleme akışı değişmedi.",
+  "en": "• The last-error notice no longer appears at start-up (the record is only in Settings > About > Last error).\n• Fire TV: the app being closed in the background after leaving a channel playing is no longer counted as an error.\n• New orange LivingGO logo is kept. Player and update flow unchanged."
  }
 }
