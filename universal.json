@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 148,
- "versionName": "1.0.148-test",
+ "versionCode": 149,
+ "versionName": "1.0.149-test",
  "file": "livinggo-member-universal.apk",
- "size": 14133824,
- "sha256": "d618e192920ce579e9c23627fe2cf010750be28db9526c7f06b4ee386a1cc2f6",
+ "size": 14133775,
+ "sha256": "4028ed5d6f178dc47003dad6c8b8c348dff454e04bb14754bcff1d1019d5eb42",
  "notes": {
-  "tr": "• RENKLİ KATEGORİLER: Filmler, Diziler, Canlı TV ve Radyo'da kategori isimleri yeni, renkli premium tasarımda — her kategorinin kendi rengi, Tümü / Favoriler / Yeni eklenenler için ikonlar. Ayarlar'da seçtiğiniz kategori rengi geçerli kalır.\n• SON İZLENENLER: Filmler ve Diziler'de 'Yeni eklenenler'in üstünde; izlemeye devam etmek için en son izlediğiniz en üstte, filmlerde kaldığınız yer görünür.\n• Oynatıcı, kumanda ve güncelleme akışı değişmedi.",
-  "en": "• COLOURFUL CATEGORIES: category names in Movies, Series, Live TV and Radio now have a colourful premium design — each category has its own colour, with icons for All / Favourites / Recently added. A category colour chosen in Settings is kept.\n• RECENTLY WATCHED: above 'Recently added' in Movies and Series; your latest title is on top to continue watching, and films show where you stopped.\n• Player, remote control and update flow unchanged."
+  "tr": "• ÖNİZLEME SESİ: MP2 sesli yayınlarda Canlı TV önizleme penceresinde artık ses var (tam ekranda olduğu gibi). Ayarlar arka plan videosunda da aynı düzeltme.\n• Renkli kategori isimleri ve Son İzlenenler (148) korunur.\n• Tam ekran oynatıcı, kumanda ve güncelleme akışı değişmedi.",
+  "en": "• PREVIEW SOUND: channels with MP2 audio now have sound in the Live TV preview window too (as in full screen). Same fix for the Settings background video.\n• Colourful category names and Recently watched (148) are kept.\n• Full-screen player, remote control and update flow unchanged."
  }
 }
