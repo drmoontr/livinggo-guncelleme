@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 149,
- "versionName": "1.0.149-test",
+ "versionCode": 150,
+ "versionName": "1.0.150-test",
  "file": "livinggo-member-universal.apk",
- "size": 14133775,
- "sha256": "4028ed5d6f178dc47003dad6c8b8c348dff454e04bb14754bcff1d1019d5eb42",
+ "size": 14333306,
+ "sha256": "68dfd7367f57697cd33ad78629cfd778b84943894c2098a13498d1ef964317f2",
  "notes": {
-  "tr": "• ÖNİZLEME SESİ: MP2 sesli yayınlarda Canlı TV önizleme penceresinde artık ses var (tam ekranda olduğu gibi). Ayarlar arka plan videosunda da aynı düzeltme.\n• Renkli kategori isimleri ve Son İzlenenler (148) korunur.\n• Tam ekran oynatıcı, kumanda ve güncelleme akışı değişmedi.",
-  "en": "• PREVIEW SOUND: channels with MP2 audio now have sound in the Live TV preview window too (as in full screen). Same fix for the Settings background video.\n• Colourful category names and Recently watched (148) are kept.\n• Full-screen player, remote control and update flow unchanged."
+  "tr": "• YENİ LOGO: LivingGo'nun yeni turuncu TV logosu — uygulama ikonu, TV ana ekran banner'ı ve uygulama içi logolar yenilendi.\n• Önizleme sesi (MP2), renkli kategoriler ve Son İzlenenler korunur.\n• Oynatıcı, kumanda ve güncelleme akışı değişmedi.",
+  "en": "• NEW LOGO: LivingGo's new orange TV logo — app icon, TV home-screen banner and in-app logos refreshed.\n• Preview sound (MP2), colourful categories and Recently watched are kept.\n• Player, remote control and update flow unchanged."
  }
 }
