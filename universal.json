@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 165,
- "versionName": "1.0.165-test",
+ "versionCode": 166,
+ "versionName": "1.0.166-test",
  "file": "livinggo-member-universal.apk",
- "size": 14379116,
- "sha256": "28acaf60b0bb3108ef6254e0337a15e5c70e17040871b66b5c5744e3dd65ab40",
+ "size": 14380054,
+ "sha256": "0805cad87add978a2cb9fb707439d89cbb485aed473bd21257a83a94981f56eb",
  "notes": {
-  "tr": "• Living Premium: hava durumu saat kutusunda, tarihin altında (ikon, derece, şehir).\n• Yeni düzen, uygulama içi logolar aynı. Oynatıcı ve güncelleme akışı değişmedi.",
-  "en": "• Living Premium: weather in the clock box, under the date (icon, temperature, city).\n• New layout and in-app logos unchanged. Player and update flow unchanged."
+  "tr": "Gizlilik: üye sunucu adları artık yalnızca şifreli DNS (DoH) ile çözülüyor. Living Premium: daha kibar yazı/çip boyutları, sol-sağ sütun hizası, menü+saat/tarih/hava tek çerçevede, öneriler alanı büyütüldü.",
+  "en": "Privacy: member server names now resolved only via encrypted DNS (DoH). Living Premium: refined sizes, aligned columns, menu+clock/date/weather in one frame, larger recommendations."
  }
 }
