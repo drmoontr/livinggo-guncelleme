@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 154,
- "versionName": "1.0.154-test",
+ "versionCode": 155,
+ "versionName": "1.0.155-test",
  "file": "livinggo-member-universal.apk",
- "size": 14601778,
- "sha256": "a408334e690e85e5375da620694ef1cd78f7aa488f1babfc21cf04eb9cc5f80b",
+ "size": 14600716,
+ "sha256": "82a2e644218f83f505555c76be26aa9bd5eb540b74a356482a5ab7e9ee53e9b3",
  "notes": {
-  "tr": "• YENİ LOGO: turuncu TV'li LivingGO logosu; temiz, keskin kenarlı.\n• Ana sayfa menüsündeki logo artık bozuk/tırtıklı görünmüyor; her ekran boyutunda net.\n• TV ana ekran banner'ı yeni logoyla yenilendi. Oynatıcı ve güncelleme akışı değişmedi.",
-  "en": "• NEW LOGO: orange TV LivingGO logo with clean, sharp edges.\n• The logo in the home menu no longer looks jagged/broken; crisp at every screen size.\n• TV home-screen banner refreshed with the new logo. Player and update flow unchanged."
+  "tr": "• Fire TV: yayın açıkken uygulamadan çıkıldığında (Home / TV kapatma) sistemin arka planda kapatması artık yanlışlıkla 'Sessiz kapanma' hatası olarak gösterilmiyor.\n• Yeni turuncu LivingGO logosu korunur. Oynatıcı ve güncelleme akışı değişmedi.",
+  "en": "• Fire TV: when the app is left with a channel playing (Home / TV off), the system closing it in the background is no longer reported as a 'silent close' error.\n• New orange LivingGO logo is kept. Player and update flow unchanged."
  }
 }
