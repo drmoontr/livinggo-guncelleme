@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 157,
- "versionName": "1.0.157-test",
+ "versionCode": 158,
+ "versionName": "1.0.158-test",
  "file": "livinggo-member-universal.apk",
- "size": 14641543,
- "sha256": "06aa09800cabded78b8414ad9e2623605a5c7ce7da6b21b3517c8a21ee6db7f2",
+ "size": 14640227,
+ "sha256": "4f01f5c92190f7274b37da9838e1ec97fb8a68a63060a7f2597c90aac02034bc",
  "notes": {
-  "tr": "• YENİ TEMA: Living Premium (eski adı Living Super Mod). Ana ekran: sol menü, büyük afiş vitrini, TMDB 7+ önerileri, saat-hava-üyelik çubuğu ve Uygulamalarım. Ayarlar > Ana menü > Tema'dan seçilir.\n• Living Premium seçimi artık uygulama yeniden açılınca da kalıcı.\n• Living Mod ve Living Lite değişmedi. Oynatıcı ve güncelleme akışı değişmedi.",
-  "en": "• NEW THEME: Living Premium (formerly Living Super Mod). Home: side menu, large spotlight banner, TMDB 7+ recommendations, clock-weather-membership bar and My Apps. Choose it in Settings > Main menu > Theme.\n• The Living Premium choice now stays after the app is reopened.\n• Living Mode and Living Lite unchanged. Player and update flow unchanged."
+  "tr": "• Canlı TV: önizleme penceresi alttaki program (EPG) paneliyle aynı genişlikte ve aynı hizada.\n• Living Premium, yeni logo ve diğer özellikler korunur. Oynatıcı ve güncelleme akışı değişmedi.",
+  "en": "• Live TV: the preview window is now as wide as the programme (EPG) panel below and aligned with it.\n• Living Premium, the new logo and everything else are kept. Player and update flow unchanged."
  }
 }
