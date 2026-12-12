@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 177,
- "versionName": "1.0.177-test",
+ "versionCode": 178,
+ "versionName": "1.0.178-test",
  "file": "livinggo-member-universal.apk",
- "size": 14385509,
- "sha256": "c7439d4d8b5d3a983f40d85e8816c6aacbf750e7b9ec79ac251b45228b1fe1c3",
+ "size": 14387719,
+ "sha256": "f9f93043b895f249f7502a532db971bcd27cafe04a30a1a73de236c7e4953eec",
  "notes": {
-  "tr": "Gizlilik: sunucunun yönlendirdiği yayın adresleri dahil tüm adresler şifreli DNS ile çözülür.",
-  "en": "Privacy: all addresses, including redirected stream hosts, are resolved over encrypted DNS."
+  "tr": "Güncellemeler artık arka planda iner; hazır olunca ana ekranda 10 sn sonra kurulur (Şimdi kur / Sonra). Android 12+ cihazlarda onay penceresi çıkmaz.",
+  "en": "Updates now download in the background and install from the home screen after 10 s (Install now / Later). No confirmation on Android 12+."
  }
 }
