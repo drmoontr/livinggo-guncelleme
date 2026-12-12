@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 164,
- "versionName": "1.0.164-test",
+ "versionCode": 165,
+ "versionName": "1.0.165-test",
  "file": "livinggo-member-universal.apk",
- "size": 14378552,
- "sha256": "73d6e79e62d2a525911a924ee9fad41be44f7c9eedc41be1f212ff8a17f2ab6f",
+ "size": 14379116,
+ "sha256": "28acaf60b0bb3108ef6254e0337a15e5c70e17040871b66b5c5744e3dd65ab40",
  "notes": {
-  "tr": "• Living Premium yeni düzen: alttaki bant kalktı; saat ve tarih sol menünün altında, Pro Üyelik ve kalan gün sağ üstte (kullanıcı adı yok); büyük afiş vitrini büyüdü, öneriler alta yerleşti.\n• Uygulama içi logolar aynı. Oynatıcı ve güncelleme akışı değişmedi.",
-  "en": "• Living Premium new layout: bottom bar removed; clock and date under the side menu, Pro membership and days left at the top right (no user name); larger spotlight, recommendations moved below.\n• In-app logos unchanged. Player and update flow unchanged."
+  "tr": "• Living Premium: hava durumu saat kutusunda, tarihin altında (ikon, derece, şehir).\n• Yeni düzen, uygulama içi logolar aynı. Oynatıcı ve güncelleme akışı değişmedi.",
+  "en": "• Living Premium: weather in the clock box, under the date (icon, temperature, city).\n• New layout and in-app logos unchanged. Player and update flow unchanged."
  }
 }
