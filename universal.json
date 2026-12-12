@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 163,
- "versionName": "1.0.163-test",
+ "versionCode": 164,
+ "versionName": "1.0.164-test",
  "file": "livinggo-member-universal.apk",
- "size": 14376254,
- "sha256": "237523a11347896e463cf4f7059106154ef947c8533e3c86a4438d729f459c60",
+ "size": 14378552,
+ "sha256": "73d6e79e62d2a525911a924ee9fad41be44f7c9eedc41be1f212ff8a17f2ab6f",
  "notes": {
-  "tr": "• YENİ UYGULAMA İKONU: yeni turuncu LivingGO logosunun yuvarlak hali (Fire TV ana ekranında görünür).\n• Güncelleme için yer yetmezse 'Yetersiz bellek' penceresi çıkar; 'Şimdi temizle' posterleri, logoları ve geçici dosyaları siler (giriş, favoriler, geçmiş ve ayarlar korunur), sonra güncelleme kendiliğinden devam eder.\n• Uygulama içi logolar, Living Premium ve diğer özellikler aynı. Oynatıcı değişmedi.",
-  "en": "• NEW APP ICON: the round version of the new orange LivingGO logo (visible on the Fire TV home screen).\n• If there is not enough room for an update, a 'Not enough storage' window appears; 'Clean now' removes posters, logos and temporary files (sign-in, favourites, history and settings are kept), then the update continues by itself.\n• In-app logos, Living Premium and everything else unchanged. Player unchanged."
+  "tr": "• Living Premium yeni düzen: alttaki bant kalktı; saat ve tarih sol menünün altında, Pro Üyelik ve kalan gün sağ üstte (kullanıcı adı yok); büyük afiş vitrini büyüdü, öneriler alta yerleşti.\n• Uygulama içi logolar aynı. Oynatıcı ve güncelleme akışı değişmedi.",
+  "en": "• Living Premium new layout: bottom bar removed; clock and date under the side menu, Pro membership and days left at the top right (no user name); larger spotlight, recommendations moved below.\n• In-app logos unchanged. Player and update flow unchanged."
  }
 }
