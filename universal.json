@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 153,
- "versionName": "1.0.153-test",
+ "versionCode": 154,
+ "versionName": "1.0.154-test",
  "file": "livinggo-member-universal.apk",
- "size": 14782933,
- "sha256": "b8f9f8c37fbc7586fd7c292c9a86585df31eaa63f0bdd65a71cea0e00e055c2c",
+ "size": 14601778,
+ "sha256": "a408334e690e85e5375da620694ef1cd78f7aa488f1babfc21cf04eb9cc5f80b",
  "notes": {
-  "tr": "• YENİ LOGO: parlak 3D LivingGo logosu; uygulama ikonu iPhone tarzı yumuşak köşeli, ışıklı karo içinde.\n• TV ana ekran banner'ı artık tam çözünürlükte (bulanıklık giderildi).\n• Önizleme sesi (MP2), renkli kategoriler ve Son İzlenenler korunur. Oynatıcı ve güncelleme akışı değişmedi.",
-  "en": "• NEW LOGO: glossy 3D LivingGo logo; the app icon sits in an iPhone-style rounded, glowing tile.\n• TV home-screen banner now in full resolution (no more blur).\n• Preview sound (MP2), colourful categories and Recently watched are kept. Player and update flow unchanged."
+  "tr": "• YENİ LOGO: turuncu TV'li LivingGO logosu; temiz, keskin kenarlı.\n• Ana sayfa menüsündeki logo artık bozuk/tırtıklı görünmüyor; her ekran boyutunda net.\n• TV ana ekran banner'ı yeni logoyla yenilendi. Oynatıcı ve güncelleme akışı değişmedi.",
+  "en": "• NEW LOGO: orange TV LivingGO logo with clean, sharp edges.\n• The logo in the home menu no longer looks jagged/broken; crisp at every screen size.\n• TV home-screen banner refreshed with the new logo. Player and update flow unchanged."
  }
 }
