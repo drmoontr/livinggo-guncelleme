@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 150,
- "versionName": "1.0.150-test",
+ "versionCode": 151,
+ "versionName": "1.0.151-test",
  "file": "livinggo-member-universal.apk",
- "size": 14333306,
- "sha256": "68dfd7367f57697cd33ad78629cfd778b84943894c2098a13498d1ef964317f2",
+ "size": 14282392,
+ "sha256": "0b199ebc7fc9701a3d28a3e2f5f9e5aaf0f634c2e263a39e7b92e55685eb3774",
  "notes": {
-  "tr": "• YENİ LOGO: LivingGo'nun yeni turuncu TV logosu — uygulama ikonu, TV ana ekran banner'ı ve uygulama içi logolar yenilendi.\n• Önizleme sesi (MP2), renkli kategoriler ve Son İzlenenler korunur.\n• Oynatıcı, kumanda ve güncelleme akışı değişmedi.",
-  "en": "• NEW LOGO: LivingGo's new orange TV logo — app icon, TV home-screen banner and in-app logos refreshed.\n• Preview sound (MP2), colourful categories and Recently watched are kept.\n• Player, remote control and update flow unchanged."
+  "tr": "• YENİ LOGO (birebir): LivingGo'nun turuncu çerçeveli TV logosu, uygulama ikonu, TV ana ekran banner'ı ve uygulama içinde aslına uygun, net ve keskin.\n• Önizleme sesi (MP2), renkli kategoriler ve Son İzlenenler korunur.\n• Oynatıcı, kumanda ve güncelleme akışı değişmedi.",
+  "en": "• NEW LOGO (exact): LivingGo's orange-framed TV logo, true to the original and sharp — app icon, TV home-screen banner and in-app.\n• Preview sound (MP2), colourful categories and Recently watched are kept.\n• Player, remote control and update flow unchanged."
  }
 }
