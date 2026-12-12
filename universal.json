@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 175,
- "versionName": "1.0.175-test",
+ "versionCode": 176,
+ "versionName": "1.0.176-test",
  "file": "livinggo-member-universal.apk",
- "size": 14385500,
- "sha256": "9bbcd7da2c46ffc8d9ddcdcf1436a94ddefaa4518190ae8aa45f4720df7f8fc0",
+ "size": 14384281,
+ "sha256": "be5c055e59fcfa9054117cc7211c150338db7ecdebbdff39ff04874d6ff239a1",
  "notes": {
-  "tr": "Living Premium artık varsayılan tema. Ana ekranda vitrin ve Sizin İçin Önerdiklerimiz tek kart halinde, boşluksuz ve çizgisiz birleşik.",
-  "en": "Living Premium is now the default theme. Spotlight and Recommended are joined into one seamless card."
+  "tr": "Living Premium: vitrin ve öneriler kartında tüm renkler tek aileden; geçişte renk kırılması yok.",
+  "en": "Living Premium: spotlight and recommendations card uses one harmonious colour family; no colour break at the join."
  }
 }
