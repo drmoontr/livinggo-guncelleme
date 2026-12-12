@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 158,
- "versionName": "1.0.158-test",
+ "versionCode": 159,
+ "versionName": "1.0.159-test",
  "file": "livinggo-member-universal.apk",
- "size": 14640227,
- "sha256": "4f01f5c92190f7274b37da9838e1ec97fb8a68a63060a7f2597c90aac02034bc",
+ "size": 14640093,
+ "sha256": "65061849881983a1a7d02787991d3248c62a1677e0b3d2efa0ad731c86b3326d",
  "notes": {
-  "tr": "• Canlı TV: önizleme penceresi alttaki program (EPG) paneliyle aynı genişlikte ve aynı hizada.\n• Living Premium, yeni logo ve diğer özellikler korunur. Oynatıcı ve güncelleme akışı değişmedi.",
-  "en": "• Live TV: the preview window is now as wide as the programme (EPG) panel below and aligned with it.\n• Living Premium, the new logo and everything else are kept. Player and update flow unchanged."
+  "tr": "• Living Premium: alt çubuktaki Pro Üyelik kutusunda kullanıcı adı artık görünmüyor (yalnız kalan gün).\n• Canlı TV önizleme penceresi EPG paneliyle aynı hizada. Oynatıcı ve güncelleme akışı değişmedi.",
+  "en": "• Living Premium: the Pro Membership box in the bottom bar no longer shows the user name (days left only).\n• Live TV preview aligned with the EPG panel. Player and update flow unchanged."
  }
 }
