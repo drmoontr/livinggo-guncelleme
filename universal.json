@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 159,
- "versionName": "1.0.159-test",
+ "versionCode": 160,
+ "versionName": "1.0.160-test",
  "file": "livinggo-member-universal.apk",
- "size": 14640093,
- "sha256": "65061849881983a1a7d02787991d3248c62a1677e0b3d2efa0ad731c86b3326d",
+ "size": 14515296,
+ "sha256": "ed746d03a656b69bdd82f265185e6711e2d15293b13b84567424c530ebcd406e",
  "notes": {
-  "tr": "• Living Premium: alt çubuktaki Pro Üyelik kutusunda kullanıcı adı artık görünmüyor (yalnız kalan gün).\n• Canlı TV önizleme penceresi EPG paneliyle aynı hizada. Oynatıcı ve güncelleme akışı değişmedi.",
-  "en": "• Living Premium: the Pro Membership box in the bottom bar no longer shows the user name (days left only).\n• Live TV preview aligned with the EPG panel. Player and update flow unchanged."
+  "tr": "• YENİ LOGO HER YERDE: Canlı TV, Radyo, Filmler, Diziler, TV Rehberi başlıklarında eski logo yerine yeni LivingGO logosu; logosu olmayan kanallarda da yeni logo.\n• Living Premium'da kullanıcı adı gizli; Canlı TV önizlemesi EPG paneliyle aynı hizada. Oynatıcı ve güncelleme akışı değişmedi.",
+  "en": "• NEW LOGO EVERYWHERE: Live TV, Radio, Movies, Series and TV Guide headers show the new LivingGO logo; channels without a logo show it too.\n• User name hidden in Living Premium; Live TV preview aligned with the EPG panel. Player and update flow unchanged."
  }
 }
