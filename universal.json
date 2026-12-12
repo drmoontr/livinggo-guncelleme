@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 171,
- "versionName": "1.0.171-test",
+ "versionCode": 173,
+ "versionName": "1.0.173-test",
  "file": "livinggo-member-universal.apk",
- "size": 14383904,
- "sha256": "37bb2013b119eb1799e343b4c58405217e5d0034cd0b58e6dc385cc429ce9ee0",
+ "size": 14384030,
+ "sha256": "81264e725141daf9987e01d915664a94145e9f2a5e4b55b2e2438b51d0137af6",
  "notes": {
-  "tr": "Living Premium: Sizin İçin Önerdiklerimiz bölümü ince şık çizgi çerçeve ve koyu lacivert-mor arka fonla.",
-  "en": "Living Premium: Recommended section now has a thin elegant frame and a deep navy-violet background."
+  "tr": "Açılış ekranı: LOADING kutusu kaldırıldı; yerine altta turuncu yüzde yükleme çubuğu (gerçek ilerleme).",
+  "en": "Splash: LOADING box removed; orange percentage loading bar at the bottom (real progress)."
  }
 }
