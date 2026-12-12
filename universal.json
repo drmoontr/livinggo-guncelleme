@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 162,
- "versionName": "1.0.162-test",
+ "versionCode": 163,
+ "versionName": "1.0.163-test",
  "file": "livinggo-member-universal.apk",
- "size": 14486740,
- "sha256": "b2d9b2160f357b8de573f4ebb5a90af3f45445c5e0222a85099a08abedff21c5",
+ "size": 14376254,
+ "sha256": "237523a11347896e463cf4f7059106154ef947c8533e3c86a4438d729f459c60",
  "notes": {
-  "tr": "• Fire TV: ana ekranda boş görünen uygulama ikonu düzeltildi.\n• Renk seçici, yeni logo, Living Premium korunur. Oynatıcı ve güncelleme akışı değişmedi.",
-  "en": "• Fire TV: the app icon that showed blank on the home screen is fixed.\n• Colour picker, new logo and Living Premium kept. Player and update flow unchanged."
+  "tr": "• YENİ UYGULAMA İKONU: yeni turuncu LivingGO logosunun yuvarlak hali (Fire TV ana ekranında görünür).\n• Güncelleme için yer yetmezse 'Yetersiz bellek' penceresi çıkar; 'Şimdi temizle' posterleri, logoları ve geçici dosyaları siler (giriş, favoriler, geçmiş ve ayarlar korunur), sonra güncelleme kendiliğinden devam eder.\n• Uygulama içi logolar, Living Premium ve diğer özellikler aynı. Oynatıcı değişmedi.",
+  "en": "• NEW APP ICON: the round version of the new orange LivingGO logo (visible on the Fire TV home screen).\n• If there is not enough room for an update, a 'Not enough storage' window appears; 'Clean now' removes posters, logos and temporary files (sign-in, favourites, history and settings are kept), then the update continues by itself.\n• In-app logos, Living Premium and everything else unchanged. Player unchanged."
  }
 }
