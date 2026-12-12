@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 147,
- "versionName": "1.0.147-test",
+ "versionCode": 148,
+ "versionName": "1.0.148-test",
  "file": "livinggo-member-universal.apk",
- "size": 14125668,
- "sha256": "0175bea0fc30f4c726e566503e32c26c288941498e2ae0a7543b602dfb0a87df",
+ "size": 14133824,
+ "sha256": "d618e192920ce579e9c23627fe2cf010750be28db9526c7f06b4ee386a1cc2f6",
  "notes": {
-  "tr": "• DEPOLAMA İYİLEŞTİRMESİ: Çok dolu TV/box cihazlarda güncelleme indirilemiyordu. Artık indirmeden önce resmî Android yolu (StorageManager) ile sisteme yer açtırılıyor; gerekirse önbellekler otomatik temizlenir — kullanıcı verisi/giriş/favori/geçmiş korunur. İndirme akışı/oynatıcı değişmedi.\n• 'Bellek Temizleme' ana menüde (İzlenme Geçmişi ile Hava Durumu arasında) ve Ayarlar'da; menü tek parça sığar.\n• Ses/görüntü (MP2/AC3/DTS) akıcı; tünelleme yok.",
-  "en": "• STORAGE FIX: on very full TV/box devices the update could not download. Before downloading, the official Android path (StorageManager) now asks the system to free space; caches are cleared if needed — login, favorites, channel list and history are kept. Download flow/player unchanged.\n• 'Clear cache' is in the main menu (between Watch History and Weather) and in Settings; the menu fits as one piece.\n• Audio/video (MP2/AC3/DTS) smooth; no tunneling."
+  "tr": "• RENKLİ KATEGORİLER: Filmler, Diziler, Canlı TV ve Radyo'da kategori isimleri yeni, renkli premium tasarımda — her kategorinin kendi rengi, Tümü / Favoriler / Yeni eklenenler için ikonlar. Ayarlar'da seçtiğiniz kategori rengi geçerli kalır.\n• SON İZLENENLER: Filmler ve Diziler'de 'Yeni eklenenler'in üstünde; izlemeye devam etmek için en son izlediğiniz en üstte, filmlerde kaldığınız yer görünür.\n• Oynatıcı, kumanda ve güncelleme akışı değişmedi.",
+  "en": "• COLOURFUL CATEGORIES: category names in Movies, Series, Live TV and Radio now have a colourful premium design — each category has its own colour, with icons for All / Favourites / Recently added. A category colour chosen in Settings is kept.\n• RECENTLY WATCHED: above 'Recently added' in Movies and Series; your latest title is on top to continue watching, and films show where you stopped.\n• Player, remote control and update flow unchanged."
  }
 }
