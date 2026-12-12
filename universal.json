@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 166,
- "versionName": "1.0.166-test",
+ "versionCode": 167,
+ "versionName": "1.0.167-test",
  "file": "livinggo-member-universal.apk",
- "size": 14380054,
- "sha256": "0805cad87add978a2cb9fb707439d89cbb485aed473bd21257a83a94981f56eb",
+ "size": 14379716,
+ "sha256": "a65714b1690efad2821f2e926e95a51873d076111e97a06ed99e5970cefb734a",
  "notes": {
-  "tr": "Gizlilik: üye sunucu adları artık yalnızca şifreli DNS (DoH) ile çözülüyor. Living Premium: daha kibar yazı/çip boyutları, sol-sağ sütun hizası, menü+saat/tarih/hava tek çerçevede, öneriler alanı büyütüldü.",
-  "en": "Privacy: member server names now resolved only via encrypted DNS (DoH). Living Premium: refined sizes, aligned columns, menu+clock/date/weather in one frame, larger recommendations."
+  "tr": "Yeni slaytı: yalnızca son 7 günde eklenen film ve diziler gösterilir; +18 içerik slaytta kesinlikle yer almaz.",
+  "en": "New slide: only movies and series added in the last 7 days; adult content never appears in the slide."
  }
 }
