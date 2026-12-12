@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 168,
- "versionName": "1.0.168-test",
+ "versionCode": 169,
+ "versionName": "1.0.169-test",
  "file": "livinggo-member-universal.apk",
- "size": 14379973,
- "sha256": "6bd03fa3cc1ebc083ec27b9a47c77aed089eb7f6f0d190652868c5484835d14c",
+ "size": 14383167,
+ "sha256": "780c2dca1afd021a8a1a6284a3a13eebdb675b46c3da2c1f1f7e892d6ec05fae",
  "notes": {
-  "tr": "Sizin İçin Önerdiklerimiz: TMDB 7 ve üzeri filmler ve diziler dönüşümlü (film, dizi, film, dizi…) gösterilir.",
-  "en": "Recommended for you: TMDB 7+ movies and series shown alternately (movie, series, movie, series…)."
+  "tr": "Giriş ekranı: kullanıcı adı/şifre girerken ekran titremesi giderildi; giriş sırasında altta turuncu yüzde yükleme çubuğu; form TV ekranına tam sığıyor.",
+  "en": "Login: no more screen jitter while typing; orange percentage loading bar at the bottom; form fits the TV screen."
  }
 }
