@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 167,
- "versionName": "1.0.167-test",
+ "versionCode": 168,
+ "versionName": "1.0.168-test",
  "file": "livinggo-member-universal.apk",
- "size": 14379716,
- "sha256": "a65714b1690efad2821f2e926e95a51873d076111e97a06ed99e5970cefb734a",
+ "size": 14379973,
+ "sha256": "6bd03fa3cc1ebc083ec27b9a47c77aed089eb7f6f0d190652868c5484835d14c",
  "notes": {
-  "tr": "Yeni slaytı: yalnızca son 7 günde eklenen film ve diziler gösterilir; +18 içerik slaytta kesinlikle yer almaz.",
-  "en": "New slide: only movies and series added in the last 7 days; adult content never appears in the slide."
+  "tr": "Sizin İçin Önerdiklerimiz: TMDB 7 ve üzeri filmler ve diziler dönüşümlü (film, dizi, film, dizi…) gösterilir.",
+  "en": "Recommended for you: TMDB 7+ movies and series shown alternately (movie, series, movie, series…)."
  }
 }
