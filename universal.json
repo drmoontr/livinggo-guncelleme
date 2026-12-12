@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 160,
- "versionName": "1.0.160-test",
+ "versionCode": 161,
+ "versionName": "1.0.161-test",
  "file": "livinggo-member-universal.apk",
- "size": 14515296,
- "sha256": "ed746d03a656b69bdd82f265185e6711e2d15293b13b84567424c530ebcd406e",
+ "size": 14518518,
+ "sha256": "343417de27bfe93991f99a91614c886d22fd6e3675b312fa1e3aab822f39083b",
  "notes": {
-  "tr": "• YENİ LOGO HER YERDE: Canlı TV, Radyo, Filmler, Diziler, TV Rehberi başlıklarında eski logo yerine yeni LivingGO logosu; logosu olmayan kanallarda da yeni logo.\n• Living Premium'da kullanıcı adı gizli; Canlı TV önizlemesi EPG paneliyle aynı hizada. Oynatıcı ve güncelleme akışı değişmedi.",
-  "en": "• NEW LOGO EVERYWHERE: Live TV, Radio, Movies, Series and TV Guide headers show the new LivingGO logo; channels without a logo show it too.\n• User name hidden in Living Premium; Live TV preview aligned with the EPG panel. Player and update flow unchanged."
+  "tr": "• Renk seçici: HEX kodu elle yazma kaldırıldı; renkler kumandayla gezilebilen renk kutularından seçilir (koyu tema tonları dahil). Ton, doygunluk, parlaklık ayarları duruyor.\n• Yeni logo, Living Premium ve diğer özellikler korunur. Oynatıcı ve güncelleme akışı değişmedi.",
+  "en": "• Colour picker: no more typing HEX codes; colours are picked from swatches you can move through with the remote (dark theme tones included). Hue, saturation and brightness remain.\n• New logo, Living Premium and everything else kept. Player and update flow unchanged."
  }
 }
