@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 186,
- "versionName": "1.0.186-test",
+ "versionCode": 188,
+ "versionName": "1.0.188-test",
  "file": "livinggo-member-universal.apk",
- "size": 14405487,
- "sha256": "fad6ad68e29c093dec99564aadd31a931b9a9b65d3a239993caf0944026e3bb1",
+ "size": 14405589,
+ "sha256": "2b394414ba45f76b2a34a41a48ef120804cc71188517a9e8eac00a0bd1cadc74",
  "notes": {
-  "tr": "Ana ekran: menü ile sağ pencere arasındaki boşluk kapatıldı, araya ince renkli çizgi eklendi (tüm temalar, Süper Mod dahil). Dikey tablolar radyo slaytında kırpılmadan bütün gösterilir.",
-  "en": "Home: no gap between the menu and the right window, a thin coloured divider line instead (all themes incl. Super Mod). Upright paintings are shown whole in the radio slideshow."
+  "tr": "Ana ekran (Süper Mod): Pro Üyelik yazısı kaldırıldı, logo menünün tam ortasında.",
+  "en": "Home (Super Mod): Pro membership label removed, logo centred over the menu."
  }
 }
