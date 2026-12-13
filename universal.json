@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 182,
- "versionName": "1.0.182-test",
+ "versionCode": 186,
+ "versionName": "1.0.186-test",
  "file": "livinggo-member-universal.apk",
- "size": 14404261,
- "sha256": "d1113afc82632fe55383d2569d21d4c8122cd905e211c9ea4a41297e42a46b91",
+ "size": 14405487,
+ "sha256": "fad6ad68e29c093dec99564aadd31a931b9a9b65d3a239993caf0944026e3bb1",
  "notes": {
-  "tr": "ACİL: Dizilerde kumandanın aşağı tuşu artık 2. ve sonraki bölümlere iniyor (odak yukarı kaçmıyor). Radyo slaytı temasız, tüm fotoğraflar karışık oynar. Radyo ayarlarına Fotoğraf kaynakları listesi eklendi.",
-  "en": "URGENT: In series the remote DOWN key now reaches episode 2 and later (focus no longer jumps up). Radio slideshow always plays all photos mixed. Photo credits list added to Radio settings."
+  "tr": "Ana ekran: menü ile sağ pencere arasındaki boşluk kapatıldı, araya ince renkli çizgi eklendi (tüm temalar, Süper Mod dahil). Dikey tablolar radyo slaytında kırpılmadan bütün gösterilir.",
+  "en": "Home: no gap between the menu and the right window, a thin coloured divider line instead (all themes incl. Super Mod). Upright paintings are shown whole in the radio slideshow."
  }
 }
