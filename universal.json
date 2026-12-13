@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 179,
- "versionName": "1.0.179-test",
+ "versionCode": 180,
+ "versionName": "1.0.180-test",
  "file": "livinggo-member-universal.apk",
- "size": 14388139,
- "sha256": "6c267609864625cd0c2d3c727a0e2ef53f6bd3a22da4c28024fc24fb3f2fa058",
+ "size": 14399859,
+ "sha256": "24895d06516e333da055afa91a43020da7dee2d68fe14e287b92eb3dd3d96661",
  "notes": {
-  "tr": "Kanal değiştirirken donma düzeltildi: MP2/AC3 sesli kanallarda artık cihazın kendi oynatıcısına geçilip yayın kapanmıyor; yavaş açılan canlı kanallara daha fazla süre tanınıyor; takılma sonrası daha akıcı devam.",
-  "en": "Fixed freezing when changing channels: MP2/AC3 audio channels no longer fall back to the device player and stop; slow live channels get more time; smoother resume after a stall."
+  "tr": "Radyo: isteğe bağlı ekolayzer arka planı (Ayarlar > Radyo > Radyo arka planı). Manzara slaytı varsayılan olarak kalır.",
+  "en": "Radio: optional equalizer background (Settings > Radio > Radio background). The landscape slideshow stays the default."
  }
 }
