@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 180,
- "versionName": "1.0.180-test",
+ "versionCode": 181,
+ "versionName": "1.0.181-test",
  "file": "livinggo-member-universal.apk",
- "size": 14399859,
- "sha256": "24895d06516e333da055afa91a43020da7dee2d68fe14e287b92eb3dd3d96661",
+ "size": 14401424,
+ "sha256": "c11ac767b74016af8d01259ac593ad1532f79b38836dde964bef99b057b707a5",
  "notes": {
-  "tr": "Radyo: isteğe bağlı ekolayzer arka planı (Ayarlar > Radyo > Radyo arka planı). Manzara slaytı varsayılan olarak kalır.",
-  "en": "Radio: optional equalizer background (Settings > Radio > Radio background). The landscape slideshow stays the default."
+  "tr": "Radyo fotoğraf slaytında istasyon adı, ON AIR rozeti ve logo artık görünmüyor; fotoğraf tam ekran ve temiz (karartma şeritleri kaldırıldı).",
+  "en": "Radio photo slideshow no longer shows the station name, ON AIR badge or logo; the photo is full screen and clean (no darkening strips)."
  }
 }
