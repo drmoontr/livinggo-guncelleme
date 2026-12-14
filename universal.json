@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 188,
- "versionName": "1.0.188-test",
+ "versionCode": 189,
+ "versionName": "1.0.189-test",
  "file": "livinggo-member-universal.apk",
- "size": 14405589,
- "sha256": "2b394414ba45f76b2a34a41a48ef120804cc71188517a9e8eac00a0bd1cadc74",
+ "size": 14410415,
+ "sha256": "58e293acf3b2d75791766d0bec6e549951025c78a00a14730c310accc509f1eb",
  "notes": {
-  "tr": "Ana ekran (Süper Mod): Pro Üyelik yazısı kaldırıldı, logo menünün tam ortasında.",
-  "en": "Home (Super Mod): Pro membership label removed, logo centred over the menu."
+  "tr": "Dizi sayfası yenilendi: Bölümler, Benzer İçerikler, Kadro ve Ekstralar sekmeleri; sezon düğmeleri; yatay bölüm kartları (görsel, ad, süre, açıklama). Canlı TV kategori yazıları daha sade ve tek satır.",
+  "en": "New series page: Episodes, More like this, Cast and Extras tabs; season buttons; horizontal episode cards (picture, title, length, description). Live TV category names are lighter and on one line."
  }
 }
