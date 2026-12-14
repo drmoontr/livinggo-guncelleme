@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 189,
- "versionName": "1.0.189-test",
+ "versionCode": 190,
+ "versionName": "1.0.190-test",
  "file": "livinggo-member-universal.apk",
- "size": 14410415,
- "sha256": "58e293acf3b2d75791766d0bec6e549951025c78a00a14730c310accc509f1eb",
+ "size": 14414909,
+ "sha256": "1edd367b688bcfa7b022fd46ed2f44cf6a1649275300148eefc5c6a4c4745626",
  "notes": {
-  "tr": "Dizi sayfası yenilendi: Bölümler, Benzer İçerikler, Kadro ve Ekstralar sekmeleri; sezon düğmeleri; yatay bölüm kartları (görsel, ad, süre, açıklama). Canlı TV kategori yazıları daha sade ve tek satır.",
-  "en": "New series page: Episodes, More like this, Cast and Extras tabs; season buttons; horizontal episode cards (picture, title, length, description). Live TV category names are lighter and on one line."
+  "tr": "Dizi sayfası yeni tasarım: tam genişlik arka plan görseli, büyük başlık, sarı Hemen İzle ve yuvarlak düğmeler; bölümlere inince sade görünüm.",
+  "en": "New series page: full-width backdrop, large title, yellow Watch now and round buttons; clean view when browsing episodes."
  }
 }
