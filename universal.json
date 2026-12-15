@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 196,
- "versionName": "1.0.196-test",
+ "versionCode": 197,
+ "versionName": "1.0.197-test",
  "file": "livinggo-member-universal.apk",
- "size": 14433211,
- "sha256": "2c9d6f8b248165b38742592d32dfcb755582be3f191b16825bc14a2cec786213",
+ "size": 14445294,
+ "sha256": "461054e6a934f9bcb12d2e9d0ed1a0f087ee88924316c2bd081af5589a5cb785",
  "notes": {
-  "tr": "Radyo: yeni, tek tek incelenmiş 1.898 fotoğraflık 4K slayt listesi güncellemeyle hemen devreye girer (eski liste silinir).",
-  "en": "Radio: the new hand-reviewed 4K slide list (1,898 photos) is used right after the update (old list removed)."
+  "tr": "Dizi: bölüm kartları yeni tasarım (tam görünen bölüm görseli, başlık, süre, açıklama). Film: yeni TV detay ekranı (puan, Hemen İzle, Favorilere Ekle, Benzer İçerikler). Film/dizi izlerken 'maksimum bağlantı sayısı aşıldı' hatasına yol açan fazla bağlantı düzeltildi.",
+  "en": "Series: new episode cards (whole episode still, title, duration, plot). Movies: new TV detail screen (rating, Watch now, Add to favourites, Similar content). Fixed extra connections that caused 'maximum connections exceeded' while watching films/episodes."
  }
 }
