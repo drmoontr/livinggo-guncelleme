@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 190,
- "versionName": "1.0.190-test",
+ "versionCode": 193,
+ "versionName": "1.0.193-test",
  "file": "livinggo-member-universal.apk",
- "size": 14414909,
- "sha256": "1edd367b688bcfa7b022fd46ed2f44cf6a1649275300148eefc5c6a4c4745626",
+ "size": 14416781,
+ "sha256": "88e40177cd946a4dbc52f84780b35702377e4ddb06c19107e6614a6a37566df9",
  "notes": {
-  "tr": "Dizi sayfası yeni tasarım: tam genişlik arka plan görseli, büyük başlık, sarı Hemen İzle ve yuvarlak düğmeler; bölümlere inince sade görünüm.",
-  "en": "New series page: full-width backdrop, large title, yellow Watch now and round buttons; clean view when browsing episodes."
+  "tr": "Yeni dizi sayfası (büyük görsel, Hemen İzle, sekmeler, büyük bölüm kartları); bölümlerde sayfanın başa atlaması düzeltildi; İçerik Görünüm Ayarları Gizlilik bölümüne taşındı.",
+  "en": "New series page (large backdrop, Watch now, tabs, large episode cards); page no longer jumps to the top while browsing episodes; Content display settings moved to Privacy."
  }
 }
