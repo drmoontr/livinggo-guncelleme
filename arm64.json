@@ -1,13 +1,13 @@
 {
  "variant": "arm64",
- "package": "com.livinggo.pro.member.debug",
- "versionCode": 317,
- "versionName": "1.0.317",
- "file": "LivingGo-arm64-1.0.317.apk",
- "size": 50415425,
- "sha256": "5a84fc01a95327df07cc8485b73a572f36b0074d37a934ed7636582853cfae6e",
+ "package": "com.livinggo.pro.member",
+ "versionCode": 197,
+ "versionName": "1.0.197-test",
+ "file": "livinggo-member-universal.apk",
+ "size": 14445294,
+ "sha256": "461054e6a934f9bcb12d2e9d0ed1a0f087ee88924316c2bd081af5589a5cb785",
  "notes": {
-  "tr": "• Amazon Fire TV çökme düzeltmesi (3 APK: 32/64/universal)\n• Kanal listesine girince kapanma giderildi",
-  "en": "• Amazon Fire TV crash fix (3 APKs)\n• Fixed closing on opening the channel list"
+  "tr": "Dizi: bölüm kartları yeni tasarım (tam görünen bölüm görseli, başlık, süre, açıklama). Film: yeni TV detay ekranı (puan, Hemen İzle, Favorilere Ekle, Benzer İçerikler). Film/dizi izlerken 'maksimum bağlantı sayısı aşıldı' hatasına yol açan fazla bağlantı düzeltildi.",
+  "en": "Series: new episode cards (whole episode still, title, duration, plot). Movies: new TV detail screen (rating, Watch now, Add to favourites, Similar content). Fixed extra connections that caused 'maximum connections exceeded' while watching films/episodes."
  }
 }
