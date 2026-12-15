@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 194,
- "versionName": "1.0.194-test",
+ "versionCode": 195,
+ "versionName": "1.0.195-test",
  "file": "livinggo-member-universal.apk",
- "size": 14432213,
- "sha256": "073f1c1cb2495dfdceaf304febe9ebbac9d49b6a2ffc696753274999a85716c7",
+ "size": 14433043,
+ "sha256": "40dd0dbf75b38d8a7f522298aba572c3286d5b887fc9ef9a322283ae7e9da0e3",
  "notes": {
-  "tr": "TV dizi sayfası yeniden tasarlandı: tek ekran, büyük başlık, Hemen İzle, sekmeler, sarı sezon düğmeleri ve yatay bölüm kartları (kaydırma yok).",
-  "en": "TV series page redesigned: single screen, large title, Watch now, tabs, yellow season buttons and horizontal episode cards (no scrolling)."
+  "tr": "TV dizi sayfası: bölüm kartları yenilendi — kapaklar kırpılmadan tam görünür, başlık ve süre, 3 satır açıklama, yanlarda oklar ve sayfa noktaları.",
+  "en": "TV series page: new episode cards — whole covers (never cropped), title and duration, 3-line description, side arrows and page dots."
  }
 }
