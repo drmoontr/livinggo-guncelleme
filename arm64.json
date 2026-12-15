@@ -1,13 +1,13 @@
 {
  "variant": "arm64",
  "package": "com.livinggo.pro.member",
- "versionCode": 197,
- "versionName": "1.0.197-test",
+ "versionCode": 198,
+ "versionName": "1.0.198-test",
  "file": "livinggo-member-universal.apk",
- "size": 14445294,
- "sha256": "461054e6a934f9bcb12d2e9d0ed1a0f087ee88924316c2bd081af5589a5cb785",
+ "size": 14445464,
+ "sha256": "484899bc2486fc1e7dcfe7922363a4de11e67fd6daf5d5d6a2628953e8e4eb4f",
  "notes": {
-  "tr": "Dizi: bölüm kartları yeni tasarım (tam görünen bölüm görseli, başlık, süre, açıklama). Film: yeni TV detay ekranı (puan, Hemen İzle, Favorilere Ekle, Benzer İçerikler). Film/dizi izlerken 'maksimum bağlantı sayısı aşıldı' hatasına yol açan fazla bağlantı düzeltildi.",
-  "en": "Series: new episode cards (whole episode still, title, duration, plot). Movies: new TV detail screen (rating, Watch now, Add to favourites, Similar content). Fixed extra connections that caused 'maximum connections exceeded' while watching films/episodes."
+  "tr": "Film: sadece dikey afişi olan filmlerde afiş artık bütün ve yumuşak geçişli görünür; başlıkta yıl eki yok. 197'deki yeni dizi/film ekranları ve bağlantı düzeltmesi dahil.",
+  "en": "Movies: a film with only a portrait poster now shows it whole with a soft fade; no year suffix in the title. Includes 1.0.197's new series/movie screens and connection fix."
  }
 }
