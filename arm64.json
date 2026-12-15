@@ -1,13 +1,13 @@
 {
  "variant": "arm64",
  "package": "com.livinggo.pro.member",
- "versionCode": 203,
- "versionName": "1.0.203-test",
+ "versionCode": 205,
+ "versionName": "1.0.205-test",
  "file": "livinggo-member-universal.apk",
- "size": 14445748,
- "sha256": "2b5747a48ec780c2159ddda6d7b60e3b2e78bc0e3025855ffe319a016d24cce3",
+ "size": 14445708,
+ "sha256": "fb315e172729583cdb116f462dfadfb796a2c92aa70c54b51add8b18332eca2f",
  "notes": {
-  "tr": "Ana ekran vitrini film/dizi detayı gibi yenilendi (sarı İzle + Favorilere Ekle; Listem ve sayaç kaldırıldı); puan yıldızları düzgün; resmi olmayan dizi bölümlerinde dizinin afişi görünür",
-  "en": "Home spotlight restyled like the film/series detail (yellow Watch + Add to favourites; My List and counter removed); clean rating stars; episodes without their own picture show the series poster"
+  "tr": "Film detayında önceki/sonraki film düğmeleri, dizilerdeki gibi butonların yanında yuvarlak düğmeler oldu",
+  "en": "Film detail: previous/next film are round buttons beside the action buttons, like the series detail"
  }
 }
