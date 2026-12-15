@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 199,
- "versionName": "1.0.199-test",
+ "versionCode": 200,
+ "versionName": "1.0.200-test",
  "file": "livinggo-member-universal.apk",
- "size": 14445530,
- "sha256": "7de3ce65b42686f3fba5dcc7b6f46ba90f1e98b646f53bab10fee16d9f43c1a8",
+ "size": 14446222,
+ "sha256": "92ecfa75096acc8b4cff1edfbb044bd7540bd0424ee7c31827a80600987b60b5",
  "notes": {
-  "tr": "Radyo: slayt artık listedeki fotoğrafların TAMAMINI gösterir (1.898), 700'de başa dönmez. 'Fotoğraf sayısı' ayarında en büyük seçenek 'Tümü'.",
-  "en": "Radio: the slideshow now shows ALL photos of the list (1,898) and no longer restarts after 700. The largest 'photo count' choice is 'All'."
+  "tr": "Güncelleme artık raw GitHub'ın engelli olduğu ağlarda da dakikalar içinde gelir (GitHub API yedek adresi). Dizi: bölüm görseli olarak dizinin afişi gösterilmez, bölüm numarası gösterilir.",
+  "en": "Updates now arrive within minutes also on networks where raw GitHub is blocked (GitHub API fallback). Series: the series poster is not shown as an episode picture; the episode number is shown instead."
  }
 }
