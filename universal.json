@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 195,
- "versionName": "1.0.195-test",
+ "versionCode": 196,
+ "versionName": "1.0.196-test",
  "file": "livinggo-member-universal.apk",
- "size": 14433043,
- "sha256": "40dd0dbf75b38d8a7f522298aba572c3286d5b887fc9ef9a322283ae7e9da0e3",
+ "size": 14433211,
+ "sha256": "2c9d6f8b248165b38742592d32dfcb755582be3f191b16825bc14a2cec786213",
  "notes": {
-  "tr": "TV dizi sayfası: bölüm kartları yenilendi — kapaklar kırpılmadan tam görünür, başlık ve süre, 3 satır açıklama, yanlarda oklar ve sayfa noktaları.",
-  "en": "TV series page: new episode cards — whole covers (never cropped), title and duration, 3-line description, side arrows and page dots."
+  "tr": "Radyo: yeni, tek tek incelenmiş 1.898 fotoğraflık 4K slayt listesi güncellemeyle hemen devreye girer (eski liste silinir).",
+  "en": "Radio: the new hand-reviewed 4K slide list (1,898 photos) is used right after the update (old list removed)."
  }
 }
