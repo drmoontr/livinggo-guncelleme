@@ -1,13 +1,13 @@
 {
  "variant": "armv7",
  "package": "com.livinggo.pro.member",
- "versionCode": 198,
- "versionName": "1.0.198-test",
+ "versionCode": 199,
+ "versionName": "1.0.199-test",
  "file": "livinggo-member-universal.apk",
- "size": 14445464,
- "sha256": "484899bc2486fc1e7dcfe7922363a4de11e67fd6daf5d5d6a2628953e8e4eb4f",
+ "size": 14445530,
+ "sha256": "7de3ce65b42686f3fba5dcc7b6f46ba90f1e98b646f53bab10fee16d9f43c1a8",
  "notes": {
-  "tr": "Film: sadece dikey afişi olan filmlerde afiş artık bütün ve yumuşak geçişli görünür; başlıkta yıl eki yok. 197'deki yeni dizi/film ekranları ve bağlantı düzeltmesi dahil.",
-  "en": "Movies: a film with only a portrait poster now shows it whole with a soft fade; no year suffix in the title. Includes 1.0.197's new series/movie screens and connection fix."
+  "tr": "Radyo: slayt artık listedeki fotoğrafların TAMAMINI gösterir (1.898), 700'de başa dönmez. 'Fotoğraf sayısı' ayarında en büyük seçenek 'Tümü'.",
+  "en": "Radio: the slideshow now shows ALL photos of the list (1,898) and no longer restarts after 700. The largest 'photo count' choice is 'All'."
  }
 }
