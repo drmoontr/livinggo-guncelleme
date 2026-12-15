@@ -1,13 +1,13 @@
 {
  "variant": "arm64",
  "package": "com.livinggo.pro.member",
- "versionCode": 200,
- "versionName": "1.0.200-test",
+ "versionCode": 203,
+ "versionName": "1.0.203-test",
  "file": "livinggo-member-universal.apk",
- "size": 14446222,
- "sha256": "92ecfa75096acc8b4cff1edfbb044bd7540bd0424ee7c31827a80600987b60b5",
+ "size": 14445748,
+ "sha256": "2b5747a48ec780c2159ddda6d7b60e3b2e78bc0e3025855ffe319a016d24cce3",
  "notes": {
-  "tr": "Güncelleme artık raw GitHub'ın engelli olduğu ağlarda da dakikalar içinde gelir (GitHub API yedek adresi). Dizi: bölüm görseli olarak dizinin afişi gösterilmez, bölüm numarası gösterilir.",
-  "en": "Updates now arrive within minutes also on networks where raw GitHub is blocked (GitHub API fallback). Series: the series poster is not shown as an episode picture; the episode number is shown instead."
+  "tr": "Ana ekran vitrini film/dizi detayı gibi yenilendi (sarı İzle + Favorilere Ekle; Listem ve sayaç kaldırıldı); puan yıldızları düzgün; resmi olmayan dizi bölümlerinde dizinin afişi görünür",
+  "en": "Home spotlight restyled like the film/series detail (yellow Watch + Add to favourites; My List and counter removed); clean rating stars; episodes without their own picture show the series poster"
  }
 }
