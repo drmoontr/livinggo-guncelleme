@@ -1,13 +1,13 @@
 {
  "variant": "arm64",
  "package": "com.livinggo.pro.member",
- "versionCode": 206,
- "versionName": "1.0.206-test",
+ "versionCode": 214,
+ "versionName": "1.0.214-test",
  "file": "livinggo-member-universal.apk",
- "size": 14447684,
- "sha256": "ea4c1a0e9dc01bb22da94c5f7f0a702db2025b027495cc508f675b0ecd2fe88f",
+ "size": 14456760,
+ "sha256": "ce810a24a49233275f43ac9f2433cf0d9cbdb483bb254be7afec260ca2d71f6a",
  "notes": {
-  "tr": "Giriş: kullanıcı adı ve şifrede tüm harf ve semboller kabul edilir (küçük l dahil); Türkçe harf girilirse uyarı. Ekran saati/tarih/hava durumu varsayılan kapalı, Saat-Hava ayarlarından açılır.",
-  "en": "Login: username and password accept all letters and symbols (including lowercase l); warning for Turkish letters. On-screen clock/date/weather off by default, enable in Clock & Weather settings."
+  "tr": "Dizilerde bölümlere geçiş düzeltildi (Konuşanlar vb.). Film sayfasında › okuyla sonraki filme geçince seçim okta kalır. Saat, tarih, hava durumu ve TV rehberi ayarları tek yerde: Ayarlar > Saat, Hava Durumu ve Rehber. Living Premium ana ekranında vitrin logo hizasından başlar. TV rehberi arka planda daha hafif yüklenir; Fire TV ekran sığdırma iyileştirmeleri.",
+  "en": "Series: moving down to episodes fixed (e.g. Konuşanlar). Film page: after › the focus stays on the arrow. Clock, date, weather and TV guide settings now live in one place: Settings > Clock, Weather and Guide. Living Premium home: spotlight starts at the logo line. TV guide loads more lightly in the background; Fire TV screen-fit improvements."
  }
 }
