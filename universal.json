@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 205,
- "versionName": "1.0.205-test",
+ "versionCode": 206,
+ "versionName": "1.0.206-test",
  "file": "livinggo-member-universal.apk",
- "size": 14445708,
- "sha256": "fb315e172729583cdb116f462dfadfb796a2c92aa70c54b51add8b18332eca2f",
+ "size": 14447684,
+ "sha256": "ea4c1a0e9dc01bb22da94c5f7f0a702db2025b027495cc508f675b0ecd2fe88f",
  "notes": {
-  "tr": "Film detayında önceki/sonraki film düğmeleri, dizilerdeki gibi butonların yanında yuvarlak düğmeler oldu",
-  "en": "Film detail: previous/next film are round buttons beside the action buttons, like the series detail"
+  "tr": "Giriş: kullanıcı adı ve şifrede tüm harf ve semboller kabul edilir (küçük l dahil); Türkçe harf girilirse uyarı. Ekran saati/tarih/hava durumu varsayılan kapalı, Saat-Hava ayarlarından açılır.",
+  "en": "Login: username and password accept all letters and symbols (including lowercase l); warning for Turkish letters. On-screen clock/date/weather off by default, enable in Clock & Weather settings."
  }
 }
