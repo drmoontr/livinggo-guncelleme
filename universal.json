@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 218,
- "versionName": "1.0.218-test",
+ "versionCode": 219,
+ "versionName": "1.0.219-test",
  "file": "livinggo-member-universal.apk",
- "size": 14477212,
- "sha256": "de9164c1fff5b57b581f1c4262a2c46cb82aaf355c9283796513d1ce68fbaa6b",
+ "size": 14477426,
+ "sha256": "df0712c450431fc1a0b2297e50282e67c70f0675d299de58124cc22a6848eafa",
  "notes": {
-  "tr": "Kanal Bilgisi penceresi yeni tasarım (Günlük EPG TV'de tam görünür); Canlı TV yeni görünüm; TV rehberi renkli; Filmler/Diziler arama kutusu daha zarif ve açılışta Tümü seçili.",
-  "en": "Redesigned Channel Info window (Daily EPG fully visible on TV); new Live TV look; colourful TV guide; slimmer search box in Movies/Series, opening on All."
+  "tr": "Canlı yayında Kanal Bilgisi penceresi artık GERİ ve ÇIKIŞ tuşuyla da kapanır; kanal oynamaya devam eder.",
+  "en": "The Channel Info window on live TV now also closes with BACK and EXIT; the channel keeps playing."
  }
 }
