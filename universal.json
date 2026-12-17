@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 217,
- "versionName": "1.0.217-test",
+ "versionCode": 218,
+ "versionName": "1.0.218-test",
  "file": "livinggo-member-universal.apk",
- "size": 14473989,
- "sha256": "bbb2892d78de41dd09b501235a5867a062e63ae2d6963838d7b338e8af8e4fac",
+ "size": 14477212,
+ "sha256": "de9164c1fff5b57b581f1c4262a2c46cb82aaf355c9283796513d1ce68fbaa6b",
  "notes": {
-  "tr": "Ana ekran vitrini: son 3 günde eklenen film/diziler, LivingGO logosu ve önerilenler; film/dizi detayı stilinde, görsel tüm alanı kaplar; slaytlar arası yumuşak geçiş.",
-  "en": "Home spotlight: titles added in the last 3 days, the LivingGO logo and recommendations, in the movie-details style with the image filling the area; smooth fades between slides."
+  "tr": "Kanal Bilgisi penceresi yeni tasarım (Günlük EPG TV'de tam görünür); Canlı TV yeni görünüm; TV rehberi renkli; Filmler/Diziler arama kutusu daha zarif ve açılışta Tümü seçili.",
+  "en": "Redesigned Channel Info window (Daily EPG fully visible on TV); new Live TV look; colourful TV guide; slimmer search box in Movies/Series, opening on All."
  }
 }
