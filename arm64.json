@@ -1,13 +1,13 @@
 {
  "variant": "arm64",
  "package": "com.livinggo.pro.member",
- "versionCode": 219,
- "versionName": "1.0.219-test",
+ "versionCode": 220,
+ "versionName": "1.0.220-test",
  "file": "livinggo-member-universal.apk",
- "size": 14477426,
- "sha256": "df0712c450431fc1a0b2297e50282e67c70f0675d299de58124cc22a6848eafa",
+ "size": 14477518,
+ "sha256": "bc1bf2d84183a4d932f99d9084b74a016b103994de162b1ac022fa2da1c18090",
  "notes": {
-  "tr": "Canlı yayında Kanal Bilgisi penceresi artık GERİ ve ÇIKIŞ tuşuyla da kapanır; kanal oynamaya devam eder.",
-  "en": "The Channel Info window on live TV now also closes with BACK and EXIT; the channel keeps playing."
+  "tr": "Canlı TV'ye girişte \"Tüm kanallar\" seçili ve liste 1. kanaldan başlar; Kategoriler, Kanal Rehberi ve önizleme aynı hizada.",
+  "en": "Live TV now opens on \"All channels\" with the list starting at channel 1; Categories, Channel guide and preview are aligned."
  }
 }
