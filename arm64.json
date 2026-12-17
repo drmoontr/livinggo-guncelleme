@@ -1,13 +1,13 @@
 {
  "variant": "arm64",
  "package": "com.livinggo.pro.member",
- "versionCode": 216,
- "versionName": "1.0.216-test",
+ "versionCode": 217,
+ "versionName": "1.0.217-test",
  "file": "livinggo-member-universal.apk",
- "size": 14473496,
- "sha256": "ed52181401bd9971aa6571115cb3d6594c48029b3e273a79d0fe1aacace5401a",
+ "size": 14473989,
+ "sha256": "bbb2892d78de41dd09b501235a5867a062e63ae2d6963838d7b338e8af8e4fac",
  "notes": {
-  "tr": "Öneriler bölümü yenilendi (çerçevesiz afiş, İzle ile doğrudan oynatma, altın seçim); açılışta imleç Canlı TV'de (Ayarlar > Açılış'tan değiştirilebilir); radyoda kendi kategorileriniz ve isteğe bağlı favoriler; vitrin görseli tam görünür.",
-  "en": "Recommendations refreshed (frameless poster, Watch plays directly, gold selection); the cursor starts on Live TV (change it in Settings > Startup); your own radio categories and optional radio favourites; spotlight image shown in full."
+  "tr": "Ana ekran vitrini: son 3 günde eklenen film/diziler, LivingGO logosu ve önerilenler; film/dizi detayı stilinde, görsel tüm alanı kaplar; slaytlar arası yumuşak geçiş.",
+  "en": "Home spotlight: titles added in the last 3 days, the LivingGO logo and recommendations, in the movie-details style with the image filling the area; smooth fades between slides."
  }
 }
