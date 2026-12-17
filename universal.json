@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 215,
- "versionName": "1.0.215-test",
+ "versionCode": 216,
+ "versionName": "1.0.216-test",
  "file": "livinggo-member-universal.apk",
- "size": 14463794,
- "sha256": "320b1b77517de7a4ccd420ec2034f5ff743421f40e70fbd8dba5a8b55b8897c8",
+ "size": 14473496,
+ "sha256": "ed52181401bd9971aa6571115cb3d6594c48029b3e273a79d0fe1aacace5401a",
  "notes": {
-  "tr": "Living Premium ana ekran yenilendi: sol menü ve içerik tek bütün renk uyumunda, altın vurgular; menü yazıları aynı boyda. Yeni ayar: Ayarlar > Görünüm > Ekran kenarı (TV'niz kenarları kesiyorsa artırın).",
-  "en": "Living Premium home refreshed: menu and content in one harmonious colour scheme with gold accents; menu labels share one size. New setting: Settings > Display > Screen edge (raise it if your TV cuts off the edges)."
+  "tr": "Öneriler bölümü yenilendi (çerçevesiz afiş, İzle ile doğrudan oynatma, altın seçim); açılışta imleç Canlı TV'de (Ayarlar > Açılış'tan değiştirilebilir); radyoda kendi kategorileriniz ve isteğe bağlı favoriler; vitrin görseli tam görünür.",
+  "en": "Recommendations refreshed (frameless poster, Watch plays directly, gold selection); the cursor starts on Live TV (change it in Settings > Startup); your own radio categories and optional radio favourites; spotlight image shown in full."
  }
 }
