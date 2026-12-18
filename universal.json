@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 225,
- "versionName": "1.0.225-test",
+ "versionCode": 226,
+ "versionName": "1.0.226-test",
  "file": "livinggo-member-universal.apk",
- "size": 14486597,
- "sha256": "acc2f6f95153b5b04ad2774bfebc1b6e611979a226ab2d9573f662112be6f029",
+ "size": 14492699,
+ "sha256": "f64f72af02d606b61a7b7e585ba299a8289f9b31b9040f69f4d165511f409c03",
  "notes": {
-  "tr": "Dizi izlerken yeni \"Bölümler\" düğmesi: sezonlar ve bölümler görüntünün üstünde açılır; sağ/sol ile gezin, OK ile izleyin. Eski donanımlı kutularda otomatik hafif mod iyileştirildi.",
-  "en": "New \"Episodes\" button while watching a series: seasons and episodes open over the picture; move with left/right, OK to watch. Automatic light mode improved on boxes with old hardware."
+  "tr": "Afişler artık kararıp kaybolarak değişir (ana ekran, film ve dizi sayfaları). Film bitince aynı kategorideki sıradaki film kendiliğinden başlar; Ayarlar › Oynatıcı › Oynatma'dan kapatılabilir.",
+  "en": "Posters now change by fading through dark (home, film and series pages). When a film ends, the next film of the same category starts by itself; it can be switched off in Settings › Player › Playback."
  }
 }
