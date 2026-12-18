@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 221,
- "versionName": "1.0.221-test",
+ "versionCode": 224,
+ "versionName": "1.0.224-test",
  "file": "livinggo-member-universal.apk",
- "size": 14477738,
- "sha256": "9720901b292a27c30a68da0287f9fde3ff54c9e5ecd2af63827dca5ff73be369",
+ "size": 14478548,
+ "sha256": "67ffbc7f60ef9408fb6b7925c18e1ca8f658c07cc68d5f2110e5614fccc51e83",
  "notes": {
-  "tr": "Radyoda istasyonun üzerinde OK'a basılı tutunca Canlı TV'deki pencere açılır: taşı, adlandır, gizle, sil. Taşırken liste aşağı kayar ve seçili istasyon görünür.",
-  "en": "In Radio, holding OK on a station opens the same window as Live TV: move, rename, hide, delete. While moving, the list scrolls and the selected station stays visible."
+  "tr": "2 GB cihazlarda ana ekran daha akıcı: menüden geri dönüş ve menü gezintisi hızlandı. Otomatik hafif mod artık menü hızını ölçerek cihaza uyum sağlar.",
+  "en": "Smoother home screen on 2 GB devices: faster return from menus and menu navigation. Automatic light mode now measures menu speed and adapts to the device."
  }
 }
