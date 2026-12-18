@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 226,
- "versionName": "1.0.226-test",
+ "versionCode": 227,
+ "versionName": "1.0.227-test",
  "file": "livinggo-member-universal.apk",
- "size": 14492699,
- "sha256": "f64f72af02d606b61a7b7e585ba299a8289f9b31b9040f69f4d165511f409c03",
+ "size": 14514535,
+ "sha256": "7a27a430b7852061d8af97ce3912b5f09305b1e4b388b889f49f56c3d5f590f0",
  "notes": {
-  "tr": "Afişler artık kararıp kaybolarak değişir (ana ekran, film ve dizi sayfaları). Film bitince aynı kategorideki sıradaki film kendiliğinden başlar; Ayarlar › Oynatıcı › Oynatma'dan kapatılabilir.",
-  "en": "Posters now change by fading through dark (home, film and series pages). When a film ends, the next film of the same category starts by itself; it can be switched off in Settings › Player › Playback."
+  "tr": "Yeni: Siteden liste ekle. Giriş ekranındaki düğmeye basın, telefonunuzla QR kodu okutun ya da livingpro.link adresini açın; cihaz kodu ve PIN ile M3U adresinizi cihaza güvenle gönderin.",
+  "en": "New: Add list from website. Press the button on the sign-in screen, scan the QR code with your phone or open livingpro.link, then send your M3U address to the device safely with the device code and PIN."
  }
 }
