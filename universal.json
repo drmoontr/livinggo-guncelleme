@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 220,
- "versionName": "1.0.220-test",
+ "versionCode": 221,
+ "versionName": "1.0.221-test",
  "file": "livinggo-member-universal.apk",
- "size": 14477518,
- "sha256": "bc1bf2d84183a4d932f99d9084b74a016b103994de162b1ac022fa2da1c18090",
+ "size": 14477738,
+ "sha256": "9720901b292a27c30a68da0287f9fde3ff54c9e5ecd2af63827dca5ff73be369",
  "notes": {
-  "tr": "Canlı TV'ye girişte \"Tüm kanallar\" seçili ve liste 1. kanaldan başlar; Kategoriler, Kanal Rehberi ve önizleme aynı hizada.",
-  "en": "Live TV now opens on \"All channels\" with the list starting at channel 1; Categories, Channel guide and preview are aligned."
+  "tr": "Radyoda istasyonun üzerinde OK'a basılı tutunca Canlı TV'deki pencere açılır: taşı, adlandır, gizle, sil. Taşırken liste aşağı kayar ve seçili istasyon görünür.",
+  "en": "In Radio, holding OK on a station opens the same window as Live TV: move, rename, hide, delete. While moving, the list scrolls and the selected station stays visible."
  }
 }
