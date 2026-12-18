@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 224,
- "versionName": "1.0.224-test",
+ "versionCode": 225,
+ "versionName": "1.0.225-test",
  "file": "livinggo-member-universal.apk",
- "size": 14478548,
- "sha256": "67ffbc7f60ef9408fb6b7925c18e1ca8f658c07cc68d5f2110e5614fccc51e83",
+ "size": 14486597,
+ "sha256": "acc2f6f95153b5b04ad2774bfebc1b6e611979a226ab2d9573f662112be6f029",
  "notes": {
-  "tr": "2 GB cihazlarda ana ekran daha akıcı: menüden geri dönüş ve menü gezintisi hızlandı. Otomatik hafif mod artık menü hızını ölçerek cihaza uyum sağlar.",
-  "en": "Smoother home screen on 2 GB devices: faster return from menus and menu navigation. Automatic light mode now measures menu speed and adapts to the device."
+  "tr": "Dizi izlerken yeni \"Bölümler\" düğmesi: sezonlar ve bölümler görüntünün üstünde açılır; sağ/sol ile gezin, OK ile izleyin. Eski donanımlı kutularda otomatik hafif mod iyileştirildi.",
+  "en": "New \"Episodes\" button while watching a series: seasons and episodes open over the picture; move with left/right, OK to watch. Automatic light mode improved on boxes with old hardware."
  }
 }
