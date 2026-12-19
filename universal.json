@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 227,
- "versionName": "1.0.227-test",
+ "versionCode": 228,
+ "versionName": "1.0.228-test",
  "file": "livinggo-member-universal.apk",
- "size": 14514535,
- "sha256": "7a27a430b7852061d8af97ce3912b5f09305b1e4b388b889f49f56c3d5f590f0",
+ "size": 14523193,
+ "sha256": "933f329304bb8044b31b51b85f6eccc6482ebaf4cc54e77df1cdb34a89c00ae7",
  "notes": {
-  "tr": "Yeni: Siteden liste ekle. Giriş ekranındaki düğmeye basın, telefonunuzla QR kodu okutun ya da livingpro.link adresini açın; cihaz kodu ve PIN ile M3U adresinizi cihaza güvenle gönderin.",
-  "en": "New: Add list from website. Press the button on the sign-in screen, scan the QR code with your phone or open livingpro.link, then send your M3U address to the device safely with the device code and PIN."
+  "tr": "Yeni: Siteden liste eklemede tek 8 haneli cihaz kodu (ayrı PIN yok); liste gelince uygulama doğrudan açılır. Filmler, Diziler ve kategorilerde de taşıma: öğenin üzerinde OK tuşunu 3 saniye basılı tutun, Taşı'yı seçin, OK ile alın, yön tuşlarıyla taşıyın, OK ile bırakın, GERİ ile kaydedin. Kaydedilen sıra artık hemen görünür.",
+  "en": "New: one 8-character device code for \"Add list from website\" (no separate PIN); the app opens straight away when the list arrives. Moving now also works in Movies, Series and categories: hold OK for 3 seconds, choose Move, OK picks up, arrows carry, OK puts down, BACK saves. A saved order now shows at once."
  }
 }
