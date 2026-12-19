@@ -1,13 +1,13 @@
 {
  "variant": "arm64",
  "package": "com.livinggo.pro.member",
- "versionCode": 229,
- "versionName": "1.0.229-test",
+ "versionCode": 230,
+ "versionName": "1.0.230-test",
  "file": "livinggo-member-universal.apk",
- "size": 14524960,
- "sha256": "1a0b8e62cb2c6593699c51686b882d7c35499c583cb3a2c3627a138f7bafc767",
+ "size": 14524465,
+ "sha256": "1073feb06edf31c3510b2c2b01fdd1921629399d6483fd7a6fcdc3027c665b18",
  "notes": {
-  "tr": "Düzeltme: kanal listesinde en alttaki satır artık tam görünür; taşıma sırasında kumandayla listenin altına inilir (Canlı TV ve Radyo). Radyoda \"Kanalı taşı\" seçilince taşıma açık kalır: OK ile alın, yukarı/aşağı taşıyın, OK ile bırakın, GERİ ile kaydedin. Gizlemeden önce onay sorulur. Film ve dizilerde taşıma çubuğu açıkken afişler ekrana sığar.",
-  "en": "Fix: the bottom row of the channel list is now fully visible, and the remote can go below it while moving (Live TV and Radio). In Radio, \"Move channel\" stays on: OK picks up, up/down carries, OK puts down, BACK saves. Hiding asks first. In Movies and Series the posters fit while the move bar is shown."
+  "tr": "Düzeltme: \"Kanalı taşı\" artık bütün listelerde (Tüm kanallar, Favoriler, kategoriler, Radyo) açık kalır. Bir kanalı bıraktıktan sonra sıradaki kanalda OK yine kanalı alır, yayını açmaz. Taşıma yalnız GERİ ya da EXIT ile biter ve kaydetme onayı sorulur.",
+  "en": "Fix: \"Move channel\" now stays on in every list (All channels, Favourites, categories, Radio). After you put a channel down, OK on the next channel picks it up instead of playing it. Moving ends only with BACK or EXIT, which asks to save."
  }
 }
