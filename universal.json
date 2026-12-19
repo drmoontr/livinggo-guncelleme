@@ -1,13 +1,13 @@
 {
  "variant": "universal",
  "package": "com.livinggo.pro.member",
- "versionCode": 228,
- "versionName": "1.0.228-test",
+ "versionCode": 229,
+ "versionName": "1.0.229-test",
  "file": "livinggo-member-universal.apk",
- "size": 14523193,
- "sha256": "933f329304bb8044b31b51b85f6eccc6482ebaf4cc54e77df1cdb34a89c00ae7",
+ "size": 14524960,
+ "sha256": "1a0b8e62cb2c6593699c51686b882d7c35499c583cb3a2c3627a138f7bafc767",
  "notes": {
-  "tr": "Yeni: Siteden liste eklemede tek 8 haneli cihaz kodu (ayrı PIN yok); liste gelince uygulama doğrudan açılır. Filmler, Diziler ve kategorilerde de taşıma: öğenin üzerinde OK tuşunu 3 saniye basılı tutun, Taşı'yı seçin, OK ile alın, yön tuşlarıyla taşıyın, OK ile bırakın, GERİ ile kaydedin. Kaydedilen sıra artık hemen görünür.",
-  "en": "New: one 8-character device code for \"Add list from website\" (no separate PIN); the app opens straight away when the list arrives. Moving now also works in Movies, Series and categories: hold OK for 3 seconds, choose Move, OK picks up, arrows carry, OK puts down, BACK saves. A saved order now shows at once."
+  "tr": "Düzeltme: kanal listesinde en alttaki satır artık tam görünür; taşıma sırasında kumandayla listenin altına inilir (Canlı TV ve Radyo). Radyoda \"Kanalı taşı\" seçilince taşıma açık kalır: OK ile alın, yukarı/aşağı taşıyın, OK ile bırakın, GERİ ile kaydedin. Gizlemeden önce onay sorulur. Film ve dizilerde taşıma çubuğu açıkken afişler ekrana sığar.",
+  "en": "Fix: the bottom row of the channel list is now fully visible, and the remote can go below it while moving (Live TV and Radio). In Radio, \"Move channel\" stays on: OK picks up, up/down carries, OK puts down, BACK saves. Hiding asks first. In Movies and Series the posters fit while the move bar is shown."
  }
 }
