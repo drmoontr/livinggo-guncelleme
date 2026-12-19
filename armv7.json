@@ -1,13 +1,13 @@
 {
  "variant": "armv7",
  "package": "com.livinggo.pro.member",
- "versionCode": 230,
- "versionName": "1.0.230-test",
+ "versionCode": 233,
+ "versionName": "1.0.233-test",
  "file": "livinggo-member-universal.apk",
- "size": 14524465,
- "sha256": "1073feb06edf31c3510b2c2b01fdd1921629399d6483fd7a6fcdc3027c665b18",
+ "size": 14524718,
+ "sha256": "ce07d75e6c9136aacf9b323e87cef7cb1c62889c1e3653752eaa48884eef6cef",
  "notes": {
-  "tr": "Düzeltme: \"Kanalı taşı\" artık bütün listelerde (Tüm kanallar, Favoriler, kategoriler, Radyo) açık kalır. Bir kanalı bıraktıktan sonra sıradaki kanalda OK yine kanalı alır, yayını açmaz. Taşıma yalnız GERİ ya da EXIT ile biter ve kaydetme onayı sorulur.",
-  "en": "Fix: \"Move channel\" now stays on in every list (All channels, Favourites, categories, Radio). After you put a channel down, OK on the next channel picks it up instead of playing it. Moving ends only with BACK or EXIT, which asks to save."
+  "tr": "Düzeltme: \"Çıkış yap\" artık kullanıcı adı ve şifreyi silmez; giriş ekranı dolu açılır. Yeni bir sunucu adresi eklendi (girişte ve siteden liste eklemede).",
+  "en": "Fix: \"Sign out\" no longer deletes the username and password; the sign-in screen opens filled in. A new server address was added (for sign-in and for adding a list from the website)."
  }
 }
