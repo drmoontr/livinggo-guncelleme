@@ -1,13 +1,13 @@
 {
  "variant": "armv7",
  "package": "com.livinggo.pro.member",
- "versionCode": 220,
- "versionName": "1.0.220-test",
+ "versionCode": 228,
+ "versionName": "1.0.228-test",
  "file": "livinggo-member-universal.apk",
- "size": 14477518,
- "sha256": "bc1bf2d84183a4d932f99d9084b74a016b103994de162b1ac022fa2da1c18090",
+ "size": 14523193,
+ "sha256": "933f329304bb8044b31b51b85f6eccc6482ebaf4cc54e77df1cdb34a89c00ae7",
  "notes": {
-  "tr": "Canlı TV'ye girişte \"Tüm kanallar\" seçili ve liste 1. kanaldan başlar; Kategoriler, Kanal Rehberi ve önizleme aynı hizada.",
-  "en": "Live TV now opens on \"All channels\" with the list starting at channel 1; Categories, Channel guide and preview are aligned."
+  "tr": "Yeni: Siteden liste eklemede tek 8 haneli cihaz kodu (ayrı PIN yok); liste gelince uygulama doğrudan açılır. Filmler, Diziler ve kategorilerde de taşıma: öğenin üzerinde OK tuşunu 3 saniye basılı tutun, Taşı'yı seçin, OK ile alın, yön tuşlarıyla taşıyın, OK ile bırakın, GERİ ile kaydedin. Kaydedilen sıra artık hemen görünür.",
+  "en": "New: one 8-character device code for \"Add list from website\" (no separate PIN); the app opens straight away when the list arrives. Moving now also works in Movies, Series and categories: hold OK for 3 seconds, choose Move, OK picks up, arrows carry, OK puts down, BACK saves. A saved order now shows at once."
  }
 }
