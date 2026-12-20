@@ -1,13 +1,13 @@
 {
- "variant": "armv7",
- "package": "com.livinggo.pro.member",
- "versionCode": 233,
- "versionName": "1.0.233-test",
- "file": "livinggo-member-universal.apk",
- "size": 14524718,
- "sha256": "ce07d75e6c9136aacf9b323e87cef7cb1c62889c1e3653752eaa48884eef6cef",
- "notes": {
-  "tr": "Düzeltme: \"Çıkış yap\" artık kullanıcı adı ve şifreyi silmez; giriş ekranı dolu açılır. Yeni bir sunucu adresi eklendi (girişte ve siteden liste eklemede).",
-  "en": "Fix: \"Sign out\" no longer deletes the username and password; the sign-in screen opens filled in. A new server address was added (for sign-in and for adding a list from the website)."
- }
+  "variant": "armv7",
+  "package": "com.livinggo.pro.member",
+  "versionCode": 235,
+  "versionName": "1.0.235-test",
+  "file": "livinggo-member-universal.apk",
+  "size": 14526479,
+  "sha256": "d949b6190bb28149b3c3ae2ec457d05548343cf135077e7c165204283ccd4a5d",
+  "notes": {
+    "tr": "Düzeltme: eşleştirme (siteden liste ekle) ekranındaki 8 haneli cihaz kodunun son karakteri artık kesilmiyor; kod tam görünüyor.",
+    "en": "Fix: the last character of the 8-character device code on the pairing screen is no longer cut off; the full code is shown."
+  }
 }
