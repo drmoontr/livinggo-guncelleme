@@ -1,13 +1,13 @@
 {
- "variant": "universal",
- "package": "com.livinggo.pro.member",
- "versionCode": 233,
- "versionName": "1.0.233-test",
- "file": "livinggo-member-universal.apk",
- "size": 14524718,
- "sha256": "ce07d75e6c9136aacf9b323e87cef7cb1c62889c1e3653752eaa48884eef6cef",
- "notes": {
-  "tr": "Düzeltme: \"Çıkış yap\" artık kullanıcı adı ve şifreyi silmez; giriş ekranı dolu açılır. Yeni bir sunucu adresi eklendi (girişte ve siteden liste eklemede).",
-  "en": "Fix: \"Sign out\" no longer deletes the username and password; the sign-in screen opens filled in. A new server address was added (for sign-in and for adding a list from the website)."
- }
+  "variant": "universal",
+  "package": "com.livinggo.pro.member",
+  "versionCode": 234,
+  "versionName": "1.0.234-test",
+  "file": "livinggo-member-universal.apk",
+  "size": 14522978,
+  "sha256": "ef7f78856925dc7b93b0bdb1347da274694fb9a640e86b9b2f8a28c9c4a3855c",
+  "notes": {
+    "tr": "Düzeltme: bazı kanallarda çıkan \"ses formatı (MP2/AC3/DTS) desteklenmiyor\" uyarısı artık gösterilmiyor; video kesintisiz oynar.",
+    "en": "Fix: the \"audio format (MP2/AC3/DTS) not supported\" notice shown on some channels is no longer displayed; video plays without interruption."
+  }
 }
