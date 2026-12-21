@@ -1,13 +1,13 @@
 {
   "variant": "armv7",
   "package": "com.livinggo.pro.member",
-  "versionCode": 235,
-  "versionName": "1.0.235-test",
+  "versionCode": 236,
+  "versionName": "1.0.236-test",
   "file": "livinggo-member-universal.apk",
-  "size": 14526479,
-  "sha256": "d949b6190bb28149b3c3ae2ec457d05548343cf135077e7c165204283ccd4a5d",
+  "size": 14526651,
+  "sha256": "fd1c05accacb7d40b67516bf3dba2935c08195e9e9d5e39055a642def9927899",
   "notes": {
-    "tr": "Düzeltme: eşleştirme (siteden liste ekle) ekranındaki 8 haneli cihaz kodunun son karakteri artık kesilmiyor; kod tam görünüyor.",
-    "en": "Fix: the last character of the 8-character device code on the pairing screen is no longer cut off; the full code is shown."
+    "tr": "Düzeltme: bazı cihazlarda uygulamadan çıkıp tekrar girince kaydedilen şifre siliniyordu (cihazın güvenlik anahtarı sıfırlanınca). Artık şifre cihazda kalıcı saklanıyor; bir kez giriş yapınca tekrar kullanıcı adı/şifre girmeniz gerekmez.",
+    "en": "Fix: on some devices the saved password was cleared after logging out and back in (when the device keystore reset). The password is now stored reliably on the device, so you don't need to re-enter your username/password after logging in once."
   }
 }
