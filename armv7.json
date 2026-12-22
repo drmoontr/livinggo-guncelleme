@@ -1,13 +1,13 @@
 {
   "variant": "armv7",
   "package": "com.livinggo.pro.member",
-  "versionCode": 239,
-  "versionName": "1.0.239-test",
+  "versionCode": 240,
+  "versionName": "1.0.240-test",
   "file": "livinggo-member-universal.apk",
-  "size": 14524469,
-  "sha256": "fac7a2a90fa05c9e21aaeb9bb19a69e5514d732cf091fee442af383451b87674",
+  "size": 14524704,
+  "sha256": "51b84b553d3a7f94effd7b322010d9fee685c9deed7367d866a812703877702e",
   "notes": {
-    "tr": "Giriş ve oturum kararlılığı iyileştirildi; kanal logoları güncellendi.",
-    "en": "Improved login and session stability; updated channel logos."
+    "tr": "MP2/AC3/DTS sesli bazı kanalların cihazın kendi oynatıcısına düşüp sessiz kalması veya açılmaması giderildi; bu kanallar artık ExoPlayer+FFmpeg ile oynatılıyor.",
+    "en": "Fixed some channels with MP2/AC3/DTS audio falling back to the device's own player and playing silently or not opening; they now play via ExoPlayer+FFmpeg."
   }
 }
