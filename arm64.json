@@ -1,13 +1,13 @@
 {
   "variant": "arm64",
   "package": "com.livinggo.pro.member",
-  "versionCode": 238,
-  "versionName": "1.0.238-test",
+  "versionCode": 239,
+  "versionName": "1.0.239-test",
   "file": "livinggo-member-universal.apk",
-  "size": 14527228,
-  "sha256": "572b076cb166ae80f5c001c1f504af3c183c82e5a670f17d855675a9e991a23e",
+  "size": 14524469,
+  "sha256": "fac7a2a90fa05c9e21aaeb9bb19a69e5514d732cf091fee442af383451b87674",
   "notes": {
-    "tr": "EPG rehberi güncellendi: TABii, BBC First, BBC Earth, Eurosport 1/2, Discovery ID, Nat Geo Wild, Disney Junior, Baby TV, HT Spor, beIN Series 1/2, tabii Spor, Dream TV, Kral Pop ve daha birçok kanalda program rehberi (yayın akışı) artık otomatik görünüyor.",
-    "en": "EPG guide updated: program schedules now appear automatically for more channels including TABii, BBC First, BBC Earth, Eurosport 1/2, Discovery ID, Nat Geo Wild, Disney Junior, Baby TV, HT Spor, beIN Series 1/2, tabii Spor, Dream TV, Kral Pop and many more."
+    "tr": "Giriş ve oturum kararlılığı iyileştirildi; kanal logoları güncellendi.",
+    "en": "Improved login and session stability; updated channel logos."
   }
 }
