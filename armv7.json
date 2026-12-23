@@ -1,13 +1,13 @@
 {
   "variant": "armv7",
   "package": "com.livinggo.pro.member",
-  "versionCode": 242,
-  "versionName": "1.0.242-test",
+  "versionCode": 243,
+  "versionName": "1.0.243-test",
   "file": "livinggo-member-universal.apk",
-  "size": 14524876,
-  "sha256": "f565d48654421361e882055c684e060b5098ab3be1390f5d5a2b913cb6a38f98",
+  "size": 14525016,
+  "sha256": "9db9d2b2504f1763dde2e9eab3486359df291dcecd4485b385714df6acd4b85f",
   "notes": {
-    "tr": "Bazı kanallardaki görüntü (yeşil ekran) sorunu ve MP2/AC3/DTS sesli kanallar düzeltildi; küçük arayüz iyileştirmeleri.",
-    "en": "Fixed a video (green screen) issue on some channels and channels with MP2/AC3/DTS audio; minor interface improvements."
+    "tr": "Uzaktan liste gönderme (web sitesinden cihaza M3U/Xtream) tüm sunucularımız için çalışır hale getirildi; küçük iyileştirmeler.",
+    "en": "Remote list sending (website to device, M3U/Xtream) now works for all our servers; minor improvements."
   }
 }
