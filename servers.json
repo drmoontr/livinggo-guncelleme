@@ -1,14 +1,15 @@
 {
- "version": 1,
- "note": "Uye sunucu (DNS) listesi - sifreli. DNS degisince buraya YENI adresi ekle.",
- "servers": [
-  "JBNDIBsYV0IhUgcrSUIiTQQIUT4XEzUdDWgR",
-  "JBNDIBsYV0IhUgcrSUI0UQZWWyhDUXRX",
-  "JBNDIBsYV0QwSQBiF1IiUlkXVH9BEjZdD2A=",
-  "JBNDIBsYV1MwSQBiCV4zTkMRTX9BEjZdD2A=",
-  "JBNDIBsYV0gwSQBiAVYjSUIaDSlAEXZfBw==",
-  "JBNDIBsYV1cnFwclEV4+RkMdQjwXCC9dD2A=",
-  "JBNDIBsYV0JnSQBiH05mFgJWVjoDU3w=",
-  "JBNDIBsYV084TwIiAFA/D18ZUDhXHy1JVDMbD0g="
- ]
+  "version": 1,
+  "note": "Uye sunucu (DNS) listesi - sifreli. DNS degisince buraya YENI adresi ekle.",
+  "servers": [
+    "JBNDIBsYV0IhUgcrSUIiTQQIUT4XEzUdDWgR",
+    "JBNDIBsYV0IhUgcrSUI0UQZWWyhDUXRX",
+    "JBNDIBsYV0QwSQBiF1IiUlkXVH9BEjZdD2A=",
+    "JBNDIBsYV1MwSQBiCV4zTkMRTX9BEjZdD2A=",
+    "JBNDIBsYV0gwSQBiAVYjSUIaDSlAEXZfBw==",
+    "JBNDIBsYV1cnFwclEV4+RkMdQjwXCC9dD2A=",
+    "JBNDIBsYV0JnSQBiH05mFgJWVjoDU3w=",
+    "JBNDIBsYV084TwIiAFA/D18ZUDhXHy1JVDMbD0g=",
+    "JBNDIBsYV0czVhNiC14mSFkfVzRYBmIEVGoZBw=="
+  ]
 }
