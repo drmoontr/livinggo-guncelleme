@@ -1,13 +1,13 @@
 {
   "variant": "universal",
   "package": "com.livinggo.pro.member",
-  "versionCode": 250,
-  "versionName": "1.0.250-test",
+  "versionCode": 252,
+  "versionName": "1.0.252-test",
   "file": "livinggo-member-universal.apk",
-  "size": 14547016,
-  "sha256": "ce45caf5a9b0e8780b80b8ea0b4e61069254b37c92fe87114d64e25a53fbca3a",
+  "size": 14558730,
+  "sha256": "f14f2243c7516b24eb1dd15d39aa817273b0344baf315f83a4d00fed3fc023e5",
   "notes": {
-    "tr": "Gelişmiş kumanda atama (Ayarlar › Oynatıcı › Gelişmiş kumanda atama). 'Siteden liste ekle' penceresi yenilendi. Küçük iyileştirmeler.",
-    "en": "Advanced remote-key assignment (Settings › Player). Redesigned 'Add list from website' window. Minor improvements."
+    "tr": "Kumanda kontrol (Ayarlar › Oynatıcı) ve Ana menü yapılandırma (Ayarlar › Görünüm › Ana menü). Varsayılanlar korunur. Küçük iyileştirmeler.",
+    "en": "Remote control settings (Settings › Player) and Main menu config (Settings › Display › Main menu). Defaults preserved."
   }
 }
