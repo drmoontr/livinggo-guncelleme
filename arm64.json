@@ -1,13 +1,13 @@
 {
   "variant": "arm64",
   "package": "com.livinggo.pro.member",
-  "versionCode": 244,
-  "versionName": "1.0.244-test",
+  "versionCode": 246,
+  "versionName": "1.0.246-test",
   "file": "livinggo-member-universal.apk",
-  "size": 14524999,
-  "sha256": "de0b8b5a3410fd66768f8e6066d9c6fd60fe2123a6929ddd50fe253b83f853d2",
+  "size": 14524786,
+  "sha256": "5ebd77202d3b93f93157b4eeae08b457ffedc1774aaf6110677f22537e1171f8",
   "notes": {
-    "tr": "Uzaktan liste ekle ekranında cihaz kodu artık ekrana tam ve eksiksiz sığıyor (son karakter kırpılması giderildi).",
-    "en": "On the add-list-from-website screen, the device code now fits fully on screen (last-character clipping fixed)."
+    "tr": "Canlı TV kanal listesi: OK ile yalnızca liste (referans boyut), sol ok ile liste+kategori birlikte; program adı sığmazsa kayan yazı.",
+    "en": "Live TV channel list: OK shows the list only (reference size), left arrow shows list + categories together; programme name scrolls if it doesn't fit."
   }
 }
