@@ -1,13 +1,13 @@
 {
   "variant": "arm64",
   "package": "com.livinggo.pro.member",
-  "versionCode": 243,
-  "versionName": "1.0.243-test",
+  "versionCode": 244,
+  "versionName": "1.0.244-test",
   "file": "livinggo-member-universal.apk",
-  "size": 14525016,
-  "sha256": "9db9d2b2504f1763dde2e9eab3486359df291dcecd4485b385714df6acd4b85f",
+  "size": 14524999,
+  "sha256": "de0b8b5a3410fd66768f8e6066d9c6fd60fe2123a6929ddd50fe253b83f853d2",
   "notes": {
-    "tr": "Uzaktan liste gönderme (web sitesinden cihaza M3U/Xtream) tüm sunucularımız için çalışır hale getirildi; küçük iyileştirmeler.",
-    "en": "Remote list sending (website to device, M3U/Xtream) now works for all our servers; minor improvements."
+    "tr": "Uzaktan liste ekle ekranında cihaz kodu artık ekrana tam ve eksiksiz sığıyor (son karakter kırpılması giderildi).",
+    "en": "On the add-list-from-website screen, the device code now fits fully on screen (last-character clipping fixed)."
   }
 }
