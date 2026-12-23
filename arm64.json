@@ -1,13 +1,13 @@
 {
   "variant": "arm64",
   "package": "com.livinggo.pro.member",
-  "versionCode": 241,
-  "versionName": "1.0.241-test",
+  "versionCode": 242,
+  "versionName": "1.0.242-test",
   "file": "livinggo-member-universal.apk",
-  "size": 14524635,
-  "sha256": "999cbe736b36b17f2fd30d2589108769ff0e7037afccb01269dc198a5e274ad4",
+  "size": 14524876,
+  "sha256": "f565d48654421361e882055c684e060b5098ab3be1390f5d5a2b913cb6a38f98",
   "notes": {
-    "tr": "Bazı kanallardaki görüntü (yeşil ekran) sorunu giderildi; MP2/AC3/DTS sesli kanallar düzgün açılıp ses+görüntü veriyor.",
-    "en": "Fixed a video (green screen) problem on some channels; channels with MP2/AC3/DTS audio now open correctly with sound and picture."
+    "tr": "Bazı kanallardaki görüntü (yeşil ekran) sorunu ve MP2/AC3/DTS sesli kanallar düzeltildi; küçük arayüz iyileştirmeleri.",
+    "en": "Fixed a video (green screen) issue on some channels and channels with MP2/AC3/DTS audio; minor interface improvements."
   }
 }
