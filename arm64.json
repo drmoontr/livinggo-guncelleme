@@ -1,13 +1,13 @@
 {
   "variant": "arm64",
   "package": "com.livinggo.pro.member",
-  "versionCode": 247,
-  "versionName": "1.0.247-test",
+  "versionCode": 248,
+  "versionName": "1.0.248-test",
   "file": "livinggo-member-universal.apk",
-  "size": 14525195,
-  "sha256": "24ed2e5dafcde532805e6935fea30314031ff79f2cdb767ea89634db122e4211",
+  "size": 14529236,
+  "sha256": "d55f0f2e80b2dc35f0faed0ed09ad057f215f772263b413a8900fb937396b976",
   "notes": {
-    "tr": "Uzaktan liste (web sitesinden cihaza) için ek sunucu desteği ve küçük iyileştirmeler.",
-    "en": "Additional server support for remote list (website to device) and minor improvements."
+    "tr": "Kanal listesinde kanal düzenleme: uzun bas → favori, yeniden adlandır, gizle, sil, başlangıç kanalı, EPG. Küçük iyileştirmeler.",
+    "en": "Channel editing from the channel list: long-press → favorite, rename, hide, delete, start channel, EPG. Minor improvements."
   }
 }
