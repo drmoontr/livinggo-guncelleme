@@ -1,13 +1,13 @@
 {
   "variant": "arm64",
   "package": "com.livinggo.pro.member",
-  "versionCode": 252,
-  "versionName": "1.0.252-test",
+  "versionCode": 256,
+  "versionName": "1.0.256-test",
   "file": "livinggo-member-universal.apk",
-  "size": 14558730,
-  "sha256": "f14f2243c7516b24eb1dd15d39aa817273b0344baf315f83a4d00fed3fc023e5",
+  "size": 14580633,
+  "sha256": "b4ea92061a7e596106b829e592034ab1edd725ea4ccd2005102cbf3b1a5c6321",
   "notes": {
-    "tr": "Kumanda kontrol (Ayarlar › Oynatıcı) ve Ana menü yapılandırma (Ayarlar › Görünüm › Ana menü). Varsayılanlar korunur. Küçük iyileştirmeler.",
-    "en": "Remote control settings (Settings › Player) and Main menu config (Settings › Display › Main menu). Defaults preserved."
+    "tr": "Radyo arka planı artık üçlü seçim: Resim (varsayılan), Video veya Ekolayzer — Ayarlar › Radyo'dan seç. Video artık 2GB cihazlarda da oynar; bellek fotoğraf tarafından boşaltıldığı için oynatıcı, ses ve buffer ayarlarına dokunulmadı. Varsayılanlar korunur.",
+    "en": "Radio background is now a three-way choice: Photo (default), Video or Equalizer — pick one in Settings › Radio. Video now plays on 2GB devices too; memory is freed on the photo side so the player, audio and buffer are untouched. Defaults preserved."
   }
 }
