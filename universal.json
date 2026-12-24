@@ -1,13 +1,13 @@
 {
   "variant": "universal",
   "package": "com.livinggo.pro.member",
-  "versionCode": 252,
-  "versionName": "1.0.252-test",
+  "versionCode": 253,
+  "versionName": "1.0.253-test",
   "file": "livinggo-member-universal.apk",
-  "size": 14558730,
-  "sha256": "f14f2243c7516b24eb1dd15d39aa817273b0344baf315f83a4d00fed3fc023e5",
+  "size": 14580089,
+  "sha256": "86aeeba7b5eb1a2a296b8852afedf985c57ee0dcea2ad0c7daa13d2707156c9a",
   "notes": {
-    "tr": "Kumanda kontrol (Ayarlar › Oynatıcı) ve Ana menü yapılandırma (Ayarlar › Görünüm › Ana menü). Varsayılanlar korunur. Küçük iyileştirmeler.",
-    "en": "Remote control settings (Settings › Player) and Main menu config (Settings › Display › Main menu). Defaults preserved."
+    "tr": "Yerel ağdan (Wi-Fi) liste gönderme: telefon/tablet/PC tarayıcıdan üye adresini girişe aktarın. Radyo ekranına yeni görsel sahneler. Varsayılanlar korunur.",
+    "en": "Send your list over the local network (Wi-Fi) from a phone, tablet or PC. New visual scenes on the radio screen. Defaults preserved."
   }
 }
