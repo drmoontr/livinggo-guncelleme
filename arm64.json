@@ -1,13 +1,13 @@
 {
   "variant": "arm64",
   "package": "com.livinggo.pro.member",
-  "versionCode": 256,
-  "versionName": "1.0.256-test",
+  "versionCode": 258,
+  "versionName": "1.0.258-test",
   "file": "livinggo-member-universal.apk",
-  "size": 14580633,
-  "sha256": "b4ea92061a7e596106b829e592034ab1edd725ea4ccd2005102cbf3b1a5c6321",
+  "size": 14580905,
+  "sha256": "da03e8331c8874b91eca48c028f248178dcdd38da794be3926e2965717763486",
   "notes": {
-    "tr": "Radyo arka planı artık üçlü seçim: Resim (varsayılan), Video veya Ekolayzer — Ayarlar › Radyo'dan seç. Video artık 2GB cihazlarda da oynar; bellek fotoğraf tarafından boşaltıldığı için oynatıcı, ses ve buffer ayarlarına dokunulmadı. Varsayılanlar korunur.",
-    "en": "Radio background is now a three-way choice: Photo (default), Video or Equalizer — pick one in Settings › Radio. Video now plays on 2GB devices too; memory is freed on the photo side so the player, audio and buffer are untouched. Defaults preserved."
+    "tr": "Şifre artık her açılışta sorulmaz — giriş kalıcı (Fire TV, ucuz kutu, eski/yeni Android dahil tüm cihazlarda). Kanal listesinde SOL/SAĞ tuşuyla kategori değiştirme (pencere açılmadan): başlık, sayaç ve kanallar anında güncellenir. Küçük arayüz sadeleştirmesi. Varsayılanlar korunur.",
+    "en": "Your login now stays saved — no more re-entering the password every launch (fixed on all devices incl. Fire TV, cheap boxes, old/new Android). In the channel list press LEFT/RIGHT to switch category in place (no popup): title, counter and channels update instantly. Minor UI cleanup. Defaults preserved."
   }
 }
