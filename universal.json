@@ -1,13 +1,13 @@
 {
   "variant": "universal",
   "package": "com.livinggo.pro.member",
-  "versionCode": 253,
-  "versionName": "1.0.253-test",
+  "versionCode": 255,
+  "versionName": "1.0.255-test",
   "file": "livinggo-member-universal.apk",
-  "size": 14580089,
-  "sha256": "86aeeba7b5eb1a2a296b8852afedf985c57ee0dcea2ad0c7daa13d2707156c9a",
+  "size": 14579395,
+  "sha256": "49620d1f92037e16ad2962bf144cf573de2490b1875bda94022f0d105ba9653a",
   "notes": {
-    "tr": "Yerel ağdan (Wi-Fi) liste gönderme: telefon/tablet/PC tarayıcıdan üye adresini girişe aktarın. Radyo ekranına yeni görsel sahneler. Varsayılanlar korunur.",
-    "en": "Send your list over the local network (Wi-Fi) from a phone, tablet or PC. New visual scenes on the radio screen. Defaults preserved."
+    "tr": "Radyo arka planı 1080p ile sınırlandı (zayıf cihazlarda akıcılık; 4K donması giderildi). Video ve fotoğraf artık harmanlanmaz — Ayarlar › Radyo'dan seç: istersen video, istersen fotoğraf. Varsayılanlar korunur.",
+    "en": "Radio background capped at 1080p for smoother playback on low-end devices (fixes 4K stutter). Video and photos are no longer blended — pick one in Settings › Radio. Defaults preserved."
   }
 }
