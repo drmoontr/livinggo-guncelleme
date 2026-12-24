@@ -1,13 +1,13 @@
 {
   "variant": "armv7",
   "package": "com.livinggo.pro.member",
-  "versionCode": 258,
-  "versionName": "1.0.258-test",
+  "versionCode": 263,
+  "versionName": "1.0.263-test",
   "file": "livinggo-member-universal.apk",
-  "size": 14580905,
-  "sha256": "da03e8331c8874b91eca48c028f248178dcdd38da794be3926e2965717763486",
+  "size": 14583491,
+  "sha256": "689a9d4000b0d58086184ce43c72d469b8bc6cd35e2737d1326dee13a3b0d5a4",
   "notes": {
-    "tr": "Şifre artık her açılışta sorulmaz — giriş kalıcı (Fire TV, ucuz kutu, eski/yeni Android dahil tüm cihazlarda). Kanal listesinde SOL/SAĞ tuşuyla kategori değiştirme (pencere açılmadan): başlık, sayaç ve kanallar anında güncellenir. Küçük arayüz sadeleştirmesi. Varsayılanlar korunur.",
-    "en": "Your login now stays saved — no more re-entering the password every launch (fixed on all devices incl. Fire TV, cheap boxes, old/new Android). In the channel list press LEFT/RIGHT to switch category in place (no popup): title, counter and channels update instantly. Minor UI cleanup. Defaults preserved."
+    "tr": "Kanal listesi başlığının sağ üstüne kısa-yol penceresi eklendi: Filmler, Diziler ve Radyo ana sayfalarına tek tuşla geçiş. Kanal menüsüne 'Taşı' eklendi ve menü penceresi sol listeyle orantılı yapıldı. Numara tuşlu kumandalarda NUMPAD ile de kanal numarası girişi. Oynatıcı, ses ve kumandaya dokunulmadı; varsayılanlar korunur.",
+    "en": "Added a shortcut window at the top-right of the channel list header: one-press jump to Movies, Series and Radio home. Added 'Move' to the channel menu and made the menu window proportional to the left list. Channel-number entry now also works with NUMPAD keys on number remotes. Player, audio and remote untouched; defaults preserved."
   }
 }
