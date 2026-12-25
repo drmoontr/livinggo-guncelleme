@@ -1,13 +1,13 @@
 {
   "variant": "arm64",
   "package": "com.livinggo.pro.member",
-  "versionCode": 291,
-  "versionName": "1.0.291-test",
+  "versionCode": 292,
+  "versionName": "1.0.292-test",
   "file": "livinggo-member-universal.apk",
-  "size": 14588524,
-  "sha256": "5676f28783742f839bd90be3cfb88f547299172923517b87775c54e6fc8b6920",
+  "size": 14590668,
+  "sha256": "91c7852b734581e494ec672209e4cd3a6fce6a66e196875c3456372c1abadbee",
   "notes": {
-    "tr": "Ayarlar yeniden düzenlendi: Radyo, Kumanda, Logo ve EPG, Yetişkin Bölüm (girişte PIN) ve Saat-Hava artık kendi kategorilerinde — her ayar tek yerde, çift yok. Filmler/Diziler kategori başlıkları küçültüldü. Oynatma/decoder/kumanda DEĞİŞMEDİ.",
-    "en": "Settings reorganised: Radio, Remote, Logo & EPG, Adult section (PIN on entry) and Clock-Weather each in their own category — every setting in one place. Movies/Series category titles made smaller. Playback/decoder/remote UNCHANGED."
+    "tr": "Filmler/Diziler kategori listesinde her kategori yanında film/dizi sayısı (Canlı TV'deki gibi rozet). Ayarlar: odak efektleri Kumanda Ayarları'na, 'Ayarların arkasında son izlenen' Oynatıcı'ya taşındı; 'Yetişkin Bölüm' adı 'Ebeveyn Ayarları' oldu. Oynatma/decoder/kumanda DEĞİŞMEDİ.",
+    "en": "Movies/Series category list now shows the film/series count beside each category (badge, like Live TV). Settings: focus effects moved to Remote settings, 'recently watched behind Settings' to Player; 'Adult section' renamed 'Parental settings'. Playback/decoder/remote UNCHANGED."
   }
 }
