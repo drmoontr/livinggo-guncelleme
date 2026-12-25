@@ -1,13 +1,13 @@
 {
   "variant": "armv7",
   "package": "com.livinggo.pro.member",
-  "versionCode": 274,
-  "versionName": "1.0.274-test",
+  "versionCode": 279,
+  "versionName": "1.0.279-test",
   "file": "livinggo-member-universal.apk",
-  "size": 14582252,
-  "sha256": "f43a47a48c7c480fdc839671f1a657d02b410258a04e3c1db824ff7cb2ed7b92",
+  "size": 14591817,
+  "sha256": "18fef2608d186cbd2ecb3763495bd3d85eb4118347fbaa3825d6faa7b729420c",
   "notes": {
-    "tr": "İki iyileştirme: (1) 'Siteden liste ekle' ekranında 8 haneli cihaz kodu artık TÜM cihazlarda kırpılmadan tam görünüyor (kod penceresi genişletildi). (2) Kanal listesi daha akıcı: satır çiziminde gereksiz bellek ayırmaları azaltıldı, kategori/kanal gezintisinde GC baskısı düşer. Görünüm, oynatma ve varsayılanlar AYNI; oynatıcı/decoder değişmedi.",
-    "en": "Two improvements: (1) On the 'Add list from site' screen the 8-character device code now shows in full on ALL devices (code box widened, no clipping). (2) Smoother channel list: reduced per-row memory allocations in drawing, lowering GC pressure during category/channel navigation. Look, playback and defaults unchanged; player/decoder untouched."
+    "tr": "Film/dizi ve canlı TV oynatıcısında yeni PRO info bar: kontrol ikonları ile içerik bilgisi TEK birleşik pencerede; kapsül gruplar, kumanda odağında ışıklı belirti (büyüme + camgöbeği-kehribar halka), kehribar ilerleme çubuğu, poster/kanal logosu + başlık + rozet + büyük saat/çözünürlük. Canlıda o anki EPG programı ilerlemesi + sıradaki. İşlev ve oynatma aynı; oynatıcı/decoder değişmedi.",
+    "en": "New PRO info bar in the film/series and live TV player: control icons and content info in ONE unified window; capsule groups, lit focus indicator (scale + cyan-amber ring), amber progress bar, poster/channel logo + title + badges + big clock/resolution. On live: current EPG programme progress + next. Functions and playback unchanged; player/decoder untouched."
   }
 }
