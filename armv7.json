@@ -1,13 +1,13 @@
 {
   "variant": "armv7",
   "package": "com.livinggo.pro.member",
-  "versionCode": 273,
-  "versionName": "1.0.273-test",
+  "versionCode": 274,
+  "versionName": "1.0.274-test",
   "file": "livinggo-member-universal.apk",
-  "size": 14582139,
-  "sha256": "5aade4bcd9295dbdf7b3719fab6ab4a9cf7c95e5600a5b7eed58e111b84f516d",
+  "size": 14582252,
+  "sha256": "f43a47a48c7c480fdc839671f1a657d02b410258a04e3c1db824ff7cb2ed7b92",
   "notes": {
-    "tr": "Kanal listesi daha akıcı: satır çiziminde gereksiz bellek ayırmaları azaltıldı (sabit şekiller/gradyan ve metinler her karede yeniden üretilmiyor), kategori/kanal gezintisinde GC baskısı düşer. Görünüm, oynatma ve varsayılanlar AYNI; oynatıcı/decoder değişmedi.",
-    "en": "Smoother channel list: reduced per-row memory allocations in drawing (constant shapes/gradient and texts no longer rebuilt each frame), lowering GC pressure during category/channel navigation. Look, playback and defaults unchanged; player/decoder untouched."
+    "tr": "İki iyileştirme: (1) 'Siteden liste ekle' ekranında 8 haneli cihaz kodu artık TÜM cihazlarda kırpılmadan tam görünüyor (kod penceresi genişletildi). (2) Kanal listesi daha akıcı: satır çiziminde gereksiz bellek ayırmaları azaltıldı, kategori/kanal gezintisinde GC baskısı düşer. Görünüm, oynatma ve varsayılanlar AYNI; oynatıcı/decoder değişmedi.",
+    "en": "Two improvements: (1) On the 'Add list from site' screen the 8-character device code now shows in full on ALL devices (code box widened, no clipping). (2) Smoother channel list: reduced per-row memory allocations in drawing, lowering GC pressure during category/channel navigation. Look, playback and defaults unchanged; player/decoder untouched."
   }
 }
