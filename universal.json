@@ -1,13 +1,13 @@
 {
   "variant": "universal",
   "package": "com.livinggo.pro.member",
-  "versionCode": 265,
-  "versionName": "1.0.265-test",
+  "versionCode": 269,
+  "versionName": "1.0.269-test",
   "file": "livinggo-member-universal.apk",
-  "size": 14583733,
-  "sha256": "eb19388280473f008b4dd3c94a2c5794bd2e04180e7c7f0a20973db2fe0e6f6f",
+  "size": 14583958,
+  "sha256": "050c324f903f4ef8fe2bbdb27fbcceca6265b6eef7762743e25ffb8cf9d971a0",
   "notes": {
-    "tr": "Kategori geçişi hızlandırıldı: kategoriler arası geçişte yaşanan takılma giderildi — kanal listesi artık anında gelir (özellikle çok kanallı listelerde ve zayıf cihazlarda). Kanal listesi başlığı sadeleştirildi (sağ üstte Filmler/Diziler/Radyo kısa yolu). Oynatıcı, ses ve varsayılanlar korunur.",
-    "en": "Faster category switching: fixed the stutter when moving between categories — the channel list now loads instantly (especially on large lists and low-end devices). Simplified the channel list header (Movies/Series/Radio shortcut at top-right). Player, audio and defaults preserved."
+    "tr": "Info bar ikonları renkli ve daha kibar; kumandayla üzerine gelince ikon parlayıp beyaz halkayla belirir — hangi ikonda olduğunuz net görünür. Canlı TV önizleme panelindeki 'Kanalı izle' ve 'Favori' butonları kaldırıldı (kanal OK ile izlenir, favori kanal menüsünden). Oynatıcı ve varsayılanlar korunur.",
+    "en": "Info bar icons are now colorful and more refined; focusing one with the remote lights it up with a white ring so it is clear which icon you are on. Removed the 'Watch channel' and 'Favorite' buttons from the Live TV preview panel (play with OK, favorite from the channel menu). Player and defaults preserved."
   }
 }
