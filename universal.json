@@ -1,13 +1,13 @@
 {
   "variant": "universal",
   "package": "com.livinggo.pro.member",
-  "versionCode": 270,
-  "versionName": "1.0.270-test",
+  "versionCode": 272,
+  "versionName": "1.0.272-test",
   "file": "livinggo-member-universal.apk",
-  "size": 14583854,
-  "sha256": "2f301377548b61e0284983fe4f2482b1eda60e4403dcd8463c1f76596f7dac30",
+  "size": 14583632,
+  "sha256": "e034f7389258780d8260c2ba0802a151f9388b7d309c783cb7b624d53feb4325",
   "notes": {
-    "tr": "Kanal listesinde kategoriler arası geçişte takılma azaltıldı: kanal logoları artık gösterim boyutunda yüklenip bellek/GC baskısı düşürüldü (özellikle 2GB cihazlarda daha akıcı). Görünüm ve oynatma aynı, varsayılanlar korunur.",
-    "en": "Reduced stutter when switching categories in the channel list: channel logos now load at display size, lowering memory/GC pressure (smoother especially on 2GB devices). Look and playback unchanged, defaults preserved."
+    "tr": "Kanal listesinde SOL/SAĞ ile kategori değiştirince odak artık GÖRÜNÜR kalıyor: seçili satır yeni kategorinin ilk satırına taşınıp belirgin vurgulanır; 'odak en üste atlayıp nerede olduğu görünmüyor' takılma hissi giderildi. Görünüm, oynatma ve varsayılanlar aynı.",
+    "en": "When switching categories with LEFT/RIGHT in the channel list, focus now stays VISIBLE: the selected row moves to the top of the new category and is clearly highlighted, fixing the 'focus jumps to top and you can't see where you are' stutter feeling. Look, playback and defaults unchanged."
   }
 }
