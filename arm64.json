@@ -1,13 +1,13 @@
 {
   "variant": "arm64",
   "package": "com.livinggo.pro.member",
-  "versionCode": 281,
-  "versionName": "1.0.281-test",
+  "versionCode": 291,
+  "versionName": "1.0.291-test",
   "file": "livinggo-member-universal.apk",
-  "size": 14584818,
-  "sha256": "83293e11abc4bd6a25e46118699284a36b00ffdf98208f03d47d700149d1cdea",
+  "size": 14588524,
+  "sha256": "5676f28783742f839bd90be3cfb88f547299172923517b87775c54e6fc8b6920",
   "notes": {
-    "tr": "Kanal listesi üst ◀ ▶ oklarına DOKUNMA ile kategori değiştirme eklendi. Kumanda (SOL/SAĞ) ve odak davranışı ile oynatma/decoder DEĞİŞMEDİ. Diğer özellikler (EPG Takip Et, akıcılık, klasik info bar) korundu.",
-    "en": "Touch support added to the top ◀ ▶ arrows in the channel list to switch category. Remote (left/right), focus behaviour and playback/decoder UNCHANGED. Other features (programme Follow, smoothness, classic info bar) kept."
+    "tr": "Ayarlar yeniden düzenlendi: Radyo, Kumanda, Logo ve EPG, Yetişkin Bölüm (girişte PIN) ve Saat-Hava artık kendi kategorilerinde — her ayar tek yerde, çift yok. Filmler/Diziler kategori başlıkları küçültüldü. Oynatma/decoder/kumanda DEĞİŞMEDİ.",
+    "en": "Settings reorganised: Radio, Remote, Logo & EPG, Adult section (PIN on entry) and Clock-Weather each in their own category — every setting in one place. Movies/Series category titles made smaller. Playback/decoder/remote UNCHANGED."
   }
 }
