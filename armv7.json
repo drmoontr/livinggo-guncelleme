@@ -1,13 +1,13 @@
 {
   "variant": "armv7",
   "package": "com.livinggo.pro.member",
-  "versionCode": 263,
-  "versionName": "1.0.263-test",
+  "versionCode": 265,
+  "versionName": "1.0.265-test",
   "file": "livinggo-member-universal.apk",
-  "size": 14583491,
-  "sha256": "689a9d4000b0d58086184ce43c72d469b8bc6cd35e2737d1326dee13a3b0d5a4",
+  "size": 14583733,
+  "sha256": "eb19388280473f008b4dd3c94a2c5794bd2e04180e7c7f0a20973db2fe0e6f6f",
   "notes": {
-    "tr": "Kanal listesi başlığının sağ üstüne kısa-yol penceresi eklendi: Filmler, Diziler ve Radyo ana sayfalarına tek tuşla geçiş. Kanal menüsüne 'Taşı' eklendi ve menü penceresi sol listeyle orantılı yapıldı. Numara tuşlu kumandalarda NUMPAD ile de kanal numarası girişi. Oynatıcı, ses ve kumandaya dokunulmadı; varsayılanlar korunur.",
-    "en": "Added a shortcut window at the top-right of the channel list header: one-press jump to Movies, Series and Radio home. Added 'Move' to the channel menu and made the menu window proportional to the left list. Channel-number entry now also works with NUMPAD keys on number remotes. Player, audio and remote untouched; defaults preserved."
+    "tr": "Kategori geçişi hızlandırıldı: kategoriler arası geçişte yaşanan takılma giderildi — kanal listesi artık anında gelir (özellikle çok kanallı listelerde ve zayıf cihazlarda). Kanal listesi başlığı sadeleştirildi (sağ üstte Filmler/Diziler/Radyo kısa yolu). Oynatıcı, ses ve varsayılanlar korunur.",
+    "en": "Faster category switching: fixed the stutter when moving between categories — the channel list now loads instantly (especially on large lists and low-end devices). Simplified the channel list header (Movies/Series/Radio shortcut at top-right). Player, audio and defaults preserved."
   }
 }
