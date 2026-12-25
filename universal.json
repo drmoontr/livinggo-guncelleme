@@ -1,13 +1,13 @@
 {
   "variant": "universal",
   "package": "com.livinggo.pro.member",
-  "versionCode": 292,
-  "versionName": "1.0.292-test",
+  "versionCode": 293,
+  "versionName": "1.0.293-test",
   "file": "livinggo-member-universal.apk",
-  "size": 14590668,
-  "sha256": "91c7852b734581e494ec672209e4cd3a6fce6a66e196875c3456372c1abadbee",
+  "size": 14591287,
+  "sha256": "a560488fd0b4c8b9fbefb50e40513a393d7dbc851db916bc7f72d075dab8d712",
   "notes": {
-    "tr": "Filmler/Diziler kategori listesinde her kategori yanında film/dizi sayısı (Canlı TV'deki gibi rozet). Ayarlar: odak efektleri Kumanda Ayarları'na, 'Ayarların arkasında son izlenen' Oynatıcı'ya taşındı; 'Yetişkin Bölüm' adı 'Ebeveyn Ayarları' oldu. Oynatma/decoder/kumanda DEĞİŞMEDİ.",
-    "en": "Movies/Series category list now shows the film/series count beside each category (badge, like Live TV). Settings: focus effects moved to Remote settings, 'recently watched behind Settings' to Player; 'Adult section' renamed 'Parental settings'. Playback/decoder/remote UNCHANGED."
+    "tr": "Yetişkin kategorileri artık Filmler/Diziler listesinin EN ALTINDA (yetişkin bölümü ayarı açıkken); bir yetişkin kategorisine girince PIN sorulur. Ayrı 'Yetişkin bölümü' menü öğesi kaldırıldı. Her kategori yanında film/dizi sayısı. Oynatma/decoder/kumanda DEĞİŞMEDİ.",
+    "en": "Adult categories now appear at the BOTTOM of the Movies/Series list (when the adult section setting is on); entering an adult category asks for the PIN. The separate 'Adult section' menu item was removed. Film/series count beside each category. Playback/decoder/remote UNCHANGED."
   }
 }
