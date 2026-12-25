@@ -1,13 +1,13 @@
 {
   "variant": "arm64",
   "package": "com.livinggo.pro.member",
-  "versionCode": 279,
-  "versionName": "1.0.279-test",
+  "versionCode": 280,
+  "versionName": "1.0.280-test",
   "file": "livinggo-member-universal.apk",
-  "size": 14591817,
-  "sha256": "18fef2608d186cbd2ecb3763495bd3d85eb4118347fbaa3825d6faa7b729420c",
+  "size": 14584485,
+  "sha256": "ec0d82f6cb434fec89276d42a6488d838a207f22e7a2ca02c439b84f141b33d0",
   "notes": {
-    "tr": "Film/dizi ve canlı TV oynatıcısında yeni PRO info bar: kontrol ikonları ile içerik bilgisi TEK birleşik pencerede; kapsül gruplar, kumanda odağında ışıklı belirti (büyüme + camgöbeği-kehribar halka), kehribar ilerleme çubuğu, poster/kanal logosu + başlık + rozet + büyük saat/çözünürlük. Canlıda o anki EPG programı ilerlemesi + sıradaki. İşlev ve oynatma aynı; oynatıcı/decoder değişmedi.",
-    "en": "New PRO info bar in the film/series and live TV player: control icons and content info in ONE unified window; capsule groups, lit focus indicator (scale + cyan-amber ring), amber progress bar, poster/channel logo + title + badges + big clock/resolution. On live: current EPG programme progress + next. Functions and playback unchanged; player/decoder untouched."
+    "tr": "Info bar görünümü bir önceki (klasik) haline döndürüldü: renkli yuvarlak ikon grupları (Oynatma / Dil ve altyazı / Gezinme) + uydu tipi bilgi çubuğu (kanal, EPG şimdi/sonra, rozetler, saat). Diğer özellikler (EPG Takip Et, akıcılık) korundu. Oynatma/decoder değişmedi.",
+    "en": "Info bar look reverted to the previous (classic) design: coloured round icon groups (Playback / Language & subtitles / Navigation) + satellite-type info strip (channel, EPG now/next, badges, clock). Other features (programme Follow, smoothness) kept. Playback/decoder unchanged."
   }
 }
