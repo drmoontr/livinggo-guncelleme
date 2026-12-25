@@ -1,13 +1,13 @@
 {
   "variant": "arm64",
   "package": "com.livinggo.pro.member",
-  "versionCode": 280,
-  "versionName": "1.0.280-test",
+  "versionCode": 281,
+  "versionName": "1.0.281-test",
   "file": "livinggo-member-universal.apk",
-  "size": 14584485,
-  "sha256": "ec0d82f6cb434fec89276d42a6488d838a207f22e7a2ca02c439b84f141b33d0",
+  "size": 14584818,
+  "sha256": "83293e11abc4bd6a25e46118699284a36b00ffdf98208f03d47d700149d1cdea",
   "notes": {
-    "tr": "Info bar görünümü bir önceki (klasik) haline döndürüldü: renkli yuvarlak ikon grupları (Oynatma / Dil ve altyazı / Gezinme) + uydu tipi bilgi çubuğu (kanal, EPG şimdi/sonra, rozetler, saat). Diğer özellikler (EPG Takip Et, akıcılık) korundu. Oynatma/decoder değişmedi.",
-    "en": "Info bar look reverted to the previous (classic) design: coloured round icon groups (Playback / Language & subtitles / Navigation) + satellite-type info strip (channel, EPG now/next, badges, clock). Other features (programme Follow, smoothness) kept. Playback/decoder unchanged."
+    "tr": "Kanal listesi üst ◀ ▶ oklarına DOKUNMA ile kategori değiştirme eklendi. Kumanda (SOL/SAĞ) ve odak davranışı ile oynatma/decoder DEĞİŞMEDİ. Diğer özellikler (EPG Takip Et, akıcılık, klasik info bar) korundu.",
+    "en": "Touch support added to the top ◀ ▶ arrows in the channel list to switch category. Remote (left/right), focus behaviour and playback/decoder UNCHANGED. Other features (programme Follow, smoothness, classic info bar) kept."
   }
 }
