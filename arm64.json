@@ -1,13 +1,13 @@
 {
   "variant": "arm64",
   "package": "com.livinggo.pro.member",
-  "versionCode": 269,
-  "versionName": "1.0.269-test",
+  "versionCode": 270,
+  "versionName": "1.0.270-test",
   "file": "livinggo-member-universal.apk",
-  "size": 14583958,
-  "sha256": "050c324f903f4ef8fe2bbdb27fbcceca6265b6eef7762743e25ffb8cf9d971a0",
+  "size": 14583854,
+  "sha256": "2f301377548b61e0284983fe4f2482b1eda60e4403dcd8463c1f76596f7dac30",
   "notes": {
-    "tr": "Info bar ikonları renkli ve daha kibar; kumandayla üzerine gelince ikon parlayıp beyaz halkayla belirir — hangi ikonda olduğunuz net görünür. Canlı TV önizleme panelindeki 'Kanalı izle' ve 'Favori' butonları kaldırıldı (kanal OK ile izlenir, favori kanal menüsünden). Oynatıcı ve varsayılanlar korunur.",
-    "en": "Info bar icons are now colorful and more refined; focusing one with the remote lights it up with a white ring so it is clear which icon you are on. Removed the 'Watch channel' and 'Favorite' buttons from the Live TV preview panel (play with OK, favorite from the channel menu). Player and defaults preserved."
+    "tr": "Kanal listesinde kategoriler arası geçişte takılma azaltıldı: kanal logoları artık gösterim boyutunda yüklenip bellek/GC baskısı düşürüldü (özellikle 2GB cihazlarda daha akıcı). Görünüm ve oynatma aynı, varsayılanlar korunur.",
+    "en": "Reduced stutter when switching categories in the channel list: channel logos now load at display size, lowering memory/GC pressure (smoother especially on 2GB devices). Look and playback unchanged, defaults preserved."
   }
 }
