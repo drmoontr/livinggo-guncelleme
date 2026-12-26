@@ -1,13 +1,13 @@
 {
   "variant": "universal",
   "package": "com.livinggo.pro.member",
-  "versionCode": 304,
-  "versionName": "1.0.304-test",
+  "versionCode": 307,
+  "versionName": "1.0.307-test",
   "file": "livinggo-member-universal.apk",
-  "size": 14665279,
-  "sha256": "f7714530f3f96792b59ca1c2a268c6889012bf39ca8af3e18540dcbcbe69acef",
+  "size": 14669179,
+  "sha256": "205630812301973842f0078a50eb1bba8fae5fdc351de6ef148a8908596c725a",
   "notes": {
-    "tr": "Ana menüye \"Yetişkin bölümü\" eklendi: yetişkin canlı TV, film ve diziler yalnız burada. Varsayılan kapalı; Ebeveyn Ayarları'ndan açılır, girişte PIN sorar (ilk PIN 0000). Yetişkin içerikte gerçek afiş yerine 3D 18+ görseli gösterilir; logosu olmayan yetişkin kanallarda da aynı logo çıkar. Oynatma/decoder/kumanda DEĞİŞMEDİ.",
-    "en": "New \"Adult section\" in the main menu: adult live TV, films and series are only there. Off by default; switch it on in Parental settings, PIN on entry (first PIN 0000). Adult titles show a 3D 18+ picture instead of the real poster, also for adult channels without a logo. Playback/decoder/remote UNCHANGED."
+    "tr": "Ana menüye \"Yetişkin bölümü\" eklendi: yetişkin canlı TV, film ve diziler yalnız burada. Varsayılan kapalı; Ebeveyn Ayarları'ndan açılır, girişte PIN sorar (ilk PIN 0000). Yetişkin içerikte gerçek afiş yerine 3D 18+ görseli gösterilir; logosu olmayan yetişkin kanallarda da aynı logo çıkar. 18+ görselinin ölçüsü afiş, bölüm kartı ve kanal logosu kutularına göre ayarlandı. Oynatma/decoder/kumanda DEĞİŞMEDİ.",
+    "en": "New \"Adult section\" in the main menu: adult live TV, films and series are only there. Off by default; switch it on in Parental settings, PIN on entry (first PIN 0000). Adult titles show a 3D 18+ picture instead of the real poster, also for adult channels without a logo, sized to fit each poster and logo box. Playback/decoder/remote UNCHANGED."
   }
 }
