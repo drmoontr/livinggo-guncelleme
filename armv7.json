@@ -1,13 +1,13 @@
 {
   "variant": "armv7",
   "package": "com.livinggo.pro.member",
-  "versionCode": 307,
-  "versionName": "1.0.307-test",
+  "versionCode": 308,
+  "versionName": "1.0.308-test",
   "file": "livinggo-member-universal.apk",
-  "size": 14669179,
-  "sha256": "205630812301973842f0078a50eb1bba8fae5fdc351de6ef148a8908596c725a",
+  "size": 14663829,
+  "sha256": "bb6a0c64d71a5b123f78f5ec33954d78fd61e7a7b757af0d8754cd0b39323d64",
   "notes": {
-    "tr": "Ana menüye \"Yetişkin bölümü\" eklendi: yetişkin canlı TV, film ve diziler yalnız burada. Varsayılan kapalı; Ebeveyn Ayarları'ndan açılır, girişte PIN sorar (ilk PIN 0000). Yetişkin içerikte gerçek afiş yerine 3D 18+ görseli gösterilir; logosu olmayan yetişkin kanallarda da aynı logo çıkar. 18+ görselinin ölçüsü afiş, bölüm kartı ve kanal logosu kutularına göre ayarlandı. Oynatma/decoder/kumanda DEĞİŞMEDİ.",
-    "en": "New \"Adult section\" in the main menu: adult live TV, films and series are only there. Off by default; switch it on in Parental settings, PIN on entry (first PIN 0000). Adult titles show a 3D 18+ picture instead of the real poster, also for adult channels without a logo, sized to fit each poster and logo box. Playback/decoder/remote UNCHANGED."
+    "tr": "Ayarlar'a \"İnfobar Ayarları\" bölümü eklendi: infobar kısayolları ile stil ve görünüm artık Oynatıcı yerine burada. Oynatma/decoder/kumanda DEĞİŞMEDİ.",
+    "en": "New \"Info bar settings\" section in Settings: info bar shortcuts and style are now there instead of under Player. Playback/decoder/remote UNCHANGED."
   }
 }
