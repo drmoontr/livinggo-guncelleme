@@ -1,13 +1,13 @@
 {
   "variant": "armv7",
   "package": "com.livinggo.pro.member",
-  "versionCode": 293,
-  "versionName": "1.0.293-test",
+  "versionCode": 295,
+  "versionName": "1.0.295-test",
   "file": "livinggo-member-universal.apk",
-  "size": 14591287,
-  "sha256": "a560488fd0b4c8b9fbefb50e40513a393d7dbc851db916bc7f72d075dab8d712",
+  "size": 14592506,
+  "sha256": "4c88de91ffa43c5f88eb9dab228db95ddf3831f3a2316fec3dbeee916b727474",
   "notes": {
-    "tr": "Yetişkin kategorileri artık Filmler/Diziler listesinin EN ALTINDA (yetişkin bölümü ayarı açıkken); bir yetişkin kategorisine girince PIN sorulur. Ayrı 'Yetişkin bölümü' menü öğesi kaldırıldı. Her kategori yanında film/dizi sayısı. Oynatma/decoder/kumanda DEĞİŞMEDİ.",
-    "en": "Adult categories now appear at the BOTTOM of the Movies/Series list (when the adult section setting is on); entering an adult category asks for the PIN. The separate 'Adult section' menu item was removed. Film/series count beside each category. Playback/decoder/remote UNCHANGED."
+    "tr": "İnfobar: film oynatıcıda Önceki/Sonraki film ve Radyo kısayolları; ikon altındaki grup yazıları kaldırıldı; ikonlar bilgi çubuğuna yaklaştırıldı (Ayarlar → Info Bar kısayolları ile VOD/Dizi/Canlı TV için ayarlanır). Yetişkin: her kategoriye girişte PIN (varsayılan 0000), içeride seyrederken sormaz. Oynatma/decoder/kumanda DEĞİŞMEDİ.",
+    "en": "Info bar: Previous/Next film and Radio shortcuts in the film player; the group labels under the icons were removed; icons moved closer to the bar (configurable per VOD/Series/Live under Settings → Info Bar shortcuts). Adult: PIN on every category entry (default 0000), no re-ask while watching inside. Playback/decoder/remote UNCHANGED."
   }
 }
