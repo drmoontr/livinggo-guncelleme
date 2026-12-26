@@ -1,13 +1,13 @@
 {
   "variant": "universal",
   "package": "com.livinggo.pro.member",
-  "versionCode": 298,
-  "versionName": "1.0.298-test",
+  "versionCode": 300,
+  "versionName": "1.0.300-test",
   "file": "livinggo-member-universal.apk",
-  "size": 14594369,
-  "sha256": "3f20489c8502ff57bdfac1b60ecf947222385fd25acf7597fe07e69c45f0d461",
+  "size": 14573934,
+  "sha256": "eb4c9700d9204683a2222fa2b5b26ce0809e9f7901254a74b4a70a351f95d73e",
   "notes": {
-    "tr": "Canlı TV: yetişkin kanallar tek \"For Adult\" kategorisinde en altta toplandı (girişte PIN, varsayılan 0000). Dizi oynatıcı bilgi çubuğunda \"Önceki bölüm\" kısayolu eklendi. Oynatma/decoder/kumanda DEĞİŞMEDİ.",
-    "en": "Live TV: adult channels grouped into a single \"For Adult\" category at the bottom (PIN on entry, default 0000). \"Previous episode\" shortcut added to the series player info bar. Playback/decoder/remote UNCHANGED."
+    "tr": "Ebeveyn Ayarları: yetişkin içerik tek tuşla açılır (canlı TV, film, dizi); varsayılan kapalı. \"Yetişkin içerik ve gizlilik\" penceresi kaldırıldı, yerine \"Ebeveyn PIN'i belirle\" satırı geldi. Yetişkin afişleri ve slaytları kalıcı olarak kapatıldı. Oynatma/decoder/kumanda DEĞİŞMEDİ.",
+    "en": "Parental settings: one switch for adult content (live TV, films, series), off by default. The \"Adult content and privacy\" page is gone; a \"Set parental PIN\" row takes its place. Adult posters and slides are permanently off. Playback/decoder/remote UNCHANGED."
   }
 }
