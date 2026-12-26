@@ -1,13 +1,13 @@
 {
   "variant": "arm64",
   "package": "com.livinggo.pro.member",
-  "versionCode": 300,
-  "versionName": "1.0.300-test",
+  "versionCode": 304,
+  "versionName": "1.0.304-test",
   "file": "livinggo-member-universal.apk",
-  "size": 14573934,
-  "sha256": "eb4c9700d9204683a2222fa2b5b26ce0809e9f7901254a74b4a70a351f95d73e",
+  "size": 14665279,
+  "sha256": "f7714530f3f96792b59ca1c2a268c6889012bf39ca8af3e18540dcbcbe69acef",
   "notes": {
-    "tr": "Ebeveyn Ayarları: yetişkin içerik tek tuşla açılır (canlı TV, film, dizi); varsayılan kapalı. \"Yetişkin içerik ve gizlilik\" penceresi kaldırıldı, yerine \"Ebeveyn PIN'i belirle\" satırı geldi. Yetişkin afişleri ve slaytları kalıcı olarak kapatıldı. Oynatma/decoder/kumanda DEĞİŞMEDİ.",
-    "en": "Parental settings: one switch for adult content (live TV, films, series), off by default. The \"Adult content and privacy\" page is gone; a \"Set parental PIN\" row takes its place. Adult posters and slides are permanently off. Playback/decoder/remote UNCHANGED."
+    "tr": "Ana menüye \"Yetişkin bölümü\" eklendi: yetişkin canlı TV, film ve diziler yalnız burada. Varsayılan kapalı; Ebeveyn Ayarları'ndan açılır, girişte PIN sorar (ilk PIN 0000). Yetişkin içerikte gerçek afiş yerine 3D 18+ görseli gösterilir; logosu olmayan yetişkin kanallarda da aynı logo çıkar. Oynatma/decoder/kumanda DEĞİŞMEDİ.",
+    "en": "New \"Adult section\" in the main menu: adult live TV, films and series are only there. Off by default; switch it on in Parental settings, PIN on entry (first PIN 0000). Adult titles show a 3D 18+ picture instead of the real poster, also for adult channels without a logo. Playback/decoder/remote UNCHANGED."
   }
 }
