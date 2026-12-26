@@ -1,13 +1,13 @@
 {
   "variant": "universal",
   "package": "com.livinggo.pro.member",
-  "versionCode": 295,
-  "versionName": "1.0.295-test",
+  "versionCode": 298,
+  "versionName": "1.0.298-test",
   "file": "livinggo-member-universal.apk",
-  "size": 14592506,
-  "sha256": "4c88de91ffa43c5f88eb9dab228db95ddf3831f3a2316fec3dbeee916b727474",
+  "size": 14594369,
+  "sha256": "3f20489c8502ff57bdfac1b60ecf947222385fd25acf7597fe07e69c45f0d461",
   "notes": {
-    "tr": "İnfobar: film oynatıcıda Önceki/Sonraki film ve Radyo kısayolları; ikon altındaki grup yazıları kaldırıldı; ikonlar bilgi çubuğuna yaklaştırıldı (Ayarlar → Info Bar kısayolları ile VOD/Dizi/Canlı TV için ayarlanır). Yetişkin: her kategoriye girişte PIN (varsayılan 0000), içeride seyrederken sormaz. Oynatma/decoder/kumanda DEĞİŞMEDİ.",
-    "en": "Info bar: Previous/Next film and Radio shortcuts in the film player; the group labels under the icons were removed; icons moved closer to the bar (configurable per VOD/Series/Live under Settings → Info Bar shortcuts). Adult: PIN on every category entry (default 0000), no re-ask while watching inside. Playback/decoder/remote UNCHANGED."
+    "tr": "Canlı TV: yetişkin kanallar tek \"For Adult\" kategorisinde en altta toplandı (girişte PIN, varsayılan 0000). Dizi oynatıcı bilgi çubuğunda \"Önceki bölüm\" kısayolu eklendi. Oynatma/decoder/kumanda DEĞİŞMEDİ.",
+    "en": "Live TV: adult channels grouped into a single \"For Adult\" category at the bottom (PIN on entry, default 0000). \"Previous episode\" shortcut added to the series player info bar. Playback/decoder/remote UNCHANGED."
   }
 }
