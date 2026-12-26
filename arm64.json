@@ -1,13 +1,13 @@
 {
   "variant": "arm64",
   "package": "com.livinggo.pro.member",
-  "versionCode": 310,
-  "versionName": "1.0.310-test",
+  "versionCode": 312,
+  "versionName": "1.0.312-test",
   "file": "livinggo-member-universal.apk",
-  "size": 14732642,
-  "sha256": "a1f3d3bb70cdc267b558a300947a8fd8a706d51c258b05835611fe42e3fbfd1b",
+  "size": 15961342,
+  "sha256": "1d09bdd114c8dda67320da8d9269e78e208c034cd230816cff767e9b9c8eef56",
   "notes": {
-    "tr": "İnfobarda artık 10 hazır pro tasarım var (yeni: Haber, Kristal, Stadyum, Zaman çizgisi, Kadran, İnce şerit); mevcut tasarımınız aynen durur. İkonlar için 10 hazır pro kalıp eklendi: Buz, Şeker, Altın, Krom, Neon, Piyano, LED tuş, Gün batımı, Okyanus, Yalın. Yeri: Ayarlar > İnfobar Ayarları. Oynatma/decoder/kumanda DEĞİŞMEDİ.",
-    "en": "The info bar now has 10 ready-made pro designs (new: News, Crystal, Stadium, Timeline, Dial, Slim ribbon); your current design stays as it is. 10 ready-made icon designs added: Ice, Candy, Gold, Chrome, Neon, Piano, LED key, Sunset, Ocean, Pure. In Settings > Info bar settings. Playback/decoder/remote UNCHANGED."
+    "tr": "Yetişkin bölümünde kırmızı 18+ görseli kalktı; yerine 10 premium afiş, detay görseli ve kanal logosu geldi (Siyah altın, Bordo kadife, Krom, Neon, Elmas, Altın mermer, Buzlu cam, Karbon, Holografik, Zümrüt altın). Seçim: Ayarlar > Ebeveyn Ayarları. İnfobar ikonları tek yuvarlak çerçevede, ayrı gruplarda ya da çerçevesiz kullanılabilir; 6 yeni hazır ikon kalıbı eklendi. Oynatma/decoder/kumanda DEĞİŞMEDİ.",
+    "en": "The red 18+ picture in the adult section is gone; 10 premium poster, detail and channel logo designs replace it (Black gold, Velvet, Chrome, Neon, Diamond, Gold marble, Frosted glass, Carbon, Holographic, Emerald gold). Choose in Settings > Parental settings. Info bar icons can sit in one round frame, in separate groups or without a frame; 6 new ready-made icon designs. Playback/decoder/remote UNCHANGED."
   }
 }
