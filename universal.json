@@ -1,13 +1,13 @@
 {
   "variant": "universal",
   "package": "com.livinggo.pro.member",
-  "versionCode": 312,
-  "versionName": "1.0.312-test",
+  "versionCode": 313,
+  "versionName": "1.0.313-test",
   "file": "livinggo-member-universal.apk",
-  "size": 15961342,
-  "sha256": "1d09bdd114c8dda67320da8d9269e78e208c034cd230816cff767e9b9c8eef56",
+  "size": 15955478,
+  "sha256": "9935906dff2acc842900cf1d709b0f0023c2c39f05cfc223ea42e8c842b6514c",
   "notes": {
-    "tr": "Yetişkin bölümünde kırmızı 18+ görseli kalktı; yerine 10 premium afiş, detay görseli ve kanal logosu geldi (Siyah altın, Bordo kadife, Krom, Neon, Elmas, Altın mermer, Buzlu cam, Karbon, Holografik, Zümrüt altın). Seçim: Ayarlar > Ebeveyn Ayarları. İnfobar ikonları tek yuvarlak çerçevede, ayrı gruplarda ya da çerçevesiz kullanılabilir; 6 yeni hazır ikon kalıbı eklendi. Oynatma/decoder/kumanda DEĞİŞMEDİ.",
-    "en": "The red 18+ picture in the adult section is gone; 10 premium poster, detail and channel logo designs replace it (Black gold, Velvet, Chrome, Neon, Diamond, Gold marble, Frosted glass, Carbon, Holographic, Emerald gold). Choose in Settings > Parental settings. Info bar icons can sit in one round frame, in separate groups or without a frame; 6 new ready-made icon designs. Playback/decoder/remote UNCHANGED."
+    "tr": "Kullanıcı adı ve şifre artık hiç silinmez: bir kez doğru giriş yaptıktan sonra her açılışta kayıtlıdır. Açılışta internet geç gelirse uygulama kendiliğinden yeniden dener. Çıkış yapınca da bilgiler ekranda hazır durur. Giriş ekranından Beni hatırla ve Şifremi unuttum kaldırıldı. Oynatma/decoder/kumanda DEĞİŞMEDİ.",
+    "en": "Your user name and password are never deleted any more: after one successful sign-in they stay saved at every start. If the internet is late at start-up, the app tries again by itself. They also stay filled in after signing out. Remember me and Forgot password were removed from the sign-in page. Playback/decoder/remote UNCHANGED."
   }
 }
