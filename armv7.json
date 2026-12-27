@@ -1,13 +1,13 @@
 {
   "variant": "armv7",
   "package": "com.livinggo.pro.member",
-  "versionCode": 313,
-  "versionName": "1.0.313-test",
+  "versionCode": 314,
+  "versionName": "1.0.314-test",
   "file": "livinggo-member-universal.apk",
-  "size": 15955478,
-  "sha256": "9935906dff2acc842900cf1d709b0f0023c2c39f05cfc223ea42e8c842b6514c",
+  "size": 16214321,
+  "sha256": "29440996cfe65702b173e32875ae972f1c584573635a6d8e75b93ef3a2165cb2",
   "notes": {
-    "tr": "Kullanıcı adı ve şifre artık hiç silinmez: bir kez doğru giriş yaptıktan sonra her açılışta kayıtlıdır. Açılışta internet geç gelirse uygulama kendiliğinden yeniden dener. Çıkış yapınca da bilgiler ekranda hazır durur. Giriş ekranından Beni hatırla ve Şifremi unuttum kaldırıldı. Oynatma/decoder/kumanda DEĞİŞMEDİ.",
-    "en": "Your user name and password are never deleted any more: after one successful sign-in they stay saved at every start. If the internet is late at start-up, the app tries again by itself. They also stay filled in after signing out. Remember me and Forgot password were removed from the sign-in page. Playback/decoder/remote UNCHANGED."
+    "tr": "Yetişkin bölümü sayfası tamamen yenilendi: Canlı Kanallar, Filmler ve Diziler üç büyük altın çerçeveli kart olarak yan yana. Kumandayla sağ/sol gezilir. Kullanıcı adı ve şifre hiç silinmez, her açılışta kayıtlıdır. Oynatma/decoder/kumanda DEĞİŞMEDİ.",
+    "en": "The adult section page is completely new: Live Channels, Movies and Series are three large cards in gold frames side by side. Use left/right on the remote. Your user name and password are never deleted. Playback/decoder/remote UNCHANGED."
   }
 }
