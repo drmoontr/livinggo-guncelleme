@@ -1,13 +1,13 @@
 {
   "variant": "universal",
   "package": "com.livinggo.pro.member",
-  "versionCode": 322,
-  "versionName": "1.0.322-test",
+  "versionCode": 328,
+  "versionName": "1.0.328-test",
   "file": "livinggo-member-universal.apk",
-  "size": 16193528,
-  "sha256": "1c3069662c28adf1adaa3c0dee71d687a69cfb9f1b8087cef4c49ec6f11177b0",
+  "size": 16472394,
+  "sha256": "e81eccc0ddba85bb858e1eae0f510ba71c6dfe83ffb729f2cbd463def8e3599a",
   "notes": {
-    "tr": "Ebeveyn PIN'i belirlemek artık yalnız iki adım: yeni PIN ve onayı. PIN belirledikten sonra 18+ afiş tasarımını değiştirmek PIN'i bir kez ister. Oynatma/decoder/kumanda DEĞİŞMEDİ.",
-    "en": "Setting the parental PIN now takes two steps only: new PIN and its confirmation. Once a PIN is set, changing the 18+ picture asks for it once. Playback/decoder/remote UNCHANGED."
+    "tr": "Yeni ana ekran: yeni eklenen film ve diziler ile size özel öneriler büyük afişlerle. TV Rehberi yenilendi: 24 saat geri / ileri, Kaydet, Hatırlat, 1 haftalık rehber. Oynatma/decoder DEĞİŞMEDİ.",
+    "en": "New home page: newly added films and series and your recommendations with large pictures. Renewed TV Guide: 24 hours back / ahead, record, remind, 1 week of guide. Playback/decoder UNCHANGED."
   }
 }
