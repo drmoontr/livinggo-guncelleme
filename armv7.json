@@ -1,13 +1,13 @@
 {
   "variant": "armv7",
   "package": "com.livinggo.pro.member",
-  "versionCode": 316,
-  "versionName": "1.0.316-test",
+  "versionCode": 318,
+  "versionName": "1.0.318-test",
   "file": "livinggo-member-universal.apk",
-  "size": 16186826,
-  "sha256": "4daf9d801902ce12e3529211a6a35904a4c2e78b90adc836e9554dc2f7179717",
+  "size": 16189249,
+  "sha256": "3da5e903e629ed70e8c06077bea4063f00258a472849631bc1f3482d085dc6b6",
   "notes": {
-    "tr": "Yetişkin bölümü artık boş kalmıyor: kategori adı nasıl yazılırsa yazılsın (YETİŞKİN, 18 +, ADULT18, XXX_VOD) tanınır; eskiden gizlenen yetişkin kategoriler de bölümde görünür. Sayfadaki iki yazı kaldırıldı. Kullanıcı adı ve şifre hiç silinmez. Oynatma/decoder/kumanda DEĞİŞMEDİ.",
-    "en": "The adult section no longer stays empty: categories are recognised however they are spelled (18 +, ADULT18, XXX_VOD), and adult categories hidden earlier show up there too. Two texts were removed from the page. Your user name and password are never deleted. Playback/decoder/remote UNCHANGED."
+    "tr": "Yetişkin bölümü: kategorisi olduğu hâlde boş görünen içerik (film, dizi, canlı) sunucudan ayrıca istenir ve bölümde gösterilir. Bölüm boşsa ekranda doğru neden yazar. Oynatma/decoder/kumanda DEĞİŞMEDİ.",
+    "en": "Adult section: content whose category exists but looked empty (movies, series, live) is now requested separately and shown there. If the section is empty, the screen gives the real reason. Playback/decoder/remote UNCHANGED."
   }
 }
