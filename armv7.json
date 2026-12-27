@@ -1,13 +1,13 @@
 {
   "variant": "armv7",
   "package": "com.livinggo.pro.member",
-  "versionCode": 318,
-  "versionName": "1.0.318-test",
+  "versionCode": 320,
+  "versionName": "1.0.320-test",
   "file": "livinggo-member-universal.apk",
-  "size": 16189249,
-  "sha256": "3da5e903e629ed70e8c06077bea4063f00258a472849631bc1f3482d085dc6b6",
+  "size": 16192343,
+  "sha256": "3a5920742a4b916d1f0fdde0f6aa539f0dd46babb756c8d4e662b7da744e4a3c",
   "notes": {
-    "tr": "Yetişkin bölümü: kategorisi olduğu hâlde boş görünen içerik (film, dizi, canlı) sunucudan ayrıca istenir ve bölümde gösterilir. Bölüm boşsa ekranda doğru neden yazar. Oynatma/decoder/kumanda DEĞİŞMEDİ.",
-    "en": "Adult section: content whose category exists but looked empty (movies, series, live) is now requested separately and shown there. If the section is empty, the screen gives the real reason. Playback/decoder/remote UNCHANGED."
+    "tr": "Yetişkin bölümü boş kalırsa uygulama öteki LivingGo sunucularına da bakar ve yetişkin içeriğin olduğu sunucuya kendiliğinden geçer. Listesi eksik olan sunucuya geçmez. Oynatma/decoder/kumanda DEĞİŞMEDİ.",
+    "en": "If the adult section is empty, the app now also checks the other LivingGo servers and moves by itself to the one that has the adult content. It never moves to a server with shorter lists. Playback/decoder/remote UNCHANGED."
   }
 }
