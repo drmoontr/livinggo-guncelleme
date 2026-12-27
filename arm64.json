@@ -1,13 +1,13 @@
 {
   "variant": "arm64",
   "package": "com.livinggo.pro.member",
-  "versionCode": 314,
-  "versionName": "1.0.314-test",
+  "versionCode": 316,
+  "versionName": "1.0.316-test",
   "file": "livinggo-member-universal.apk",
-  "size": 16214321,
-  "sha256": "29440996cfe65702b173e32875ae972f1c584573635a6d8e75b93ef3a2165cb2",
+  "size": 16186826,
+  "sha256": "4daf9d801902ce12e3529211a6a35904a4c2e78b90adc836e9554dc2f7179717",
   "notes": {
-    "tr": "Yetişkin bölümü sayfası tamamen yenilendi: Canlı Kanallar, Filmler ve Diziler üç büyük altın çerçeveli kart olarak yan yana. Kumandayla sağ/sol gezilir. Kullanıcı adı ve şifre hiç silinmez, her açılışta kayıtlıdır. Oynatma/decoder/kumanda DEĞİŞMEDİ.",
-    "en": "The adult section page is completely new: Live Channels, Movies and Series are three large cards in gold frames side by side. Use left/right on the remote. Your user name and password are never deleted. Playback/decoder/remote UNCHANGED."
+    "tr": "Yetişkin bölümü artık boş kalmıyor: kategori adı nasıl yazılırsa yazılsın (YETİŞKİN, 18 +, ADULT18, XXX_VOD) tanınır; eskiden gizlenen yetişkin kategoriler de bölümde görünür. Sayfadaki iki yazı kaldırıldı. Kullanıcı adı ve şifre hiç silinmez. Oynatma/decoder/kumanda DEĞİŞMEDİ.",
+    "en": "The adult section no longer stays empty: categories are recognised however they are spelled (18 +, ADULT18, XXX_VOD), and adult categories hidden earlier show up there too. Two texts were removed from the page. Your user name and password are never deleted. Playback/decoder/remote UNCHANGED."
   }
 }
