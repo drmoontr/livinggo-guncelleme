@@ -1,13 +1,13 @@
 {
   "variant": "universal",
   "package": "com.livinggo.pro.member",
-  "versionCode": 320,
-  "versionName": "1.0.320-test",
+  "versionCode": 322,
+  "versionName": "1.0.322-test",
   "file": "livinggo-member-universal.apk",
-  "size": 16192343,
-  "sha256": "3a5920742a4b916d1f0fdde0f6aa539f0dd46babb756c8d4e662b7da744e4a3c",
+  "size": 16193528,
+  "sha256": "1c3069662c28adf1adaa3c0dee71d687a69cfb9f1b8087cef4c49ec6f11177b0",
   "notes": {
-    "tr": "Yetişkin bölümü boş kalırsa uygulama öteki LivingGo sunucularına da bakar ve yetişkin içeriğin olduğu sunucuya kendiliğinden geçer. Listesi eksik olan sunucuya geçmez. Oynatma/decoder/kumanda DEĞİŞMEDİ.",
-    "en": "If the adult section is empty, the app now also checks the other LivingGo servers and moves by itself to the one that has the adult content. It never moves to a server with shorter lists. Playback/decoder/remote UNCHANGED."
+    "tr": "Ebeveyn PIN'i belirlemek artık yalnız iki adım: yeni PIN ve onayı. PIN belirledikten sonra 18+ afiş tasarımını değiştirmek PIN'i bir kez ister. Oynatma/decoder/kumanda DEĞİŞMEDİ.",
+    "en": "Setting the parental PIN now takes two steps only: new PIN and its confirmation. Once a PIN is set, changing the 18+ picture asks for it once. Playback/decoder/remote UNCHANGED."
   }
 }
