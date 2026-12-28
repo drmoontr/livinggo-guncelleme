@@ -1,13 +1,13 @@
 {
   "variant": "arm64",
   "package": "com.livinggo.pro.member",
-  "versionCode": 356,
-  "versionName": "1.0.356-test",
+  "versionCode": 360,
+  "versionName": "1.0.360-test",
   "file": "livinggo-member-universal.apk",
-  "size": 16759063,
-  "sha256": "9e9322f16372d0bf4a7e34526553ff28747ee26eef975504e45acfa3a251200f",
+  "size": 18611271,
+  "sha256": "bb201c24dbfcd135475dc28688d9a038fedb668a37253002c194f307672a6dee",
   "notes": {
-    "tr": "Ana ekranda yeni menü yazıları, saat, tarih ve hava kutusu, ince ışık çizgisi; TV rehberinde yeni renkli program kutuları ve yazı stili. OK tuşu 3 saniye basılı tutulunca kanal düzenleme açılır. Kayıt penceresinde 'Kaydı sil'. Eski cihazlarda eksik hava simgesi düzeltildi. Oynatma/decoder DEĞİŞMEDİ.",
-    "en": "New menu letters, clock, date and weather box and a thin light beside the home menu; new coloured programme boxes and letters in the TV guide. Holding OK for 3 seconds opens channel editing. 'Delete recording' in the recording window. Missing weather sign on old devices fixed. Playback/decoder UNCHANGED."
+    "tr": "• Radyo: yedi yeni hareketli ekolayzır (Ayarlar › Radyo)\n• Film ve dizilerde ileri / geri sarma ve ilerleme çubuğu daha akıcı\n• Kanal, film, dizi ve kategori düzenleme: OK tuşuna 2 saniye basın\n• Ana menü düzeltmesi",
+    "en": "• Radio: seven new moving equalizers (Settings › Radio)\n• Smoother rewind / fast forward and progress bar in films and series\n• Edit channels, films, series and categories: hold OK for 2 seconds\n• Main menu fix"
   }
 }
