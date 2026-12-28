@@ -1,13 +1,13 @@
 {
   "variant": "universal",
   "package": "com.livinggo.pro.member",
-  "versionCode": 337,
-  "versionName": "1.0.337-test",
+  "versionCode": 350,
+  "versionName": "1.0.350-test",
   "file": "livinggo-member-universal.apk",
-  "size": 16519621,
-  "sha256": "4fb5b3a0e90a058df2f08853494d58b4595a94674a5f1f405a379500e12a4953",
+  "size": 16523709,
+  "sha256": "5dab986f8bdea4f1469dd261177492976d21d5cb2c0482aa3f0a04f9ed36cdbd",
   "notes": {
-    "tr": "Yeni ana ekran: büyük afişler, üst ve alt afiş birlikte değişir; menüde 10 satır; altta kayan yazı. Oynatma/decoder DEĞİŞMEDİ.",
-    "en": "New home page: large pictures, both change together; ten menu rows; a running line at the bottom. Playback/decoder UNCHANGED."
+    "tr": "Ana ekranda yalnız tam ekran, net resimler. Önerilenler: puanı 8+, 2020 ve sonrası, sayı sınırı yok. Yeni eklenenler: bu haftanın bütün film ve dizileri. Titremesiz kayan yazı, gri metalik yazılar, koyu menü, yeşil saat-tarih-hava. Oynatma/decoder DEĞİŞMEDİ.",
+    "en": "Home: only full, sharp pictures. Recommended: rated 8+, from 2020 on, no limit. New: all titles of this week. Smooth running line, metallic grey texts, dark menu, green clock-date-weather. Playback/decoder UNCHANGED."
   }
 }
