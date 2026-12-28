@@ -1,13 +1,13 @@
 {
   "variant": "armv7",
   "package": "com.livinggo.pro.member",
-  "versionCode": 360,
-  "versionName": "1.0.360-test",
+  "versionCode": 373,
+  "versionName": "1.0.373-test",
   "file": "livinggo-member-universal.apk",
-  "size": 18611271,
-  "sha256": "bb201c24dbfcd135475dc28688d9a038fedb668a37253002c194f307672a6dee",
+  "size": 18632638,
+  "sha256": "94493f2dd4e4a9da2a7130b604dd7e5c7b2a96938cb9f8b02ac0e575d237fbbb",
   "notes": {
-    "tr": "• Radyo: yedi yeni hareketli ekolayzır (Ayarlar › Radyo)\n• Film ve dizilerde ileri / geri sarma ve ilerleme çubuğu daha akıcı\n• Kanal, film, dizi ve kategori düzenleme: OK tuşuna 2 saniye basın\n• Ana menü düzeltmesi",
-    "en": "• Radio: seven new moving equalizers (Settings › Radio)\n• Smoother rewind / fast forward and progress bar in films and series\n• Edit channels, films, series and categories: hold OK for 2 seconds\n• Main menu fix"
+    "tr": "• Film ve dizilerde ileri / geri simgesinde OK ile 1x, 2x, 4x, 8x sarma\n• Yayın açıkken gelen listede kategoriyi düzenleme: kategorinin üstünde OK tuşuna 2 saniye basın (taşı, gizle, sil, yeniden adlandır, favori yap)\n• Çok büyük listeler daha hızlı açılır ve daha az bellek kullanır\n• Küçük düzeltmeler",
+    "en": "• Films and series: 1x, 2x, 4x, 8x winding with OK on the forward / rewind icon\n• Edit categories in the list over the picture: hold OK for 2 seconds on a category (move, hide, delete, rename, favourite)\n• Very large lists open faster and use less memory\n• Small fixes"
   }
 }
