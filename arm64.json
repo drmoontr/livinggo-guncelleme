@@ -1,13 +1,13 @@
 {
   "variant": "arm64",
   "package": "com.livinggo.pro.member",
-  "versionCode": 328,
-  "versionName": "1.0.328-test",
+  "versionCode": 337,
+  "versionName": "1.0.337-test",
   "file": "livinggo-member-universal.apk",
-  "size": 16472394,
-  "sha256": "e81eccc0ddba85bb858e1eae0f510ba71c6dfe83ffb729f2cbd463def8e3599a",
+  "size": 16519621,
+  "sha256": "4fb5b3a0e90a058df2f08853494d58b4595a94674a5f1f405a379500e12a4953",
   "notes": {
-    "tr": "Yeni ana ekran: yeni eklenen film ve diziler ile size özel öneriler büyük afişlerle. TV Rehberi yenilendi: 24 saat geri / ileri, Kaydet, Hatırlat, 1 haftalık rehber. Oynatma/decoder DEĞİŞMEDİ.",
-    "en": "New home page: newly added films and series and your recommendations with large pictures. Renewed TV Guide: 24 hours back / ahead, record, remind, 1 week of guide. Playback/decoder UNCHANGED."
+    "tr": "Yeni ana ekran: büyük afişler, üst ve alt afiş birlikte değişir; menüde 10 satır; altta kayan yazı. Oynatma/decoder DEĞİŞMEDİ.",
+    "en": "New home page: large pictures, both change together; ten menu rows; a running line at the bottom. Playback/decoder UNCHANGED."
   }
 }
