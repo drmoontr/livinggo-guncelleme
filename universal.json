@@ -1,13 +1,13 @@
 {
   "variant": "universal",
   "package": "com.livinggo.pro.member",
-  "versionCode": 384,
-  "versionName": "1.0.384-test",
+  "versionCode": 385,
+  "versionName": "1.0.385-test",
   "file": "livinggo-member-universal.apk",
-  "size": 18636729,
-  "sha256": "6c7d5f664853a6769d9cd513a7002219ba726ce7e67713350c42ad56955a252f",
+  "size": 18637298,
+  "sha256": "60832a6bc4b343843322851af820ee8bf9b4fe1a4dae5d95c70a9fd4630a94bb",
   "notes": {
-    "tr": "• Yayın açıkken gelen listede kanal ve kategori taşıma artık listenin içinde: OK tuşuna 2 saniye basın → Taşı. OK ile 1-10 öğe işaretleyin, ▶ ile alın, yön tuşlarıyla götürün, OK ile bırakın; pencere tekrar açılmadan devam edin. GERİ kaydetmeyi sorar\n• Gizle, Sil ve Favori de aynı şekilde birden çok öğede çalışır\n• Gizlenen kanal açık listeden hemen çıkar\n• Zayıf cihazlarda liste açılınca kumanda artık hep bir satırda\n• Küçük düzeltmeler",
-    "en": "• Moving channels and categories now works inside the list over the picture: hold OK for 2 seconds → Move. Tick 1-10 with OK, take them with ▶, carry them with the arrows, drop with OK, and go on without the window. BACK asks whether to save\n• Hide, Delete and Favourite work on several entries in the same way\n• A hidden channel leaves the open list at once\n• On weak boxes a row always has the remote when the list opens\n• Small fixes"
+    "tr": "• Yayın açıkken gelen listede taşıma artık tek tek: OK tuşuna 2 saniye basın → Taşı. Kanal ya da kategori hemen elinizde olur; yön tuşlarıyla götürün, OK ile bırakın. İsterseniz OK ile sıradakini alın. GERİ kaydetmeyi sorar\n• Gizle, Sil ve Favori'de birden çok seçim aynı kaldı",
+    "en": "• Moving in the list over the picture is now one at a time: hold OK for 2 seconds → Move. The channel or category is in your hand at once; carry it with the arrows and drop it with OK. Take the next one with OK if you like. BACK asks whether to save\n• Hide, Delete and Favourite still work on several entries"
   }
 }
