@@ -1,13 +1,13 @@
 {
   "variant": "arm64",
   "package": "com.livinggo.pro.member",
-  "versionCode": 385,
-  "versionName": "1.0.385-test",
+  "versionCode": 387,
+  "versionName": "1.0.387-test",
   "file": "livinggo-member-universal.apk",
-  "size": 18637298,
-  "sha256": "60832a6bc4b343843322851af820ee8bf9b4fe1a4dae5d95c70a9fd4630a94bb",
+  "size": 18763513,
+  "sha256": "1a6fccad78bbf9c34b5301e0335b6aee0250f49bd084999463e4f0c6fb5b50e4",
   "notes": {
-    "tr": "• Yayın açıkken gelen listede taşıma artık tek tek: OK tuşuna 2 saniye basın → Taşı. Kanal ya da kategori hemen elinizde olur; yön tuşlarıyla götürün, OK ile bırakın. İsterseniz OK ile sıradakini alın. GERİ kaydetmeyi sorar\n• Gizle, Sil ve Favori'de birden çok seçim aynı kaldı",
-    "en": "• Moving in the list over the picture is now one at a time: hold OK for 2 seconds → Move. The channel or category is in your hand at once; carry it with the arrows and drop it with OK. Take the next one with OK if you like. BACK asks whether to save\n• Hide, Delete and Favourite still work on several entries"
+    "tr": "• YENİ — Renk Teması (Ayarlar → Görüntü ve Tema): 42 hazır renk kalıbı. Kalıbı seçin, önizlemede görün, \"Renkleri Uygula\"ya basın; menü, listeler, TV rehberi, filmler, diziler, radyo ve ayarlar birlikte uyumlu renge geçer\n• 6 model: Işık Çizgili, Parlak Yansımalı, Metalik, Düz, Doğa, Doku\n• İsteyen her bölümün rengini 96 renkten tek tek seçer; \"Varsayılanı Yükle\" eski görünüme döndürür\n• Bütün renk ayarları artık tek yerde. Bilgi çubuğu ile saat, tarih ve hava durumu renkleri kendi bölümlerinde kaldı\n• Siz seçmeden hiçbir renk değişmez",
+    "en": "• NEW — Colour theme (Settings → Display and theme): 42 ready colour packs. Choose one, see it in the preview, press \"Apply colours\"; menu, lists, TV guide, films, series, radio and settings change together\n• 6 models: Streak of light, Glossy, Metallic, Plain, Nature, Textures\n• Or choose the colours of each section yourself from 96 colours; \"Load default\" brings the old look back\n• All colour settings are in one place now. The info bar and the clock, date and weather keep their own sections\n• No colour changes until you choose one"
   }
 }
