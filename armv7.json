@@ -1,13 +1,13 @@
 {
   "variant": "armv7",
   "package": "com.livinggo.pro.member",
-  "versionCode": 373,
-  "versionName": "1.0.373-test",
+  "versionCode": 384,
+  "versionName": "1.0.384-test",
   "file": "livinggo-member-universal.apk",
-  "size": 18632638,
-  "sha256": "94493f2dd4e4a9da2a7130b604dd7e5c7b2a96938cb9f8b02ac0e575d237fbbb",
+  "size": 18636729,
+  "sha256": "6c7d5f664853a6769d9cd513a7002219ba726ce7e67713350c42ad56955a252f",
   "notes": {
-    "tr": "• Film ve dizilerde ileri / geri simgesinde OK ile 1x, 2x, 4x, 8x sarma\n• Yayın açıkken gelen listede kategoriyi düzenleme: kategorinin üstünde OK tuşuna 2 saniye basın (taşı, gizle, sil, yeniden adlandır, favori yap)\n• Çok büyük listeler daha hızlı açılır ve daha az bellek kullanır\n• Küçük düzeltmeler",
-    "en": "• Films and series: 1x, 2x, 4x, 8x winding with OK on the forward / rewind icon\n• Edit categories in the list over the picture: hold OK for 2 seconds on a category (move, hide, delete, rename, favourite)\n• Very large lists open faster and use less memory\n• Small fixes"
+    "tr": "• Yayın açıkken gelen listede kanal ve kategori taşıma artık listenin içinde: OK tuşuna 2 saniye basın → Taşı. OK ile 1-10 öğe işaretleyin, ▶ ile alın, yön tuşlarıyla götürün, OK ile bırakın; pencere tekrar açılmadan devam edin. GERİ kaydetmeyi sorar\n• Gizle, Sil ve Favori de aynı şekilde birden çok öğede çalışır\n• Gizlenen kanal açık listeden hemen çıkar\n• Zayıf cihazlarda liste açılınca kumanda artık hep bir satırda\n• Küçük düzeltmeler",
+    "en": "• Moving channels and categories now works inside the list over the picture: hold OK for 2 seconds → Move. Tick 1-10 with OK, take them with ▶, carry them with the arrows, drop with OK, and go on without the window. BACK asks whether to save\n• Hide, Delete and Favourite work on several entries in the same way\n• A hidden channel leaves the open list at once\n• On weak boxes a row always has the remote when the list opens\n• Small fixes"
   }
 }
