@@ -1,13 +1,13 @@
 {
   "variant": "arm64",
   "package": "com.livinggo.pro.member",
-  "versionCode": 389,
-  "versionName": "1.0.389-test",
+  "versionCode": 392,
+  "versionName": "1.0.392-test",
   "file": "livinggo-member-universal.apk",
-  "size": 18764919,
-  "sha256": "b4d2069725101583c40402cdfb47f3a7b8450f1fc9178de11a01571c75c67b7b",
+  "size": 18767078,
+  "sha256": "a5f35cdbe1d89bfb407fe49fef2db6a54ac0b085ce983e7233433bc2abf2a919",
   "notes": {
-    "tr": "• Güncelleme hazır olunca ana ekranda pencere açılır ve 10 saniye sonra kurulur (Şimdi kur / Sonra)\n• YENİ — Renk Teması (Ayarlar → Görüntü ve Tema): 42 hazır renk kalıbı. Kalıbı seçin, önizlemede görün, \"Renkleri Uygula\"ya basın; menü, listeler, TV rehberi, filmler, diziler, radyo ve ayarlar birlikte uyumlu renge geçer\n• 6 model: Işık Çizgili, Parlak Yansımalı, Metalik, Düz, Doğa, Doku\n• İsteyen her bölümün rengini 96 renkten tek tek seçer; \"Varsayılanı Yükle\" eski görünüme döndürür\n• Bütün renk ayarları artık tek yerde. Bilgi çubuğu ile saat, tarih ve hava durumu renkleri kendi bölümlerinde kaldı\n• Siz seçmeden hiçbir renk değişmez\n• Film ve dizi sayfasında kumanda çerçevesi de seçilen renge uyar",
-    "en": "• When an update is ready a window opens on the home screen and it is installed after 10 seconds (Install now / Later)\n• NEW — Colour theme (Settings → Display and theme): 42 ready colour packs. Choose one, see it in the preview, press \"Apply colours\"; menu, lists, TV guide, films, series, radio and settings change together\n• 6 models: Streak of light, Glossy, Metallic, Plain, Nature, Textures\n• Or choose the colours of each section yourself from 96 colours; \"Load default\" brings the old look back\n• All colour settings are in one place now. The info bar and the clock, date and weather keep their own sections\n• No colour changes until you choose one\n• The remote's frame on film and series pages follows the chosen colours too"
+    "tr": "• Ayarlar artık doğrudan açılır, PIN sormaz\n• PIN isteyen: Ayarlar → Gizlilik → \"Ayarlar PIN kodu\" satırını açabilir\n• Yetişkin bölümünün PIN'i aynen sorulur",
+    "en": "• Settings now open directly, without a PIN\n• To have the PIN back: Settings → Privacy → \"Settings PIN\"\n• The adult section still asks for its PIN"
   }
 }
