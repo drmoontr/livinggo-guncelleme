@@ -1,13 +1,13 @@
 {
   "variant": "arm64",
   "package": "com.livinggo.pro.member",
-  "versionCode": 395,
-  "versionName": "1.0.395-test",
+  "versionCode": 397,
+  "versionName": "1.0.397-test",
   "file": "livinggo-member-universal.apk",
-  "size": 18834523,
-  "sha256": "de61b5811781e2a65bcb6e7d1b4487814f2d1e02c5fd44b82794dfa002a6a919",
+  "size": 18834809,
+  "sha256": "1a560094c490e474c6a1f3b0999645684465c8b840980faeace37841d54b41a7",
   "notes": {
-    "tr": "• YENİ: Ebeveyn Kontrolleri sayfası (Ayarlar): genel PIN, kanal ve kategori kilidi, günlük izleme süresi, çocuk / genç / yetişkin profilleri\n• Yetişkin içerikleri ve afişleri ayrı ayrı açılıp kapatılır, varsayılan kapalıdır\n• Sistemde sorun ya da bakım olduğunda bilgilendirme mesajı ekranda görünür",
-    "en": "• NEW: Parental Controls page (Settings): general PIN, channel and category locks, daily viewing time, child / teen / adult profiles\n• Adult content and its artwork are switched on separately, off by default\n• A short message appears on screen when there is a problem or maintenance"
+    "tr": "• Açılıştaki karşılama yazısı artık yalnızca ilk 3 dakika görünür, sonra gizlenir.",
+    "en": "• The welcome message at startup now shows only for the first 3 minutes, then hides."
   }
 }
