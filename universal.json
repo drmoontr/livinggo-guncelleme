@@ -1,13 +1,13 @@
 {
   "variant": "universal",
   "package": "com.livinggo.pro.member",
-  "versionCode": 398,
-  "versionName": "1.0.398-test",
+  "versionCode": 399,
+  "versionName": "1.0.399-test",
   "file": "livinggo-member-universal.apk",
-  "size": 18832224,
-  "sha256": "c703f2bd20ac649a0287c8479c18dfcb14b8e0e1fff8d71cf31ca6ac8bb51c38",
+  "size": 18832105,
+  "sha256": "295713120e2ee75c4046c54866940328708f6e7f83cb90d574b3074fe0aed6d3",
   "notes": {
-    "tr": "• Açılıştaki karşılama kayan yazısı tamamen kaldırıldı.",
-    "en": "• The scrolling welcome message at startup has been removed completely."
+    "tr": "• Android 12+ cihazlarda güncelleme artık pencere olmadan doğrudan ve sessizce kurulur; eski cihazlarda 10 sn geri sayımlı pencere korunur.",
+    "en": "• On Android 12+ the update now installs directly and silently without a countdown window; older devices keep the 10-second countdown."
   }
 }
