@@ -1,13 +1,13 @@
 {
   "variant": "armv7",
   "package": "com.livinggo.pro.member",
-  "versionCode": 397,
-  "versionName": "1.0.397-test",
+  "versionCode": 398,
+  "versionName": "1.0.398-test",
   "file": "livinggo-member-universal.apk",
-  "size": 18834809,
-  "sha256": "1a560094c490e474c6a1f3b0999645684465c8b840980faeace37841d54b41a7",
+  "size": 18832224,
+  "sha256": "c703f2bd20ac649a0287c8479c18dfcb14b8e0e1fff8d71cf31ca6ac8bb51c38",
   "notes": {
-    "tr": "• Açılıştaki karşılama yazısı artık yalnızca ilk 3 dakika görünür, sonra gizlenir.",
-    "en": "• The welcome message at startup now shows only for the first 3 minutes, then hides."
+    "tr": "• Açılıştaki karşılama kayan yazısı tamamen kaldırıldı.",
+    "en": "• The scrolling welcome message at startup has been removed completely."
   }
 }
