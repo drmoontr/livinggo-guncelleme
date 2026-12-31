@@ -1,13 +1,13 @@
 {
   "variant": "universal",
   "package": "com.livinggo.pro.member",
-  "versionCode": 400,
-  "versionName": "1.0.400-test",
+  "versionCode": 402,
+  "versionName": "1.0.402-test",
   "file": "livinggo-member-universal.apk",
-  "size": 18832348,
-  "sha256": "58070f51ed988aa53ff5aed587fe568fb5352f3b31a3948f9a6b2fa568e7e45f",
+  "size": 18832327,
+  "sha256": "eace4435f577d5c04e0eb9c3a3704d9325d5d4b32fb05a1c5fb8e31fc03500f2",
   "notes": {
-    "tr": "• Ana menüde bir süre beklerken ekran koruyucu artık açılmaz; ekran uyanık kalır.",
-    "en": "• The screen no longer dims to a screensaver while idle on the main menu; it stays awake."
+    "tr": "• Ana menüde ekran koruyucu açılmaz. • Radyo ekolayzer ve animasyonlar güçlü cihazlarda yeniden akıcı; zayıf cihazlarda hafif kalır. • Living Lite: seçili kart turuncu parıltıyla belirginleşir.",
+    "en": "• No screensaver on the main menu. • Radio equalizer and animations run smoothly again on capable devices; kept light on low-end devices. • Living Lite: the selected card stands out with an amber glow."
   }
 }
