@@ -1,13 +1,13 @@
 {
   "variant": "universal",
   "package": "com.livinggo.pro.member",
-  "versionCode": 419,
-  "versionName": "1.0.419-test",
+  "versionCode": 420,
+  "versionName": "1.0.420-test",
   "file": "livinggo-member-universal.apk",
-  "size": 18840373,
-  "sha256": "680771aace8edda2baaf1ce3b5cc9040c99a36062e1722e869617ee4a11d93ef",
+  "size": 18841713,
+  "sha256": "331387b4e4257310eb72b0bfdb4ebcff98f9836375f5bb165305d96e61353d70",
   "notes": {
-    "tr": "• LivingGold tam tasarım: yan menü daraltıldı + menü-içerik arasında şık dikey ışık bandı. • 'Önerilenler' afişleri 5 sn'de bir durgun su gibi sağa kayar (odakta durur, düşük cihaza yük yok), en çok 100 afiş, kartlar pencereyi tam doldurur. • Altın serif hero başlığı + altın-neon çerçeve + kart neon renkleri. • VOD kaldırıldı. • Hero gölgesi düşük. • Premium değişmedi.",
-    "en": "• Full LivingGold design: narrower side menu + elegant vertical light band between menu and content. • 'Önerilenler' posters glide right every 5s like calm water (pauses on focus, light on low-end), up to 100, cards fill the frame. • Gold serif hero title + gold-neon frame + per-card neon. • VOD removed. • Lower hero shading. • Premium unchanged."
+    "tr": "• Film ve dizilerde 'Fragman' artık uygulama içinde YouTube oynatıcıda açılır; bittiğinde veya geri tuşuyla uygulamaya döner. • Uygulama içinde oynatılamazsa otomatik olarak YouTube'da açılır (yedek). • Düşük bellekli (~1.5 GB) cihazlarda doğrudan YouTube'da açılır, ek yük binmez. • Premium ve oynatıcı değişmedi.",
+    "en": "• 'Trailer' on movies and series now opens in an in-app YouTube player; it returns to the app when it ends or on Back. • If it can't play in-app, it falls back to opening YouTube. • On low-memory (~1.5 GB) devices it opens YouTube directly, with no extra load. • Premium and the player are unchanged."
   }
 }
