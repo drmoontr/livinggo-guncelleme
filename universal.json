@@ -1,13 +1,13 @@
 {
   "variant": "universal",
   "package": "com.livinggo.pro.member",
-  "versionCode": 406,
-  "versionName": "1.0.406-test",
+  "versionCode": 408,
+  "versionName": "1.0.408-test",
   "file": "livinggo-member-universal.apk",
-  "size": 18840240,
-  "sha256": "2d4d194fc6002f8d449f3b70e3e29888a8e96776416f97a6ecb760025e619450",
+  "size": 18838213,
+  "sha256": "2ac725cbafe564b9dee4b3a622e9e028982bdac4eabaf1aebde8bf7987341f02",
   "notes": {
-    "tr": "• Living Lite: yeni Keşfet 6 kart (Canlı TV/Film/Dizi 'Son İzlenen', Radyo 'Son Dinlenen', Geçmişi Sil, Hava Durumu gerçek °C). • Yan menü referans sırası + 'Yeni Eklenenler' + 5 afiş. • Premium ve diğer temalar değişmedi.",
-    "en": "• Living Lite: new Explore 6-card row. • Reference side menu + 'Recently Added' + 5 posters. • Premium and other themes unchanged."
+    "tr": "• Living Lite ana ekran yenilendi: Yeni Eklenenler + Önerilen Filmler — 2 satır × 4 eşit dikey poster, TMDB ★ puanlı. • Ayarlar: sağ panelde işlem sonrası sol menüye sıçrama düzeltildi. • Living Mod menüden gizlendi (tema silinmedi). • Premium ve diğer temalar değişmedi.",
+    "en": "• Living Lite home refreshed: 2 rows x 4 equal posters with TMDB ratings. • Settings: fixed focus jumping to the left menu. • Living Mod hidden from the menu (not removed). • Premium unchanged."
   }
 }
