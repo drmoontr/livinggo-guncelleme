@@ -1,13 +1,13 @@
 {
   "variant": "universal",
   "package": "com.livinggo.pro.member",
-  "versionCode": 409,
-  "versionName": "1.0.409-test",
+  "versionCode": 410,
+  "versionName": "1.0.410-test",
   "file": "livinggo-member-universal.apk",
-  "size": 18834261,
-  "sha256": "7fdd25f02021480aaccf4b7171eb2a6fe1bad11ef9552052dc4336fa4fd9fcdb",
+  "size": 18835540,
+  "sha256": "85f67e80f960e529b33a53f8b7c4450ba468d85a4ad7ad06daf45a5cec414cd1",
   "notes": {
-    "tr": "• Living Lite yeni tasarım: üstte büyük HERO (backdrop + ★ puan + açıklama + 'Şimdi İzle' + carousel), altta 'Önerilen İçerikler' geniş kartlar. • Orijinal logo korundu. • Premium ve diğer temalar değişmedi.",
-    "en": "• Living Lite new design: large hero (backdrop + rating + 'Watch now' + carousel) on top, 'Recommended' wide cards below. • Original logo kept. • Premium unchanged."
+    "tr": "• Yetişkin bölümü düzeltmesi: Living Lite temasında 'Yetişkin İçerikleri Göster' açıkken yan menüde 'Yetişkin' girişi görünür, kapalıyken gizlidir. Açma/kapama yalnız Ebeveyn Kontrolleri ekranından yapılır. • Panelin yetişkin kategori bayrağı da tanınır (adı farklı kategoriler de yakalanır). • Premium ve diğer temalar değişmedi.",
+    "en": "• Adult section fix: on Living Lite the 'Adult' menu entry appears when 'Show adult content' is on, and is hidden when off; it is toggled only from the Parental Controls screen. • The panel's adult-category flag is now recognized too. • Premium and other themes unchanged."
   }
 }
