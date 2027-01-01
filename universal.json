@@ -1,13 +1,13 @@
 {
   "variant": "universal",
   "package": "com.livinggo.pro.member",
-  "versionCode": 412,
-  "versionName": "1.0.412-test",
+  "versionCode": 414,
+  "versionName": "1.0.414-test",
   "file": "livinggo-member-universal.apk",
-  "size": 18835499,
-  "sha256": "63edad048c82c507fbe38a21bc71bd34c21e42d15f785016468f4c600517ea02",
+  "size": 18837047,
+  "sha256": "009f22130cdd35ad29b3918dca453bec650430b984c534ce828c84702f87aa25",
   "notes": {
-    "tr": "• Yetişkin bölümü artık YALNIZ Ebeveyn Kontrolleri'nden tek tuşla açılıp kapanır; Ana Menü Yapılandırma'dan kaldırıldı. Açıkken menüde kendiliğinden görünür. • Tema seçici: 'LivingGold' ve 'Living Premium' (Living Lite adı gizlendi). • Yetişkin kategori eşleşmesi iyileştirildi. • Premium ve diğer temalar değişmedi.",
-    "en": "• The adult section is now toggled only from Parental Controls (single button) and was removed from Main-Menu Config; it shows in the menu automatically when enabled. • Theme picker: 'LivingGold' and 'Living Premium' (the Living Lite name is hidden). • Adult-category matching improved. • Premium and other themes unchanged."
+    "tr": "• Önerilen İçerikler artık alanı tam doldurur, afişler tam görünür (alttaki boşluk kapandı). • Filmler/Diziler grid: afiş kartı satırı doldurur, isim afiş üzerinde şık, TMDB ★ puanı üst sağ köşede, kesik yazı yok (sayı/boyut/düzen aynı). • Hero gölgelendirmesi azaltıldı, afiş/backdrop çok daha görünür. • Premium ve diğer temalar değişmedi.",
+    "en": "• Recommended row now fills its area, posters fully visible (bottom gap closed). • Movies/Series grid: poster card fills the row, title over the poster, TMDB star top-right, no cut-off text (count/size/layout unchanged). • Hero shading reduced, poster much more visible. • Premium and other themes unchanged."
   }
 }
