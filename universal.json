@@ -1,13 +1,13 @@
 {
   "variant": "universal",
   "package": "com.livinggo.pro.member",
-  "versionCode": 408,
-  "versionName": "1.0.408-test",
+  "versionCode": 409,
+  "versionName": "1.0.409-test",
   "file": "livinggo-member-universal.apk",
-  "size": 18838213,
-  "sha256": "2ac725cbafe564b9dee4b3a622e9e028982bdac4eabaf1aebde8bf7987341f02",
+  "size": 18834261,
+  "sha256": "7fdd25f02021480aaccf4b7171eb2a6fe1bad11ef9552052dc4336fa4fd9fcdb",
   "notes": {
-    "tr": "• Living Lite ana ekran yenilendi: Yeni Eklenenler + Önerilen Filmler — 2 satır × 4 eşit dikey poster, TMDB ★ puanlı. • Ayarlar: sağ panelde işlem sonrası sol menüye sıçrama düzeltildi. • Living Mod menüden gizlendi (tema silinmedi). • Premium ve diğer temalar değişmedi.",
-    "en": "• Living Lite home refreshed: 2 rows x 4 equal posters with TMDB ratings. • Settings: fixed focus jumping to the left menu. • Living Mod hidden from the menu (not removed). • Premium unchanged."
+    "tr": "• Living Lite yeni tasarım: üstte büyük HERO (backdrop + ★ puan + açıklama + 'Şimdi İzle' + carousel), altta 'Önerilen İçerikler' geniş kartlar. • Orijinal logo korundu. • Premium ve diğer temalar değişmedi.",
+    "en": "• Living Lite new design: large hero (backdrop + rating + 'Watch now' + carousel) on top, 'Recommended' wide cards below. • Original logo kept. • Premium unchanged."
   }
 }
