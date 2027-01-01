@@ -1,13 +1,13 @@
 {
   "variant": "universal",
   "package": "com.livinggo.pro.member",
-  "versionCode": 410,
-  "versionName": "1.0.410-test",
+  "versionCode": 412,
+  "versionName": "1.0.412-test",
   "file": "livinggo-member-universal.apk",
-  "size": 18835540,
-  "sha256": "85f67e80f960e529b33a53f8b7c4450ba468d85a4ad7ad06daf45a5cec414cd1",
+  "size": 18835499,
+  "sha256": "63edad048c82c507fbe38a21bc71bd34c21e42d15f785016468f4c600517ea02",
   "notes": {
-    "tr": "• Yetişkin bölümü düzeltmesi: Living Lite temasında 'Yetişkin İçerikleri Göster' açıkken yan menüde 'Yetişkin' girişi görünür, kapalıyken gizlidir. Açma/kapama yalnız Ebeveyn Kontrolleri ekranından yapılır. • Panelin yetişkin kategori bayrağı da tanınır (adı farklı kategoriler de yakalanır). • Premium ve diğer temalar değişmedi.",
-    "en": "• Adult section fix: on Living Lite the 'Adult' menu entry appears when 'Show adult content' is on, and is hidden when off; it is toggled only from the Parental Controls screen. • The panel's adult-category flag is now recognized too. • Premium and other themes unchanged."
+    "tr": "• Yetişkin bölümü artık YALNIZ Ebeveyn Kontrolleri'nden tek tuşla açılıp kapanır; Ana Menü Yapılandırma'dan kaldırıldı. Açıkken menüde kendiliğinden görünür. • Tema seçici: 'LivingGold' ve 'Living Premium' (Living Lite adı gizlendi). • Yetişkin kategori eşleşmesi iyileştirildi. • Premium ve diğer temalar değişmedi.",
+    "en": "• The adult section is now toggled only from Parental Controls (single button) and was removed from Main-Menu Config; it shows in the menu automatically when enabled. • Theme picker: 'LivingGold' and 'Living Premium' (the Living Lite name is hidden). • Adult-category matching improved. • Premium and other themes unchanged."
   }
 }
