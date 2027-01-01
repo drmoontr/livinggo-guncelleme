@@ -1,13 +1,13 @@
 {
   "variant": "universal",
   "package": "com.livinggo.pro.member",
-  "versionCode": 414,
-  "versionName": "1.0.414-test",
+  "versionCode": 415,
+  "versionName": "1.0.415-test",
   "file": "livinggo-member-universal.apk",
-  "size": 18837047,
-  "sha256": "009f22130cdd35ad29b3918dca453bec650430b984c534ce828c84702f87aa25",
+  "size": 18839328,
+  "sha256": "2f077326d1d7f18f971b50d2e5e66b914e6667622b85cc47430858200b208d9c",
   "notes": {
-    "tr": "• Önerilen İçerikler artık alanı tam doldurur, afişler tam görünür (alttaki boşluk kapandı). • Filmler/Diziler grid: afiş kartı satırı doldurur, isim afiş üzerinde şık, TMDB ★ puanı üst sağ köşede, kesik yazı yok (sayı/boyut/düzen aynı). • Hero gölgelendirmesi azaltıldı, afiş/backdrop çok daha görünür. • Premium ve diğer temalar değişmedi.",
-    "en": "• Recommended row now fills its area, posters fully visible (bottom gap closed). • Movies/Series grid: poster card fills the row, title over the poster, TMDB star top-right, no cut-off text (count/size/layout unchanged). • Hero shading reduced, poster much more visible. • Premium and other themes unchanged."
+    "tr": "• LivingGold dekoratif: hero başlığı altın serif, 'Önerilen İçerikler' altın-neon çerçeve + her kart ayrı neon renk. • VOD menüden kaldırıldı (Filmler ile aynıydı). • Ön. bölümü afişleri tam, ölü boşluk yok. • Film/dizi grid: isim afiş üzerinde, TMDB ★ üst sağ. • Hero gölgesi düşük, afiş görünür. • Premium değişmedi.",
+    "en": "• LivingGold decorative: gold serif hero title, gold-neon frame around Recommended + per-card neon colors. • VOD removed from menu (same as Movies). • Recommended posters fill, no dead space. • Movie/series grid: title over poster, TMDB star top-right. • Lower hero shading. • Premium unchanged."
   }
 }
