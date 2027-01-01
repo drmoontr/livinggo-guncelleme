@@ -1,13 +1,13 @@
 {
   "variant": "universal",
   "package": "com.livinggo.pro.member",
-  "versionCode": 415,
-  "versionName": "1.0.415-test",
+  "versionCode": 419,
+  "versionName": "1.0.419-test",
   "file": "livinggo-member-universal.apk",
-  "size": 18839328,
-  "sha256": "2f077326d1d7f18f971b50d2e5e66b914e6667622b85cc47430858200b208d9c",
+  "size": 18840373,
+  "sha256": "680771aace8edda2baaf1ce3b5cc9040c99a36062e1722e869617ee4a11d93ef",
   "notes": {
-    "tr": "• LivingGold dekoratif: hero başlığı altın serif, 'Önerilen İçerikler' altın-neon çerçeve + her kart ayrı neon renk. • VOD menüden kaldırıldı (Filmler ile aynıydı). • Ön. bölümü afişleri tam, ölü boşluk yok. • Film/dizi grid: isim afiş üzerinde, TMDB ★ üst sağ. • Hero gölgesi düşük, afiş görünür. • Premium değişmedi.",
-    "en": "• LivingGold decorative: gold serif hero title, gold-neon frame around Recommended + per-card neon colors. • VOD removed from menu (same as Movies). • Recommended posters fill, no dead space. • Movie/series grid: title over poster, TMDB star top-right. • Lower hero shading. • Premium unchanged."
+    "tr": "• LivingGold tam tasarım: yan menü daraltıldı + menü-içerik arasında şık dikey ışık bandı. • 'Önerilenler' afişleri 5 sn'de bir durgun su gibi sağa kayar (odakta durur, düşük cihaza yük yok), en çok 100 afiş, kartlar pencereyi tam doldurur. • Altın serif hero başlığı + altın-neon çerçeve + kart neon renkleri. • VOD kaldırıldı. • Hero gölgesi düşük. • Premium değişmedi.",
+    "en": "• Full LivingGold design: narrower side menu + elegant vertical light band between menu and content. • 'Önerilenler' posters glide right every 5s like calm water (pauses on focus, light on low-end), up to 100, cards fill the frame. • Gold serif hero title + gold-neon frame + per-card neon. • VOD removed. • Lower hero shading. • Premium unchanged."
   }
 }
