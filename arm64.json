@@ -1,13 +1,13 @@
 {
   "variant": "arm64",
   "package": "com.livinggo.pro.member",
-  "versionCode": 399,
-  "versionName": "1.0.399-test",
+  "versionCode": 420,
+  "versionName": "1.0.420-test",
   "file": "livinggo-member-universal.apk",
-  "size": 18832105,
-  "sha256": "295713120e2ee75c4046c54866940328708f6e7f83cb90d574b3074fe0aed6d3",
+  "size": 18841713,
+  "sha256": "331387b4e4257310eb72b0bfdb4ebcff98f9836375f5bb165305d96e61353d70",
   "notes": {
-    "tr": "• Android 12+ cihazlarda güncelleme artık pencere olmadan doğrudan ve sessizce kurulur; eski cihazlarda 10 sn geri sayımlı pencere korunur.",
-    "en": "• On Android 12+ the update now installs directly and silently without a countdown window; older devices keep the 10-second countdown."
+    "tr": "• Film ve dizilerde 'Fragman' artık uygulama içinde YouTube oynatıcıda açılır; bittiğinde veya geri tuşuyla uygulamaya döner. • Uygulama içinde oynatılamazsa otomatik olarak YouTube'da açılır (yedek). • Düşük bellekli (~1.5 GB) cihazlarda doğrudan YouTube'da açılır, ek yük binmez. • Premium ve oynatıcı değişmedi.",
+    "en": "• 'Trailer' on movies and series now opens in an in-app YouTube player; it returns to the app when it ends or on Back. • If it can't play in-app, it falls back to opening YouTube. • On low-memory (~1.5 GB) devices it opens YouTube directly, with no extra load. • Premium and the player are unchanged."
   }
 }
