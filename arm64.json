@@ -1,13 +1,13 @@
 {
   "variant": "arm64",
   "package": "com.livinggo.pro.member",
-  "versionCode": 420,
-  "versionName": "1.0.420-test",
+  "versionCode": 421,
+  "versionName": "1.0.421-test",
   "file": "livinggo-member-universal.apk",
-  "size": 18841713,
-  "sha256": "331387b4e4257310eb72b0bfdb4ebcff98f9836375f5bb165305d96e61353d70",
+  "size": 18840479,
+  "sha256": "a3f0e1a6e9b28fa97e75db5184049dc4bfc85a89316160b8f468d6732453d8d7",
   "notes": {
-    "tr": "• Film ve dizilerde 'Fragman' artık uygulama içinde YouTube oynatıcıda açılır; bittiğinde veya geri tuşuyla uygulamaya döner. • Uygulama içinde oynatılamazsa otomatik olarak YouTube'da açılır (yedek). • Düşük bellekli (~1.5 GB) cihazlarda doğrudan YouTube'da açılır, ek yük binmez. • Premium ve oynatıcı değişmedi.",
-    "en": "• 'Trailer' on movies and series now opens in an in-app YouTube player; it returns to the app when it ends or on Back. • If it can't play in-app, it falls back to opening YouTube. • On low-memory (~1.5 GB) devices it opens YouTube directly, with no extra load. • Premium and the player are unchanged."
+    "tr": "• Önerilen İçerikler kartları yenilendi: tip rozeti (Film) sol üstte, ★ puan sağ üstte; afişler çerçeve dibine kadar tam dolu (alt boşluk kalktı), 4 kart birebir eşit. • Film/dizilerde uygulama-içi YouTube fragman oynatıcı (bitince uygulamaya döner; düşük bellekli cihazda doğrudan YouTube). • Premium ve oynatıcı değişmedi.",
+    "en": "• Recommended cards refreshed: type badge (Movie) top-left, ★ rating top-right; posters fill the frame to the bottom (no empty strip), 4 equal cards. • In-app YouTube trailer player on movies/series (returns to the app when done; opens YouTube directly on low-memory devices). • Premium and the player are unchanged."
   }
 }
