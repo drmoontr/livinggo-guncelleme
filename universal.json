@@ -1,13 +1,13 @@
 {
   "variant": "universal",
   "package": "com.livinggo.pro.member",
-  "versionCode": 424,
-  "versionName": "1.0.424-test",
+  "versionCode": 426,
+  "versionName": "1.0.426-test",
   "file": "livinggo-member-universal.apk",
-  "size": 18842092,
-  "sha256": "3d14b91c49cee66c36d4a5bce55091651fc832edba70e9ae55944fc650299cad",
+  "size": 18842437,
+  "sha256": "78283f958ab30791acdc48a4e75cd95b239bde81b5cfab7173b599f1e8f51be0",
   "notes": {
-    "tr": "• TV Rehberi (EPG) listesinde yukarı/aşağı gezinme daha akıcı: her tuşta yapılan gereksiz yeniden hesaplama kaldırıldı (düşük bellekli cihazlarda daha az takılma). • Canlı TV liste yapısı, oynatıcı, premium ve canlı yayın değişmedi.",
-    "en": "• Smoother up/down navigation in the TV Guide (EPG) list: redundant per-keypress recomputation removed (less stutter on low-memory devices). • Live TV list structure, player, premium and live streaming unchanged."
+    "tr": "• Radyo ekolayzer animasyonu artık radyo açıkken HEP çalışır, hiç donmaz. • TV Rehberi küçük önizlemede 4K kanallarda hata yerine kanal logosu gösterilir (eski/düşük-bellekli cihazlarda temiz görünüm). • Rehber gezinme daha akıcı. • Canlı yayın, premium ve oynatıcı değişmedi.",
+    "en": "• Radio equalizer animation now always runs while the radio is on and never freezes. • In the TV Guide mini preview, 4K channels show the channel logo instead of an error. • Smoother guide navigation. • Live streaming, premium and the player are unchanged."
   }
 }
