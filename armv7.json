@@ -1,13 +1,13 @@
 {
   "variant": "armv7",
   "package": "com.livinggo.pro.member",
-  "versionCode": 421,
-  "versionName": "1.0.421-test",
+  "versionCode": 423,
+  "versionName": "1.0.423-test",
   "file": "livinggo-member-universal.apk",
-  "size": 18840479,
-  "sha256": "a3f0e1a6e9b28fa97e75db5184049dc4bfc85a89316160b8f468d6732453d8d7",
+  "size": 18842059,
+  "sha256": "9984947eaef7e88058eb54384770166cacfcc1991f13fc567547488e09d6ddd2",
   "notes": {
-    "tr": "• Önerilen İçerikler kartları yenilendi: tip rozeti (Film) sol üstte, ★ puan sağ üstte; afişler çerçeve dibine kadar tam dolu (alt boşluk kalktı), 4 kart birebir eşit. • Film/dizilerde uygulama-içi YouTube fragman oynatıcı (bitince uygulamaya döner; düşük bellekli cihazda doğrudan YouTube). • Premium ve oynatıcı değişmedi.",
-    "en": "• Recommended cards refreshed: type badge (Movie) top-left, ★ rating top-right; posters fill the frame to the bottom (no empty strip), 4 equal cards. • In-app YouTube trailer player on movies/series (returns to the app when done; opens YouTube directly on low-memory devices). • Premium and the player are unchanged."
+    "tr": "• MP4 film ve dizilerde açılış hatası giderildi: ilk denemede açılmayan MP4 içerik artık otomatik yeniden denenip açılıyor; elle tekrar tekrar denemek gerekmez. • Canlı yayın, premium ve oynatıcı yapısı değişmedi.",
+    "en": "• Fixed start failures on MP4 movies and series: MP4 content that did not open on the first try now retries automatically and opens; no more repeated manual attempts. • Live streaming, premium and the player structure are unchanged."
   }
 }
