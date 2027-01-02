@@ -1,13 +1,13 @@
 {
   "variant": "universal",
   "package": "com.livinggo.pro.member",
-  "versionCode": 423,
-  "versionName": "1.0.423-test",
+  "versionCode": 424,
+  "versionName": "1.0.424-test",
   "file": "livinggo-member-universal.apk",
-  "size": 18842059,
-  "sha256": "9984947eaef7e88058eb54384770166cacfcc1991f13fc567547488e09d6ddd2",
+  "size": 18842092,
+  "sha256": "3d14b91c49cee66c36d4a5bce55091651fc832edba70e9ae55944fc650299cad",
   "notes": {
-    "tr": "• MP4 film ve dizilerde açılış hatası giderildi: ilk denemede açılmayan MP4 içerik artık otomatik yeniden denenip açılıyor; elle tekrar tekrar denemek gerekmez. • Canlı yayın, premium ve oynatıcı yapısı değişmedi.",
-    "en": "• Fixed start failures on MP4 movies and series: MP4 content that did not open on the first try now retries automatically and opens; no more repeated manual attempts. • Live streaming, premium and the player structure are unchanged."
+    "tr": "• TV Rehberi (EPG) listesinde yukarı/aşağı gezinme daha akıcı: her tuşta yapılan gereksiz yeniden hesaplama kaldırıldı (düşük bellekli cihazlarda daha az takılma). • Canlı TV liste yapısı, oynatıcı, premium ve canlı yayın değişmedi.",
+    "en": "• Smoother up/down navigation in the TV Guide (EPG) list: redundant per-keypress recomputation removed (less stutter on low-memory devices). • Live TV list structure, player, premium and live streaming unchanged."
   }
 }
